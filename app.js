@@ -13,6 +13,7 @@
     var out = [];
     out.push({kind:'opener', title:c.t, chap:c.n, teach:c.teach,
       d:{type:'cycle', items:(c.terms||[]).map(function(t){return t[0];})}});
+    out.push({kind:'index', title:(e?'What this chapter covers':'Kandungan bab ini'), items:(c.rules||[]).slice(0,6)});
     if (c.terms && c.terms.length) out.push({kind:'terms', title:(e?'Key terms':'Istilah penting'), terms:c.terms,
       d:{type:'parts', items:c.terms.map(function(t){return t[0];})}});
     if (c.rules && c.rules.length) out.push({kind:'teach', title:(e?'Rules and steps':'Hukum dan langkah'), rules:c.rules, d:c.d});
@@ -65,13 +66,16 @@
     document.body.classList.remove('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
-    var vis = (sl.d && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
+    var vis = (sl.d && sl.kind !== 'opener' && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
     var single = vis ? '' : ' single';
     var body = '';
     if (sl.kind === 'opener'){
       body = '<div class="lead"><div class="chap">'+esc(sl.chap||'')+'</div><h2>'+esc(sl.title)+'</h2>'
         + '<p class="teach">'+esc(sl.line||sl.teach||'')+'</p>'
-        + '<div class="pill">'+(e?'What you will learn':'Apa yang akan dipelajari')+'</div></div>';
+        + '<div class="pill">'+esc(f.name)+' · '+esc(s.name)+'</div></div>';
+    } else if (sl.kind === 'index'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><ol class="rules">'
+        + (sl.items||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('') + '</ol></div>';
     } else if (sl.kind === 'idea'){
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><p class="teach">'+esc(sl.line||'')+'</p></div>';
     } else if (sl.kind === 'terms'){
@@ -105,7 +109,7 @@
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
-      + '<button class="ctrl next" id="next" type="button" aria-label="Next slide">›</button>'
+      + '<button class="ctrl next" id="next" type="button" aria-label="Next slide"'+(sIdx===dv.length-1?' disabled':'')+'>›</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
       + '<div class="rot">Turn your phone sideways</div>'
       + '</div>'
@@ -132,9 +136,8 @@
     var s = subj(form(formId), subjectId); if (!s) return;
     var dv = deck(s, s.chapters[chapIdx]);
     var n = sIdx + d;
-    if (n < 0){ if (chapIdx > 0){ chapIdx--; sIdx = deck(s, s.chapters[chapIdx]).length - 1; } }
-    else if (n >= dv.length){ if (chapIdx < s.chapters.length - 1){ chapIdx++; sIdx = 0; } else return; }
-    else sIdx = n;
+    if (n < 0 || n >= dv.length) return;
+    sIdx = n;
     setHash(true); slide();
   }
   document.addEventListener('keydown', function(e){
