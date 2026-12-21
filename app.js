@@ -171,10 +171,11 @@
       +   '<button class="ib" id="ib-hl" type="button" title="Highlighter">🖍️</button>'
       +   '<button class="ib" id="ib-er" type="button" title="Eraser">🩹</button>'
       +   '<span class="ibs">'
+      +     '<button class="sw on" data-col="#111111" style="--s:#111111"></button>'
       +     '<button class="sw" data-col="#e03131" style="--s:#e03131"></button>'
       +     '<button class="sw" data-col="#1c7ed6" style="--s:#1c7ed6"></button>'
       +     '<button class="sw" data-col="#2f9e44" style="--s:#2f9e44"></button>'
-      +     '<button class="sw on" data-col="#f2c200" style="--s:#f2c200"></button>'
+      +     '<button class="sw" data-col="#f2c200" style="--s:#f2c200"></button>'
       +   '</span>'
       +   '<button class="ib" id="ib-clear" type="button" title="Clear">Clear</button>'
       + '</div>'
@@ -208,13 +209,14 @@
     var cv = document.getElementById('ink'), bar = document.getElementById('inkbar');
     if (!cv || !bar) return;
     var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var mode = 'pen', colour = '#f2c200', drawing = false, last = null;
+    var mode = 'pen', colour = '#111111', drawing = false, last = null;
     function fit(){
       var r = cv.parentNode.getBoundingClientRect(), old = null;
+      if (cv.width === Math.round(r.width*dpr) && cv.height === Math.round(r.height*dpr) && cv.dataset.fitted) return;
       if (cv.width && cv.height){ old = document.createElement('canvas'); old.width = cv.width; old.height = cv.height; old.getContext('2d').drawImage(cv, 0, 0); }
       cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.lineJoin = ctx.lineCap = 'round';
+      ctx.lineJoin = ctx.lineCap = 'round'; cv.dataset.fitted = '1';
       if (old){ ctx.save(); ctx.setTransform(1,0,0,1,0,0); ctx.drawImage(old, 0, 0, cv.width, cv.height); ctx.restore(); }
     }
     fit();
