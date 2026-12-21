@@ -286,7 +286,7 @@
         h += '<div class="q" data-key="' + key + '">'
           + '<div class="qh"><span class="qn">' + it.n + '.</span><span class="qt">' + esc(it.q) + '</span>'
           + (it.qEn ? '<span class="qen">' + esc(it.qEn) + '</span>' : '')
-          + '<span class="mk">[' + (it.marks || 1) + ']</span></div>';
+          + '<span class="mk">[' + (it.marks || 1) + ']</span></div>' + stimHtml(it);
         if (it.options && it.options.length) {
           h += '<div class="opts">' + it.options.map(function(o, j){
             return '<button type="button" class="opt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
@@ -367,6 +367,16 @@
     });
   }
 
+  function stimHtml(it){
+    var o = '';
+    if (it.svg) o += '<div class="stim">' + it.svg + '</div>';
+    if (it.tbl){
+      o += '<table class="qtbl"><thead><tr>' + it.tbl.head.map(function(h){ return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>'
+        + it.tbl.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('')
+        + '</tbody></table>';
+    }
+    return o;
+  }
   function flatItems(p){
     var out = [];
     (p.sections || []).forEach(function(sec){ (sec.items || []).forEach(function(it){ out.push({sec: sec.id, it: it}); }); });
@@ -497,12 +507,12 @@
 
     if (!isAns) {
       if (it.options && it.options.length) {
-        body = '<div class="lopts">' + it.options.map(function(o, j){
+        body = stimHtml(it) + '<div class="lopts">' + it.options.map(function(o, j){
           return '<button type="button" class="lopt' + (mine && mine.j === j ? (j === it.answer ? ' ok' : ' bad') : '') + '" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
         }).join('') + '</div>';
       } else {
         if (needsPad(s)) {
-          body = '<div class="lpadWrap"><div class="lpadBar">'
+          body = stimHtml(it) + '<div class="lpadWrap"><div class="lpadBar">'
             + '<button type="button" class="lpbtn on" data-m="pen">Pen</button>'
             + '<button type="button" class="lpbtn" data-m="erase">Padam</button>'
             + '<button type="button" class="lpbtn" data-a="undo">Undo</button>'
@@ -511,7 +521,7 @@
             + '<div class="lpadHint">Tulis jalan kira anda di sini, kemudian tekan Semak.</div></div>'
             + '<div class="lwaWrap"><button type="button" class="lsemak">Semak</button></div>';
         } else {
-        body = '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda">' + (mine && mine.text ? esc(mine.text) : '') + '</textarea>'
+        body = stimHtml(it) + '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda">' + (mine && mine.text ? esc(mine.text) : '') + '</textarea>'
           + '<button type="button" class="lsemak">Semak</button></div>';
         }
       }
@@ -520,7 +530,7 @@
       var work = (it.working && it.working.length) ? '<div class="lwork">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
       var his = mine ? (mine.text != null ? esc(mine.text) : (mine.j != null ? String.fromCharCode(65 + mine.j) + '. ' + esc(it.options[mine.j]) : '')) : '';
       var padThumb = padStrokes(ansKey).length ? '<div class="lhis"><span class="lhisl">Kerja anda</span><canvas class="lmini"></canvas></div>' : '';
-      body = '<div class="lqsmall">' + esc(it.q) + '</div>' + padThumb
+      body = stimHtml(it) + '<div class="lqsmall">' + esc(it.q) + '</div>' + padThumb
         + (his ? '<div class="lhis"><span class="lhisl">Jawapan anda</span><div>' + his + '</div></div>' : '')
         + '<div class="lansBox"><div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="lansBig">' + esc(ansTxt) + '</div>' + work + '</div>';
     }
