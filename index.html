@@ -14,7 +14,7 @@
 :root{
   --ink:#251f21; --ink2:#585254; --ink3:#8d888a; --sand:#f4efec; --page:#fff;
   --teal-dark:#3f6f63;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","WenQuanYi Micro Hei",sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
@@ -54,6 +54,17 @@ h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:20px 0 8px;font
 .inkbar .sw.on{opacity:1;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 body.clean .inkbar{opacity:.3}
 @media (max-width:720px){.inkbar{bottom:58px;right:8px;padding:4px 5px}.inkbar .ib{font-size:13px;padding:5px 6px}.inkbar .sw{width:15px;height:15px}}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 10px}
+.board{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border-radius:18px;padding:26px 24px;box-shadow:0 1px 2px rgba(37,31,33,.06);min-height:190px}
+.board .bname{font-size:34px;font-weight:700;letter-spacing:-.01em}
+.board .btag{color:#6f686b;font-size:15px}
+.board .bmeta{margin-top:auto;color:#8d888a;font-size:13.5px}
+.board .bgo{font-size:14px;color:#2b4a63;font-weight:600}
+.formlist .tt{font-size:17px}
+.bk{background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px}
+.chaplist .len{font-size:13px;color:#8d888a}
+.deck, .slide, .lead, .teach, .rules, .terms{font-family:var(--sans)}
+@media (max-width:720px){.boards{grid-template-columns:1fr}.board{min-height:150px}.board .bname{font-size:28px}}
 .chaplist{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-direction:column;gap:8px}
 .chaplist button{width:100%;display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 16px;text-align:left;box-shadow:0 1px 2px rgba(37,31,33,.06)}
 .chaplist .n{color:#8d888a;font-size:13px;min-width:22px;font-variant-numeric:tabular-nums}
@@ -117,7 +128,7 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 <body>
 <div id="app"></div>
 <script>
-window.SLIDES={forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]};
+window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[["f1", "f1-1-maths-bm.js"], ["f1", "f1-2-maths-en.js"], ["f1", "f1-3-sains-bm.js"], ["f1", "f1-4-sains-en.js"], ["f1", "f1-5-geo.js"], ["f1", "f1-6-sej.js"], ["f1", "f1-7-rbt.js"], ["f1", "f1-8-bi.js"], ["f1", "f1-9-bm.js"], ["f2", "f2-1-maths-bm.js"], ["f2", "f2-2-maths-en.js"], ["f2", "f2-3-sains-bm.js"], ["f2", "f2-4-science-en.js"], ["f2", "f2-5-geo.js"], ["f2", "f2-6-sej.js"], ["f2", "f2-7-rbt.js"], ["f2", "f2-8-bi.js"], ["f2", "f2-9-bm.js"], ["f3", "f3-1-bm.js"], ["f3", "f3-2-eng.js"], ["f3", "f3-3-maths-bm.js"], ["f3", "f3-4-maths-en.js"], ["f3", "f3-5-sains-bm.js"], ["f3", "f3-6-science-en.js"], ["f3", "f3-6-sej.js"], ["f3", "f3-7-geo.js"], ["f3", "f3-8-rbt.js"]];
 window.__dataReady=Promise.all(FILES.map(function(p){
   return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
@@ -129,13 +140,14 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 })).then(function(list){
   list.filter(Boolean).forEach(function(o){
     var fid=o.__form; delete o.__form;
-    var f=window.SLIDES.forms.filter(function(x){return x.id===fid;})[0];
+    var f=null;
+    window.SLIDES.boards.forEach(function(b){ b.forms.forEach(function(x){ if(x.id===fid) f=x; }); });
     if(f) f.subjects.push(o);
   });
   return window.SLIDES;
 });
 </script>
-<script src="diagram.js?v=18"></script>
-<script src="app.js?v=19"></script>
+<script src="diagram.js?v=19"></script>
+<script src="app.js?v=20"></script>
 </body>
 </html>
