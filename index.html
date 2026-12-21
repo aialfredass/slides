@@ -188,6 +188,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .qtbl th,.qtbl td{border:1px solid #d7d2ce;padding:7px 12px;text-align:center}
 .qtbl th{background:#f6f3f1;font-weight:600}
 .lq{white-space:pre-line}
+.lqsmall{white-space:pre-line}
 .pp .qt{white-space:pre-line}
 .pp .stim{max-width:none;margin:6px 0 8px}
 .pp .qtbl{font-size:13px;margin:6px 0 8px}
@@ -227,7 +228,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .lnav .back{display:none}
 .larrow{width:46px;height:44px;display:grid;place-items:center;font-size:22px;line-height:1;padding:0}
 .rev.back{background:#251f21;color:#fff;padding:9px 15px;border-radius:10px;font-size:14px;font-weight:600}
-.hand{font-family:'LXGW WenKai','Kaiti SC','STKaiti','KaiTi','Bradley Hand','Segoe Script',cursive;font-weight:400;letter-spacing:.2px}
+.hand{font-family:'LXGW WenKai','Noto Sans Math','Kaiti SC','STKaiti','KaiTi','Bradley Hand','Segoe Script',cursive;font-weight:400;letter-spacing:.2px}
 .lansBig.hand{font-size:34px;line-height:1.35}
 .lwork.hand{font-size:19px;line-height:1.75;color:#2b2a2e}
 .lhis div.hand{font-size:20px}
@@ -315,22 +316,27 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 .vis{position:relative;z-index:1}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap">
 </head>
 <body>
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='71';
+window.SLIDES_BUILD='73';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
+["f1","f1-bm-latihan-c.js","latihan"],
 ["f1","f1-bi-latihan.js","latihan"],
 ["f1","f1-bm-latihan.js","latihan"],
+["f1","f1-bm-latihan-b.js","latihan"],
 ["f1","f1-geo-latihan.js","latihan"],
 ["f1","f1-maths-bm-latihan.js","latihan"],
 ["f1","f1-maths-bm-latihan-b.js","latihan"],
 ["f1","f1-maths-en-latihan.js","latihan"],
+["f1","f1-maths-en-latihan-b.js","latihan"],
 ["f1","f1-rbt-latihan.js","latihan"],
 ["f1","f1-sains-bm-latihan.js","latihan"],
+["f1","f1-sains-bm-latihan-b.js","latihan"],
 ["f1","f1-sains-en-latihan.js","latihan"],
 ["f1","f1-sej-latihan.js","latihan"],
 ["f1","f1-sej-latihan-b.js","latihan"],
@@ -412,6 +418,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=71"></script>
+<script src="app.js?v=73"></script>
 </body>
 </html>
