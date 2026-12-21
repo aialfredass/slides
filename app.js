@@ -743,7 +743,7 @@
     var n = sIdx + d;
     if (n < 0 || n >= dv.length) return;
     sIdx = n;
-    setHash(true); slide();
+    setHash(false); slide();
   }
   document.addEventListener('keydown', function(e){
     if (!subjectId) return;
@@ -752,14 +752,33 @@
     else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; } }
     else if (e.key === 'p' || e.key === 'P') { document.body.classList.toggle('clean'); }
   });
-  var tx = 0, ty = 0;
-  document.addEventListener('touchstart', function(e){ tx = e.changedTouches[0].clientX; ty = e.changedTouches[0].clientY; }, {passive:true});
+  var tx = 0, ty = 0, tSkip = false;
+  function onPad(el){ while (el && el !== document.body){ if (el.classList && (el.classList.contains('lpad') || el.classList.contains('ink'))) return true; el = el.parentNode; } return false; }
+  document.addEventListener('touchstart', function(e){
+    tSkip = onPad(e.target);
+    tx = e.changedTouches[0].clientX; ty = e.changedTouches[0].clientY;
+  }, {passive:true});
   document.addEventListener('touchend', function(e){
-    if (!subjectId) return;
+    if (!subjectId || tSkip) return;
     var sh = document.getElementById('sheet'); if (sh && !sh.hidden) return;
     var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.6) go(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.6) return;
+    var dir = dx < 0 ? 1 : -1;
+    if (modeId === 'latihan') { latSwipe(dir); return; }
+    if (!document.querySelector('.stage')) return;
+    var s = subj(form(formId), subjectId); if (!s) return;
+    var dv = deck(s, s.chapters[chapIdx]);
+    if (dir < 0 && sIdx === 0) { location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; return; }
+    go(dir);
   }, {passive:true});
+  function latSwipe(dir){
+    var f = form(formId), s = subj(f, subjectId); if (!s) return;
+    var p = paperOf(s, chapIdx), flat = flatItems(p);
+    var total = flat.length * 2, t = sIdx + dir;
+    if (dir < 0 && sIdx === 0) { location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; return; }
+    if (t < 0 || t >= total) return;
+    location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (t + 1);
+  }
   window.addEventListener('popstate', function(){ route(); });
   window.addEventListener('slidesready', function(){
     if (!location.hash || location.hash === '#/' || location.hash === '#') { boards(); return; }
