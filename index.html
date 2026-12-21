@@ -190,8 +190,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .lmini{display:block;width:100%;max-width:420px;height:112px;background:#fff;border:1px solid #ddd8d4;border-radius:12px;margin-top:6px}
 .lslide.hasPad{justify-content:flex-start}
 .lslide{max-width:820px;margin:0 auto;background:#fff;border-radius:22px;padding:34px 30px;min-height:420px;display:flex;flex-direction:column;justify-content:center}
-.lsmeta{display:flex;gap:14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6f686b;margin-bottom:14px}
-.lmarks{margin-left:auto;font-weight:700;color:#251f21}
+.lsmeta{display:flex;flex-wrap:nowrap;gap:0;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6f686b;margin-bottom:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lmarks{font-weight:700;color:#251f21}
 .lq{font-size:30px;font-weight:700;line-height:1.28;text-align:center;margin:0 auto 24px;max-width:680px}
 .lqen{display:block;font-style:italic;font-weight:400;font-size:19px;color:#4b4548;margin-top:10px}
 .lopts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:680px;margin:0 auto}
@@ -219,7 +219,7 @@ html,body{max-width:100%;overflow-x:hidden}
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='45';
+window.SLIDES_BUILD='46';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-bi-latihan.js","latihan"],
@@ -305,6 +305,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=45"></script>
+<script src="app.js?v=46"></script>
 </body>
 </html>

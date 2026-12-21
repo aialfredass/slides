@@ -492,8 +492,8 @@
     var cur = flat[qi], it = cur.it;
     var ansKey = modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + qi;
     var mine = latAns[ansKey];
-    var body, meta = '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + '</span><span>Soalan ' + it.n + '</span>'
-      + '<span class="lmarks">' + (it.marks || 1) + ' markah</span><span class="lkind">' + (isAns ? 'Jawapan' : 'Soalan') + '</span></div>';
+    var body, meta = '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + ' · Soalan ' + it.n + '</span>'
+      + '<span class="lmarks"> · ' + (it.marks || 1) + ' markah</span></div>';
 
     if (!isAns) {
       if (it.options && it.options.length) {
