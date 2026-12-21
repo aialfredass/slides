@@ -102,7 +102,8 @@
     bk.className = 'rev back';
     bk.textContent = 'Back';
     row.appendChild(bk);
-    top.appendChild(row);
+    var h1 = top.querySelector('h1');
+    if (h1) { top.insertBefore(row, h1); } else { top.appendChild(row); }
     if (!foot.children.length) foot.parentNode.removeChild(foot);
   }
   try { new MutationObserver(function(){ placeBack(); }).observe(app, {childList: true}); } catch(e){}
