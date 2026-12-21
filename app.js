@@ -564,9 +564,9 @@
       + (isAns ? '' : '<div class="lq">' + esc(it.q) + (it.qEn ? '<span class="lqen">' + esc(it.qEn) + '</span>' : '') + '</div>')
       + body
       + '</div>'
-      + '<div class="lnav"><button class="rev" id="prev" type="button">← Sebelum</button>'
+      + '<div class="lnav"><button class="rev larrow" id="prev" type="button" aria-label="Slaid sebelum">‹</button>'
       + '<span class="lpos">' + (sIdx + 1) + ' / ' + total + '</span>'
-      + '<button class="rev" id="next" type="button">Seterusnya →</button>'
+      + '<button class="rev larrow" id="next" type="button" aria-label="Slaid seterusnya">›</button>'
       + '<button class="rev" id="pdf" type="button">PDF</button>'
       + '<button class="rev" id="bk" type="button">← Chapters</button></div>'
       + '<div class="lbuild">' + esc(buildTag()) + '</div></div>';
