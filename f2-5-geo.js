@@ -1,4 +1,4 @@
-{id:"geo",group:"geo",groupName:"Geografi",name:"Geografi",lang:"BM",colour:"#5a4326",note:"KSSM Tingkatan 2 - 10 bab",chapters:[
+{id:"geo",group:"geo",groupName:"Geografi",name:"Geografi",lang:"BM",colour:"#5a4326",note:"KSSM Tingkatan 2 - 11 bab",chapters:[
 {t:"Skala dan Jarak",slides:[
 {kind:"opener",chap:"Bab 1 - Skala dan Jarak",title:"Skala dan Jarak",line:"Skala membolehkan kita menukar jarak kecil di peta menjadi jarak sebenar di permukaan bumi."},
 {kind:"index",title:"Kandungan bab ini",items:["Maksud skala","Tiga bentuk skala","Mengira jarak lurus","Jarak melengkung","Jarak jalan raya","Menukar unit","Skala besar dan kecil","Kepentingan skala"]},
