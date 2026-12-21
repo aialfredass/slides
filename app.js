@@ -52,9 +52,15 @@
     var c = s.chapters[ci], p = paperOf(s, ci);
     if (!c || !p) { document.body.innerHTML = '<p style="font:16px sans-serif;padding:24px">No paper for that chapter.</p>'; return true; }
     var st = document.createElement('style');
-    st.textContent = '@page{size:A4;margin:14mm} body{background:#fff} .q{break-inside:avoid;page-break-inside:avoid}'
-      + ' .sech{break-after:avoid;page-break-after:avoid} .pphead{break-after:avoid}'
-      + ' .pp.print .q{margin:0 0 18px} .dhead,.dfoot,#buildtag{display:none !important}';
+    st.textContent = '@page{size:A4;margin:14mm} body{background:#fff}'
+      + ' .pp.print .q{break-inside:avoid;page-break-inside:avoid;margin:0 0 18px}'
+      + ' .pp.print .qh{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}'
+      + ' .pp.print .opts{break-inside:avoid;page-break-inside:avoid}'
+      + ' .pp.print .opt{break-inside:avoid;page-break-inside:avoid}'
+      + ' .pp.print .space{break-inside:avoid;page-break-inside:avoid}'
+      + ' .pp.print .stim,.pp.print table,.pp.print svg{break-inside:avoid;page-break-inside:avoid}'
+      + ' .sech{break-after:avoid;page-break-after:avoid} .pphead{break-after:avoid;page-break-after:avoid}'
+      + ' .dhead,.dfoot,#buildtag{display:none !important}';
     document.head.appendChild(st);
     document.body.className = '';
     document.body.innerHTML = paperHtml(p, f, s, c, true);
