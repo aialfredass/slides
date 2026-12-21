@@ -181,6 +181,14 @@ html,body{max-width:100%;overflow-x:hidden}
 .pp.print .q{background:none;padding:0;border-radius:0;margin:0 0 26px}
 .pp.print .opts{gap:6px 14px}
 .pp.print .space.lines{background:repeating-linear-gradient(#fff 0 30px,#ddd 30px 31px)}
+.lpadWrap{max-width:680px;margin:0 auto;width:100%}
+.lpadBar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.lpbtn{padding:9px 15px;border-radius:12px;border:1px solid #ddd8d4;background:#fff;font-size:15px;font-weight:600;color:#585254}
+.lpbtn.on{background:#1d3b6f;border-color:#1d3b6f;color:#fff}
+.lpad{display:block;width:100%;height:clamp(210px,34vh,400px);background:#fff;border:1px solid #ddd8d4;border-radius:16px;touch-action:none;cursor:crosshair;background-image:linear-gradient(#ecebe8 1px,transparent 1px);background-size:100% 44px;background-position:0 43px}
+.lpadHint{font-size:13px;color:#8d888a;margin:8px 2px 0}
+.lmini{display:block;width:100%;max-width:420px;height:112px;background:#fff;border:1px solid #ddd8d4;border-radius:12px;margin-top:6px}
+.lslide.hasPad{justify-content:flex-start}
 .lslide{max-width:820px;margin:0 auto;background:#fff;border-radius:22px;padding:34px 30px;min-height:420px;display:flex;flex-direction:column;justify-content:center}
 .lsmeta{display:flex;gap:14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6f686b;margin-bottom:14px}
 .lmarks{margin-left:auto;font-weight:700;color:#251f21}
@@ -211,7 +219,7 @@ html,body{max-width:100%;overflow-x:hidden}
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='44';
+window.SLIDES_BUILD='45';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-bi-latihan.js","latihan"],
@@ -297,6 +305,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=44"></script>
+<script src="app.js?v=45"></script>
 </body>
 </html>

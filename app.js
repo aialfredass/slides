@@ -373,6 +373,105 @@
     return out;
   }
   var latAns = {};
+  var latHand = {};
+  try { var _h = localStorage.getItem('kssm-hand'); if (_h) latHand = JSON.parse(_h) || {}; } catch(e){ latHand = {}; }
+  function handSave(){ try { localStorage.setItem('kssm-hand', JSON.stringify(latHand)); } catch(e){} }
+  function needsPad(s){ return /maths|sains/.test(s.id || ''); }
+  function padStrokes(key){ return latHand[key] || []; }
+  function drawStrokes(cv, strokes){
+    var r = cv.getBoundingClientRect(); if (!r.width) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
+    var ctx = cv.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, r.width, r.height);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    strokes.forEach(function(st){
+      if (!st.p || st.p.length < 2) return;
+      ctx.beginPath();
+      ctx.lineWidth = Math.max(1.2, (st.w || 0.0035) * r.width);
+      ctx.strokeStyle = st.c || '#1d3b6f';
+      ctx.moveTo(st.p[0] * r.width, st.p[1] * r.height);
+      for (var i = 2; i < st.p.length; i += 2) ctx.lineTo(st.p[i] * r.width, st.p[i+1] * r.height);
+      ctx.stroke();
+    });
+  }
+  function wirePad(wrap, key){
+    var cv = wrap.querySelector('.lpad');
+    var strokes = latHand[key] || (latHand[key] = []);
+    var mode = 'pen', drawing = false, cur = null, penSeen = false;
+    function redraw(){ drawStrokes(cv, strokes); }
+    function pt(e){
+      var r = cv.getBoundingClientRect();
+      return [ (e.clientX - r.left) / Math.max(1, r.width), (e.clientY - r.top) / Math.max(1, r.height) ];
+    }
+    function eraseAt(x, y){
+      var hit = -1;
+      for (var i = strokes.length - 1; i >= 0 && hit < 0; i--){
+        var p = strokes[i].p || [];
+        for (var j = 0; j < p.length; j += 2){
+          var dx = p[j] - x, dy = (p[j+1] - y) * 0.6;
+          if (dx*dx + dy*dy < 0.0012) { hit = i; break; }
+        }
+      }
+      if (hit >= 0) { strokes.splice(hit, 1); handSave(); redraw(); }
+    }
+    cv.addEventListener('pointerdown', function(e){
+      if (e.pointerType === 'pen') penSeen = true;
+      if (e.pointerType === 'touch' && penSeen) return;
+      if (e.pointerType === 'touch' && (e.width || 0) > 28) return;
+      e.preventDefault();
+      try { cv.setPointerCapture(e.pointerId); } catch(err){}
+      var q = pt(e);
+      if (mode === 'erase') { drawing = true; eraseAt(q[0], q[1]); return; }
+      drawing = true;
+      cur = { w: 0.0035, c: '#1d3b6f', p: [q[0], q[1]] };
+      strokes.push(cur);
+      redraw();
+    });
+    cv.addEventListener('pointermove', function(e){
+      if (!drawing) return;
+      if (e.pointerType === 'touch' && penSeen) return;
+      e.preventDefault();
+      var q = pt(e);
+      if (mode === 'erase') { eraseAt(q[0], q[1]); return; }
+      if (!cur) return;
+      cur.p.push(q[0], q[1]);
+      var r = cv.getBoundingClientRect(), ctx = cv.getContext('2d');
+      var n = cur.p.length;
+      ctx.beginPath(); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      ctx.lineWidth = Math.max(1.2, cur.w * r.width); ctx.strokeStyle = cur.c;
+      ctx.moveTo(cur.p[n-4] * r.width, cur.p[n-3] * r.height);
+      ctx.lineTo(cur.p[n-2] * r.width, cur.p[n-1] * r.height);
+      ctx.stroke();
+    });
+    function end(e){
+      if (!drawing) return;
+      drawing = false;
+      if (cur && cur.p.length < 4 && mode === 'pen') { /* keep dot */ }
+      cur = null; handSave();
+    }
+    cv.addEventListener('pointerup', end);
+    cv.addEventListener('pointercancel', end);
+    cv.addEventListener('pointerleave', end);
+    wrap.querySelectorAll('.lpbtn').forEach(function(b){
+      b.onclick = function(){
+        var m = b.getAttribute('data-m'), a = b.getAttribute('data-a');
+        if (m) {
+          mode = m;
+          wrap.querySelectorAll('[data-m]').forEach(function(x){ x.classList.toggle('on', x === b); });
+          cv.style.cursor = (m === 'erase') ? 'cell' : 'crosshair';
+        } else if (a === 'undo') {
+          strokes.pop(); handSave(); redraw();
+        } else if (a === 'clear') {
+          strokes.length = 0; handSave(); redraw();
+        }
+      };
+    });
+    var t = null;
+    window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(redraw, 150); });
+    redraw();
+  }
   function latihanItem(){
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
@@ -402,20 +501,32 @@
           return '<button type="button" class="lopt' + (mine && mine.j === j ? (j === it.answer ? ' ok' : ' bad') : '') + '" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
         }).join('') + '</div>';
       } else {
+        if (needsPad(s)) {
+          body = '<div class="lpadWrap"><div class="lpadBar">'
+            + '<button type="button" class="lpbtn on" data-m="pen">Pen</button>'
+            + '<button type="button" class="lpbtn" data-m="erase">Padam</button>'
+            + '<button type="button" class="lpbtn" data-a="undo">Undo</button>'
+            + '<button type="button" class="lpbtn" data-a="clear">Kosongkan</button>'
+            + '</div><canvas class="lpad"></canvas>'
+            + '<div class="lpadHint">Tulis jalan kira anda di sini, kemudian tekan Semak.</div></div>'
+            + '<div class="lwaWrap"><button type="button" class="lsemak">Semak</button></div>';
+        } else {
         body = '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda">' + (mine && mine.text ? esc(mine.text) : '') + '</textarea>'
           + '<button type="button" class="lsemak">Semak</button></div>';
+        }
       }
     } else {
       var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
       var work = (it.working && it.working.length) ? '<div class="lwork">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
       var his = mine ? (mine.text != null ? esc(mine.text) : (mine.j != null ? String.fromCharCode(65 + mine.j) + '. ' + esc(it.options[mine.j]) : '')) : '';
-      body = '<div class="lqsmall">' + esc(it.q) + '</div>'
+      var padThumb = padStrokes(ansKey).length ? '<div class="lhis"><span class="lhisl">Kerja anda</span><canvas class="lmini"></canvas></div>' : '';
+      body = '<div class="lqsmall">' + esc(it.q) + '</div>' + padThumb
         + (his ? '<div class="lhis"><span class="lhisl">Jawapan anda</span><div>' + his + '</div></div>' : '')
         + '<div class="lansBox"><div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="lansBig">' + esc(ansTxt) + '</div>' + work + '</div>';
     }
 
     app.innerHTML = head
-      + '<div class="wrap"><div class="lslide">' + meta
+      + '<div class="wrap"><div class="lslide' + ((!isAns && !(it.options && it.options.length) && needsPad(s)) ? ' hasPad' : '') + '">' + meta
       + (isAns ? '' : '<div class="lq">' + esc(it.q) + (it.qEn ? '<span class="lqen">' + esc(it.qEn) + '</span>' : '') + '</div>')
       + body
       + '</div>'
@@ -444,8 +555,13 @@
         };
       });
     }
-    var ta = app.querySelector('.lwa'), sm = app.querySelector('.lsemak');
-    if (ta && sm) {
+    var ta = app.querySelector('.lwa'), sm = app.querySelector('.lsemak'), pad = app.querySelector('.lpadWrap');
+    var mini = app.querySelector('.lmini');
+    if (mini) drawStrokes(mini, padStrokes(ansKey));
+    if (pad) {
+      wirePad(pad, ansKey);
+      if (sm) sm.onclick = function(){ go(1); };
+    } else if (ta && sm) {
       var done = function(){ if (ta.value.trim()) { latAns[ansKey] = {text: ta.value.trim()}; go(1); } };
       sm.onclick = done;
       ta.onkeydown = function(e){ if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); done(); } };
