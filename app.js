@@ -1,20 +1,47 @@
 (function(){
   var D = window.SLIDES, app = document.getElementById('app');
-  var formId = D.forms[0].id, subjectId = null, idx = 0;
+  var formId = D.forms[0].id, subjectId = null, chapIdx = 0, sIdx = 0;
   function form(id){ for (var i=0;i<D.forms.length;i++) if (D.forms[i].id===id) return D.forms[i]; return D.forms[0]; }
   function subj(f,id){ for (var i=0;i<f.subjects.length;i++) if (f.subjects[i].id===id) return f.subjects[i]; return null; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
+  function en(s){ return s.lang === 'EN'; }
+
+  /* Build a 6-8 slide deck for one chapter */
+  function deck(s, c){
+    var e = en(s), qs = (c.quiz && c.quiz.length ? c.quiz : (c.pq ? [c.pq] : []));
+    var out = [];
+    out.push({kind:'opener', title:c.t, chap:c.n, teach:c.teach,
+      d:{type:'cycle', items:(c.terms||[]).map(function(t){return t[0];})}});
+    if (c.terms && c.terms.length) out.push({kind:'terms', title:(e?'Key terms':'Istilah penting'), terms:c.terms,
+      d:{type:'parts', items:c.terms.map(function(t){return t[0];})}});
+    if (c.rules && c.rules.length) out.push({kind:'teach', title:(e?'Rules and steps':'Hukum dan langkah'), rules:c.rules, d:c.d});
+    if (c.d) out.push({kind:'teach', title:(e?'How it works':'Cara ia berfungsi'), rules:(c.rules||[]).slice(0,3),
+      d:{type: (c.d.type==='cycle'?'flow':(c.d.type==='flow'?'steps':'cycle')), items:(c.d.items||[])}});
+    out.push({kind:'example', title:(e?'Worked example':'Contoh berjawab'), ex:c.ex,
+      d:{type:'formula', items:((c.ex&&c.ex.steps)||[]).slice(0,4)}});
+    for (var i=0;i<qs.length;i+=2){
+      out.push({kind:'quiz', title:(e?'Quiz':'Kuiz'), qs:qs.slice(i,i+2),
+        d:{type:'compare', items:qs.slice(i,i+2).map(function(q,k){return {label:(k+1)+'. '+(e?'Answer':'Jawapan'), v:60};})}});
+    }
+    return out;
+  }
+  function curDeck(){ var s = subj(form(formId), subjectId); return s ? deck(s, s.chapters[chapIdx]) : null; }
+
   function parseHash(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
     if (!p.length) return;
     var f = form(p[0]); formId = f.id;
-    if (p[1]) { var s = subj(f,p[1]); if (s) { subjectId = s.id; idx = Math.min(Math.max(parseInt(p[2]||'1',10)-1,0), s.chapters.length-1); } }
+    if (p[1]) { var s = subj(f,p[1]); if (s) { subjectId = s.id;
+      chapIdx = Math.min(Math.max(parseInt(p[2]||'1',10)-1,0), s.chapters.length-1);
+      var dv = deck(s, s.chapters[chapIdx]);
+      sIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), dv.length-1); } }
   }
   function setHash(push){
-    var h = '#/' + formId + (subjectId ? '/' + subjectId + '/' + (idx+1) : '');
+    var h = '#/' + formId + (subjectId ? '/' + subjectId + '/' + (chapIdx+1) + '/' + (sIdx+1) : '');
     if (location.hash === h) return;
     if (push) history.pushState(null,'',h); else history.replaceState(null,'',h);
   }
+
   function home(){
     document.body.classList.remove('clean');
     var f = form(formId);
@@ -22,87 +49,91 @@
       return '<button class="card" data-sub="'+s.id+'" style="--c:'+(s.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in">'
         + '<span class="nm">'+esc(s.name)+'</span><span class="sub">'+esc(s.note||'')+'</span>'
-        + '<span class="row"><span class="chip'+(s.lang==='EN'?' en':'')+'">'+esc(s.lang)+'</span>'
+        + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
         + '<span class="count">'+s.chapters.length+' chapter'+(s.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
     var tabs = D.forms.map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
-      + '<h1>Form 1 to 3, every subject. One slide per chapter.</h1>'
-      + '<p class="lede">Pick a form, then a subject. Each chapter opens as a teaching slide: what the chapter explains, the terms you need, the rules, a worked example, and one short check with the answer hidden until you tap.</p></div>'
+      + '<h1>Form 1 to 3, every subject. One deck per chapter.</h1>'
+      + '<p class="lede">Pick a form, then a subject, then a chapter. Each chapter is a deck: what you will learn, the key terms, teaching slides with animated diagrams, a worked example, and a quiz.</p></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Form">'+tabs+'</div><div class="grid">'+cards+'</div>'
       + '<div class="foot">Chapter titles follow the KSSM textbooks. Mathematics and Science come as separate Malay and English decks.</div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; setHash(true); home(); window.scrollTo(0,0); }; });
-    [].forEach.call(app.querySelectorAll('[data-sub]'), function(b){ b.onclick = function(){ subjectId = b.getAttribute('data-sub'); idx = 0; setHash(true); slide(); }; });
+    [].forEach.call(app.querySelectorAll('[data-sub]'), function(b){ b.onclick = function(){ subjectId = b.getAttribute('data-sub'); chapIdx = 0; sIdx = 0; setHash(true); slide(); }; });
   }
+
   function slide(){
     document.body.classList.remove('clean');
-    var f = form(formId), s = subj(f, subjectId);
-    if (!s) { home(); return; }
-    var c = s.chapters[idx], en = s.lang === 'EN';
-    var terms = (c.terms||[]).map(function(t){ return '<div class="term"><b>'+esc(t[0])+'</b> <span>— '+esc(t[1])+'</span></div>'; }).join('');
-    var rules = (c.rules||[]).map(function(r){ return '<li>'+esc(r)+'</li>'; }).join('');
-    var steps = ((c.ex&&c.ex.steps)||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('');
+    var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
+    var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
+    var vis = window.renderDiagram ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
+    var body = '';
+    if (sl.kind === 'opener'){
+      body = '<div class="lead"><div class="chap">'+esc(sl.chap||'')+'</div><h2>'+esc(sl.title)+'</h2>'
+        + '<p class="teach">'+esc(sl.teach||'')+'</p>'
+        + '<div class="pill">'+(e?'What you will learn':'Apa yang akan dipelajari')+'</div></div>';
+    } else if (sl.kind === 'terms'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><div class="terms">'
+        + sl.terms.map(function(t){ return '<div class="term"><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>'; }).join('')
+        + '</div></div>';
+    } else if (sl.kind === 'teach'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><ol class="rules">'
+        + (sl.rules||[]).map(function(r){ return '<li>'+esc(r)+'</li>'; }).join('') + '</ol></div>';
+    } else if (sl.kind === 'example'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
+        + '<p class="q">'+esc(sl.ex?sl.ex.q:'')+'</p><ol class="rules">'
+        + ((sl.ex&&sl.ex.steps)||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')
+        + '</ol><div class="ans"><span>'+(e?'Answer':'Jawapan')+'</span> '+esc(sl.ex?sl.ex.a:'')+'</div></div>';
+    } else if (sl.kind === 'quiz'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
+        + sl.qs.map(function(q,i){
+            return '<div class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
+              + '<button class="rev" type="button">'+(e?'Answer':'Jawapan')+'</button>'
+              + '<span class="pa" hidden>'+esc(q.a)+'</span></div>';
+          }).join('') + '</div>';
+    }
     var list = s.chapters.map(function(ch,i){
-      return '<li><button data-jump="'+i+'" aria-current="'+(i===idx)+'"><span class="n">'+(i+1)+'</span><span>'+esc(ch.t)+'</span></button></li>';
+      return '<li><button data-jump="'+i+'" aria-current="'+(i===chapIdx)+'"><span class="n">'+(i+1)+'</span><span>'+esc(ch.t)+'</span></button></li>';
     }).join('');
-    var qs = (c.quiz && c.quiz.length ? c.quiz : (c.pq ? [c.pq] : []));
-    var quizRows = qs.map(function(q,i){
-      return '<span class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
-        + '<button class="rev" type="button" data-q="'+i+'">'+(en?'Answer':'Jawapan')+'</button>'
-        + '<span class="pa" hidden>'+esc(q.a)+'</span></span>';
-    }).join('');
-    var vis = (window.renderDiagram ? window.renderDiagram(c, en) : '');
     app.innerHTML = '<div class="stage" style="--c:'+(s.colour||'#2b4a63')+'">'
       + '<div class="slide" id="sl">'
-      +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+'</span><span>'+(idx+1)+' / '+s.chapters.length+'</span></div>'
-      +   '<div class="chap">'+esc(c.n||('Chapter '+(idx+1)))+'</div>'
-      +   '<h2>'+esc(c.t)+'</h2>'
-      +   '<div class="main">'
-      +     '<div class="left">'
-      +       '<div><div class="h">'+(en?'What this chapter explains':'Apa bab ini terangkan')+'</div><p class="teach">'+esc(c.teach||'')+'</p></div>'
-      +       '<div><div class="h">'+(en?'Key terms':'Istilah penting')+'</div><div class="terms">'+terms+'</div></div>'
-      +     '</div>'
-      +     '<div class="vis" id="vis">'+vis+'</div>'
-      +   '</div>'
-      +   '<div class="exrow"><div><span class="lbl">'+(en?'Worked example':'Contoh berjawab')+'</span>'
-      +     '<p class="q">'+esc(c.ex?c.ex.q:'')+'</p><ol>'+steps+'</ol></div>'
-      +     '<div class="a">'+(en?'Answer: ':'Jawapan: ')+'<b>'+esc(c.ex?c.ex.a:'')+'</b></div></div>'
-      +   '<div class="quiz"><span class="h">'+(en?'Quiz':'Kuiz')+'</span>'+quizRows+'</div>'
+      +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span><span>'+(sIdx+1)+' / '+dv.length+'</span></div>'
+      +   '<div class="body"><div class="text">'+body+'</div><div class="vis">'+vis+'</div></div>'
+      +   '<div class="bar"><i style="width:'+((sIdx+1)/dv.length*100)+'%"></i></div>'
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
-      + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous chapter"'+(idx===0?' disabled':'')+'>‹</button>'
-      + '<button class="ctrl next" id="next" type="button" aria-label="Next chapter"'+(idx===s.chapters.length-1?' disabled':'')+'>›</button>'
+      + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
+      + '<button class="ctrl next" id="next" type="button" aria-label="Next slide">›</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
-      + '<div class="rot">Turn your phone sideways for a bigger slide</div>'
       + '</div>'
       + '<div class="sheet" id="sheet" hidden><div class="sheet-in">'
       +   '<div class="sheet-h"><b>'+esc(s.name)+' · '+s.chapters.length+' chapters</b><button class="rev" id="close" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
-      +   '<ol>'+list+'</ol>'
-      + '</div></div>';
-    document.getElementById('back').onclick = function(e){ e.stopPropagation(); subjectId = null; setHash(true); home(); };
-    document.getElementById('prev').onclick = function(e){ e.stopPropagation(); go(-1); };
-    document.getElementById('next').onclick = function(e){ e.stopPropagation(); go(1); };
-    document.getElementById('menu').onclick = function(e){ e.stopPropagation(); document.getElementById('sheet').hidden = false; };
+      +   '<ol>'+list+'</ol></div></div>';
+    document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); subjectId = null; setHash(true); home(); };
+    document.getElementById('prev').onclick = function(e2){ e2.stopPropagation(); go(-1); };
+    document.getElementById('next').onclick = function(e2){ e2.stopPropagation(); go(1); };
+    document.getElementById('menu').onclick = function(e2){ e2.stopPropagation(); document.getElementById('sheet').hidden = false; };
     document.getElementById('close').onclick = function(){ document.getElementById('sheet').hidden = true; };
-    document.getElementById('sheet').onclick = function(e){ if (e.target.id === 'sheet') e.currentTarget.hidden = true; };
-    [].forEach.call(document.querySelectorAll('.quiz .rev'), function(b){
-      b.onclick = function(e){
-        e.stopPropagation();
-        var pa = b.parentNode.querySelector('.pa');
-        pa.hidden = !pa.hidden;
-        b.textContent = pa.hidden ? (en?'Answer':'Jawapan') : (en?'Hide':'Sembunyi');
-      };
+    document.getElementById('sheet').onclick = function(e2){ if (e2.target.id === 'sheet') e2.currentTarget.hidden = true; };
+    [].forEach.call(document.querySelectorAll('.qrow .rev'), function(b){
+      b.onclick = function(e2){ e2.stopPropagation(); var pa = b.parentNode.querySelector('.pa');
+        pa.hidden = !pa.hidden; b.textContent = pa.hidden ? (e?'Answer':'Jawapan') : (e?'Hide':'Sembunyi'); };
     });
     document.getElementById('sl').onclick = function(){ document.body.classList.toggle('clean'); };
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
-      b.onclick = function(){ idx = parseInt(b.getAttribute('data-jump'),10); document.getElementById('sheet').hidden = true; setHash(true); slide(); };
+      b.onclick = function(){ chapIdx = parseInt(b.getAttribute('data-jump'),10); sIdx = 0; document.getElementById('sheet').hidden = true; setHash(true); slide(); };
     });
   }
+
   function go(d){
-    var s = subj(form(formId), subjectId), n = idx + d;
-    if (!s || n < 0 || n >= s.chapters.length) return;
-    idx = n; setHash(true); slide();
+    var s = subj(form(formId), subjectId); if (!s) return;
+    var dv = deck(s, s.chapters[chapIdx]);
+    var n = sIdx + d;
+    if (n < 0){ if (chapIdx > 0){ chapIdx--; sIdx = deck(s, s.chapters[chapIdx]).length - 1; } }
+    else if (n >= dv.length){ if (chapIdx < s.chapters.length - 1){ chapIdx++; sIdx = 0; } else return; }
+    else sIdx = n;
+    setHash(true); slide();
   }
   document.addEventListener('keydown', function(e){
     if (!subjectId) return;
