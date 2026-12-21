@@ -116,8 +116,26 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 </head>
 <body>
 <div id="app"></div>
-<script src="data.js?v=13"></script>
+<script>
+window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[]},{id:"f2",name:"Form 2",subjects:[]}]};
+var FILES=[["f3", "f3-1-maths-bm.js"], ["f3", "f3-2-maths-en.js"], ["f3", "f3-3-sains-bm.js"], ["f3", "f3-4-science-en.js"], ["f3", "f3-5-geo.js"], ["f3", "f3-6-sej.js"], ["f3", "f3-7-rbt.js"], ["f3", "f3-8-bi.js"], ["f3", "f3-9-bm.js"], ["f2", "f2-5-geo.js"], ["f2", "f2-6-sej.js"]];
+window.__dataReady=Promise.all(FILES.map(function(p){
+  return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
+    .then(function(t){
+      if(!t) return null;
+      try { var o=(new Function("return ("+t+")"))(); o.__form=p[0]; return o; }
+      catch(e){ console.warn("bad subject file",p[1],e); return null; }
+    });
+})).then(function(list){
+  list.filter(Boolean).forEach(function(o){
+    var fid=o.__form; delete o.__form;
+    var f=window.SLIDES.forms.filter(function(x){return x.id===fid;})[0];
+    if(f) f.subjects.push(o);
+  });
+  return window.SLIDES;
+});
+</script>
 <script src="diagram.js?v=13"></script>
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>
