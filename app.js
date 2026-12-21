@@ -685,7 +685,7 @@
       + body
       + '</div>'
       + '<div class="lnav"><button class="rev larrow" id="prev" type="button" aria-label="Slaid sebelum">‹</button>'
-      + '<span class="lpos">' + (sIdx + 1) + ' / ' + total + '</span>'
+      + '<span class="lpos">' + (qi + 1) + ' / ' + flat.length + '</span>'
       + '<button class="rev larrow" id="next" type="button" aria-label="Slaid seterusnya">›</button>'
       + '<button class="rev" id="pdf" type="button">PDF</button>'
       + '<button class="rev" id="bk" type="button">← Chapters</button></div>'
