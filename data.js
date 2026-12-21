@@ -1,5 +1,5 @@
 window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
-{id:"maths-bm",name:"Matematik (BM)",note:"KSSM Tingkatan 3 · 9 bab",lang:"BM",colour:"#2b4a63",chapters:[
+{id:"maths-bm",group:"maths",groupName:"Matematik",name:"Matematik (BM)",note:"KSSM Tingkatan 3 · 9 bab",lang:"BM",colour:"#2b4a63",chapters:[
 {n:"Bab 1",t:"Indeks",
  teach:"Indeks ialah cara menulis pendaraban berulang dengan ringkas. 2 × 2 × 2 ditulis 2³, iaitu asas 2 dengan indeks 3. Bab ini mengajar cara mengira dan mempermudahkan ungkapan berindeks.",
  terms:[["asas","nombor yang didarab berulang, contohnya 2 dalam 2³"],["indeks","bilangan kali asas didarab"],["indeks negatif","a⁻ⁿ bermaksud 1 ÷ aⁿ"],["indeks pecahan","a^(1/n) ialah punca ke-n bagi a"]],
@@ -64,7 +64,7 @@ window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
  ex:{q:"Cari kecerunan garis melalui (1, 2) dan (4, 11).",steps:["m = (11 − 2) ÷ (4 − 1)","m = 9 ÷ 3","m = 3"],a:"3"},
  pq:{q:"Cari persamaan garis lurus dengan kecerunan 2 dan pintasan-y 5.",a:"y = 2x + 5"}}
 ]},
-{id:"maths-en",name:"Mathematics (English)",note:"KSSM Form 3 · 9 chapters",lang:"EN",colour:"#3a4a2b",chapters:[
+{id:"maths-en",group:"maths",groupName:"Matematik",name:"Mathematics (English)",note:"KSSM Form 3 · 9 chapters",lang:"EN",colour:"#3a4a2b",chapters:[
 {n:"Chapter 1",t:"Indices",
  teach:"An index is a short way of writing repeated multiplication. 2 × 2 × 2 is written 2³, read as base 2 with index 3. This chapter shows how to calculate and simplify expressions that use indices.",
  terms:[["base","the number being multiplied, such as 2 in 2³"],["index","how many times the base is multiplied"],["negative index","a⁻ⁿ means 1 ÷ aⁿ"],["fractional index","a^(1/n) is the nth root of a"]],
@@ -129,7 +129,7 @@ window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
  ex:{q:"Find the gradient of the line through (1, 2) and (4, 11).",steps:["m = (11 − 2) ÷ (4 − 1)","m = 9 ÷ 3","m = 3"],a:"3"},
  pq:{q:"Find the equation of a straight line with gradient 2 and y-intercept 5.",a:"y = 2x + 5"}}
 ]},
-{id:"sains-bm",name:"Sains (BM)",note:"KSSM Tingkatan 3 · 10 bab",lang:"BM",colour:"#4a2b5e",chapters:[
+{id:"sains-bm",group:"sains",groupName:"Sains",name:"Sains (BM)",note:"KSSM Tingkatan 3 · 10 bab",lang:"BM",colour:"#4a2b5e",chapters:[
 {n:"Bab 1",t:"Rangsangan dan Gerak Balas",
  teach:"Badan bertindak balas terhadap perubahan di sekeliling melalui sistem saraf. Rangsangan dikesan oleh reseptor, dihantar sebagai impuls, dan gerak balas dilakukan oleh efektor.",
  terms:[["rangsangan","perubahan di persekitaran yang dikesan badan"],["reseptor","sel atau organ yang mengesan rangsangan"],["efektor","otot atau kelenjar yang melakukan gerak balas"],["gerak balas refleks","tindakan pantas tanpa kawalan otak"]],
@@ -201,7 +201,7 @@ window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
  ex:{q:"Mengapakah roket perlu membawa oksigen sendiri?",steps:["Angkasa lepas tidak mempunyai udara","Pembakaran bahan api roket memerlukan oksigen"],a:"Kerana tiada oksigen di angkasa untuk pembakaran"},
  pq:{q:"Nyatakan dua kegunaan satelit.",a:"Komunikasi dan ramalan cuaca"}}
 ]},
-{id:"sains-en",name:"Science (English)",note:"KSSM Form 3 · 10 chapters",lang:"EN",colour:"#1f5a4a",chapters:[
+{id:"sains-en",group:"sains",groupName:"Sains",name:"Science (English)",note:"KSSM Form 3 · 10 chapters",lang:"EN",colour:"#1f5a4a",chapters:[
 {n:"Chapter 1",t:"Stimuli and Responses",
  teach:"The body reacts to changes around it through the nervous system. Receptors detect a stimulus, the impulse travels along nerves, and an effector carries out the response.",
  terms:[["stimulus","a change in the surroundings that the body detects"],["receptor","a cell or organ that detects a stimulus"],["effector","a muscle or gland that carries out the response"],["reflex action","a fast response that does not wait for the brain"]],
