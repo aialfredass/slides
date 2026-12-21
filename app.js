@@ -45,9 +45,9 @@
     for (i=0;i<D.boards.length;i++) if (D.boards[i].id === p[0]) b = D.boards[i];
     if (b){
       boardId = b.id;
-      if (!p[1]) { formsView(); return; }
+      if (!p[1]) { formId = b.forms[0].id; subjectId = null; home(); return; }
       var f = findForm(b, p[1]);
-      if (!f) { formsView(); return; }
+      if (!f) { formId = b.forms[0].id; subjectId = null; home(); return; }
       formId = f.id;
       if (!p[2]) { subjectId = null; home(); return; }
       var s = subj(f, p[2]), g = groupOf(f, p[2]);
@@ -96,30 +96,12 @@
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM &amp; KSSR Slides</b></div>'
       + '<h1>Every chapter as a deck you can present.</h1>'
-      + '<p class="lede">Choose a curriculum. Inside, pick the year, then the subject, then the chapter.</p></div>'
+      + '<p class="lede">Choose a curriculum. Then pick a subject, and switch form or standard with the tabs at the top.</p></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div>'
       + '<div class="foot">Decks follow the textbook chapter by chapter.</div></div>';
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
       el.onclick = function(){ boardId = el.getAttribute('data-board'); location.hash = '#/' + boardId; window.scrollTo(0,0); };
     });
-  }
-
-  function formsView(){
-    var b = curBoard();
-    var rows = b.forms.map(function(f){
-      var n = f.subjects.length, ch = 0;
-      f.subjects.forEach(function(s){ ch += s.chapters.length; });
-      return '<li><button data-form="'+f.id+'"><span class="tt">'+esc(f.name)+'</span>'
-        + '<span class="len">'+(n ? n + ' subject' + (n===1?'':'s') + ' · ' + ch + ' chapters' : 'coming soon')+'</span></button></li>';
-    }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(b.name)+'</b></div>'
-      + '<h1>'+esc(b.name)+'</h1><p class="lede">'+esc(b.tagline||'')+'</p></div>'
-      + '<div class="wrap"><ol class="chaplist formlist">'+rows+'</ol>'
-      + '<div class="foot"><button class="rev bk" type="button">← KSSM &amp; KSSR</button></div></div>';
-    [].forEach.call(app.querySelectorAll('[data-form]'), function(el){
-      el.onclick = function(){ formId = el.getAttribute('data-form'); subjectId = null; location.hash = '#/' + boardId + '/' + formId; };
-    });
-    app.querySelector('.bk').onclick = function(){ location.hash = '#/'; };
   }
 
   function groups(f){
@@ -148,18 +130,24 @@
     }).join('');
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     var isPrimary = curBoard().id === 'kssr';
-    var head = isPrimary ? (esc(f.name) + ' subjects') : 'Form 1 to 3, every subject. One deck per chapter.';
+    var head = isPrimary ? (esc(f.name) + ' subjects') : (esc(f.name) + ' subjects');
     var lede = isPrimary
-      ? 'Pick a subject for ' + esc(f.name) + '. Mathematics, Science and Sejarah are in Chinese; Bahasa Melayu is in Malay and English is in English.'
-      : 'Pick a form, then a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.';
+      ? 'Pick a subject. Mathematics, Science and Sejarah are in Chinese; Bahasa Melayu is in Malay and English is in English.'
+      : 'Pick a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.';
     var empty = cards ? '' : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b><span>Each subject will list its textbook chapters here, and every chapter opens as its own deck. Nothing is published for '+esc(f.name)+' yet.</span></div>';
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
       + '<h1>'+head+'</h1>'
       + '<p class="lede">'+lede+'</p></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
       + '<div class="foot"><button class="rev bk" type="button">← '+esc(curBoard().name)+'</button> &nbsp; Chapter titles follow the textbook.</div></div>';
-    [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; location.hash = '#/' + boardId + '/' + formId; }; });
-    var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/' + boardId; };
+    [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){
+      var nf = b.getAttribute('data-form');
+      if (nf === formId) return;
+      formId = nf; subjectId = null;
+      location.hash = '#/' + boardId + '/' + formId;
+      window.scrollTo(0,0);
+    }; });
+    var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/'; };
     [].forEach.call(app.querySelectorAll('[data-group]'), function(b){ b.onclick = function(){
       var g = groupOf(f, b.getAttribute('data-group'));
       if (!g) return;
