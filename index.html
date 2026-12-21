@@ -21,8 +21,8 @@ html,body{margin:0;padding:0}
 body{background:var(--sand);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
 button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
-.wrap.top{padding:calc(18px + env(safe-area-inset-top)) 0 6px;display:flow-root}
-.brand{display:flex;align-items:center;gap:10px;padding:6px 0 6px 8px;cursor:pointer}
+.wrap.top{padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:6px;display:flow-root}
+.brand{display:flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer}
 .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);display:grid;place-items:center;flex:0 0 auto}
 .mark i{display:block;width:15px;height:3px;border-radius:2px;background:var(--sand);box-shadow:0 6px 0 var(--sand),0 12px 0 var(--sand)}
 .brand b{font-size:15px;font-weight:600}
@@ -288,7 +288,7 @@ html,body{max-width:100%;overflow-x:hidden}
 }
 
 @media (max-aspect-ratio:1/1){
-  body.clean .wrap.top{padding:calc(6px + env(safe-area-inset-top)) 0 0}
+  body.clean .wrap.top{padding-top:calc(6px + env(safe-area-inset-top));padding-bottom:0}
   body.clean .top h1{font-size:20px;margin:4px 0 2px}
   body.clean .top .lede{font-size:12px;margin:0}
   body.clean .top .backrow{margin:8px 0 0}
@@ -324,7 +324,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='98';
+window.SLIDES_BUILD='99';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -596,6 +596,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=98"></script>
+<script src="app.js?v=99"></script>
 </body>
 </html>
