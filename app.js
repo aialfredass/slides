@@ -355,6 +355,10 @@
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.6) go(dx < 0 ? 1 : -1);
   }, {passive:true});
   window.addEventListener('popstate', function(){ route(); });
+  window.addEventListener('slidesready', function(){
+    if (!location.hash || location.hash === '#/' || location.hash === '#') { boards(); return; }
+    if (document.querySelector('.empty')) route();
+  });
   function boot(){ route(); }
   if (window.__dataReady) window.__dataReady.then(boot).catch(boot); else boot();
 })();

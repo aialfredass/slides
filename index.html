@@ -147,10 +147,11 @@ window.__dataReady=Promise.all(FILES.map(function(p){
     window.SLIDES.boards.forEach(function(b){ b.forms.forEach(function(x){ if(x.id===fid) f=x; }); });
     if(f) f.subjects.push(o);
   });
+  window.dispatchEvent(new Event('slidesready'));
   return window.SLIDES;
 });
 </script>
 <script src="diagram.js?v=19"></script>
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
