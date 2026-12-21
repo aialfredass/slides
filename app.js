@@ -359,7 +359,7 @@
             return '<button type="button" class="opt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
           }).join('') + '</div>';
         } else if (print) {
-          var ruled = (it.space === 'lines') || (it.space !== 'blank' && !/maths|sains/.test(s.id || ''));
+          var ruled = (it.space === 'lines') || (!/maths|sains/.test(s.id || '') && sec.id !== 'A');
           var spH = ruled ? Math.max(114, Math.ceil((it.marks || 4) * 1.25) * 38) : Math.max(100, Math.ceil((it.marks || 4) * 1.1) * 30);
           var rl = '';
           if (ruled) { var rn = Math.max(1, Math.floor(spH / 31)); for (var ri = 0; ri < rn; ri++) rl += '<span class="rl" style="height:31px;border-bottom:1px solid #dcdcdc"></span>'; }
