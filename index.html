@@ -55,7 +55,7 @@ h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:20px 0 8px;font
 .body.single .text{max-width:56ch;margin:0 auto;width:100%}
 .body{position:relative;flex:1;display:grid;grid-template-columns:1fr 1.05fr;gap:2.4cqw;align-items:center;min-height:0;margin-top:1.4cqw}
 .text{display:flex;flex-direction:column;gap:1.4cqw;min-height:0}
-.vis{background:rgba(0,0,0,.17);border:.1cqw solid rgba(255,255,255,.2);border-radius:1.6cqw;padding:1.2cqw;display:flex;align-items:center;justify-content:center;min-height:0;height:100%}
+.vis{background:rgba(0,0,0,.17);border:.1cqw solid rgba(255,255,255,.2);border-radius:1.6cqw;padding:1.2cqw;display:flex;align-items:center;justify-content:center;width:100%;max-height:100%;aspect-ratio:1000/520;align-self:center;margin:0 auto}
 .vis svg{width:100%;height:100%}
 .chap{font-size:1.3cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.68)}
 .slide h2{font-size:4.2cqw;line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:600}
@@ -79,8 +79,8 @@ h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:20px 0 8px;font
 .bar i{display:block;height:100%;background:#fff;opacity:.85;transition:width .25s}
 .ctrl{position:absolute;z-index:3;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;display:grid;place-items:center;transition:opacity .25s,background .15s}
 .ctrl:hover{background:rgba(255,255,255,.3)}
-.ctrl.prev,.ctrl.next{width:46px;height:46px;font-size:20px;top:50%;transform:translateY(-50%)}
-.ctrl.prev{left:10px}.ctrl.next{right:10px}
+.ctrl.prev,.ctrl.next{width:46px;height:46px;font-size:20px;bottom:2.2cqw;top:auto;transform:none}
+.ctrl.prev{left:calc(50% - 62px)}.ctrl.next{left:calc(50% + 16px)}
 .ctrl.menu{right:12px;bottom:12px;padding:8px 14px;font-size:12px;font-weight:600;letter-spacing:.04em}
 .ctrl.back{left:12px;bottom:12px;padding:8px 14px;font-size:12px;font-weight:600}
 .ctrl[disabled]{opacity:.22}
@@ -116,8 +116,8 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 </head>
 <body>
 <div id="app"></div>
-<script src="data.js?v=8"></script>
-<script src="diagram.js?v=8"></script>
-<script src="app.js?v=8"></script>
+<script src="data.js?v=9"></script>
+<script src="diagram.js?v=9"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
