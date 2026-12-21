@@ -117,8 +117,8 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 <body>
 <div id="app"></div>
 <script>
-window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[]},{id:"f2",name:"Form 2",subjects:[]}]};
-var FILES=[["f3", "f3-1-maths-bm.js"], ["f3", "f3-2-maths-en.js"], ["f3", "f3-3-sains-bm.js"], ["f3", "f3-4-science-en.js"], ["f3", "f3-5-geo.js"], ["f3", "f3-6-sej.js"], ["f3", "f3-7-rbt.js"], ["f3", "f3-8-bi.js"], ["f3", "f3-9-bm.js"], ["f2", "f2-5-geo.js"], ["f2", "f2-6-sej.js"]];
+window.SLIDES={forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]};
+var FILES=[["f1", "f1-1-maths-bm.js"], ["f1", "f1-2-maths-en.js"], ["f1", "f1-3-sains-bm.js"], ["f1", "f1-4-sains-en.js"], ["f1", "f1-5-geo.js"], ["f1", "f1-6-sej.js"], ["f1", "f1-7-rbt.js"], ["f1", "f1-8-eng.js"], ["f2", "f2-1-maths-bm.js"], ["f2", "f2-2-maths-en.js"], ["f2", "f2-3-sains-bm.js"], ["f2", "f2-4-science-en.js"], ["f2", "f2-5-geo.js"], ["f2", "f2-6-sej.js"], ["f2", "f2-7-rbt.js"], ["f2", "f2-8-bi.js"], ["f2", "f2-9-bm.js"], ["f3", "f3-1-bm.js"], ["f3", "f3-2-eng.js"], ["f3", "f3-3-maths-bm.js"], ["f3", "f3-4-maths-en.js"], ["f3", "f3-5-geo.js"], ["f3", "f3-5-sains-bm.js"], ["f3", "f3-6-science-en.js"], ["f3", "f3-6-sej.js"], ["f3", "f3-7-rbt.js"]];
 window.__dataReady=Promise.all(FILES.map(function(p){
   return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
     .then(function(t){
@@ -135,7 +135,7 @@ window.__dataReady=Promise.all(FILES.map(function(p){
   return window.SLIDES;
 });
 </script>
-<script src="diagram.js?v=13"></script>
-<script src="app.js?v=16"></script>
+<script src="diagram.js?v=14"></script>
+<script src="app.js?v=17"></script>
 </body>
 </html>
