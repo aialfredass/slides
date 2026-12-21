@@ -345,7 +345,7 @@
   }
   function buildPdfDom(f, s, c, p){
     var d = document.createElement('div');
-    d.style.cssText = 'position:fixed;left:-20000px;top:0;width:794px;background:#fff;color:#111;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55';
+    d.style.cssText = 'position:fixed;left:-20000px;top:0;width:794px;box-sizing:border-box;padding:36px 34px;background:#fff;color:#111;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55';
     d.innerHTML = paperHtml(p, f, s, c, true);
     document.body.appendChild(d);
     return d;
