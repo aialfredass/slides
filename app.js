@@ -321,7 +321,7 @@
             return '<button type="button" class="opt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
           }).join('') + '</div>';
         } else if (print) {
-          h += '<div class="space ' + (it.space === 'lines' ? 'lines' : 'blank') + '" style="height:' + Math.max(70, (it.marks || 4) * 11) + 'px"></div>';
+          h += '<div class="space ' + (it.space === 'lines' ? 'lines' : 'blank') + '" style="height:' + (it.space === 'lines' ? Math.max(114, Math.ceil(((it.marks || 4) * 1.25)) * 38) : Math.max(100, Math.ceil(((it.marks || 4) * 1.1)) * 30)) + 'px"></div>';
         } else {
           h += '<div class="waWrap"><textarea class="wa" rows="' + ((it.marks || 4) > 6 ? 5 : 3) + '" placeholder="Tulis jawapan anda di sini"></textarea>'
             + '<button type="button" class="semak">Semak</button></div>';
@@ -382,17 +382,75 @@
   function exportPdf(f, s, c, p){
     var name = (s.name + ' ' + c.t).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
     var node = buildPdfDom(f, s, c, p);
-    return html2canvas(node, {scale: 2, backgroundColor: '#ffffff', windowWidth: 794}).then(function(canvas){
-      var pdf = new jspdf.jsPDF('p', 'pt', 'a4');
-      var pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight();
-      var img = canvas.toDataURL('image/jpeg', 0.9);
-      var ih = canvas.height * pw / canvas.width;
-      for (var y = 0; y < ih - 1; y += ph) {
-        if (y) pdf.addPage();
-        pdf.addImage(img, 'JPEG', 0, -y, pw, ih);
+    var pp = node.querySelector('.pp');
+    var W = 794, PAGE = Math.round(W * 297 / 210), PADT = 36, PADB = 30;
+    var limit = PAGE - PADB;
+
+    // One unit = something that must never be cut: a question with its answer space,
+    // a section heading together with its first question, the paper head, the answer sheet.
+    var units = [];
+    function push(el){ if (el) units.push({ el: el, h: Math.ceil(el.getBoundingClientRect().height) }); }
+    var head = pp.querySelector('.pphead');
+    if (head) push(head);
+    [].forEach.call(pp.children, function(child){
+      if (child === head) return;
+      if (!child.classList || !child.classList.contains('sec')) { push(child); return; }
+      var sech = child.querySelector('.sech');
+      var qs = [].slice.call(child.querySelectorAll('.q'));
+      var others = [].slice.call(child.children).filter(function(x){ return x !== sech && qs.indexOf(x) < 0; });
+      if (sech && qs.length){
+        var wrap = document.createElement('div');
+        wrap.className = 'pdfunit';
+        wrap.appendChild(sech.cloneNode(true));
+        wrap.appendChild(qs[0].cloneNode(true));
+        node.appendChild(wrap);
+        push(wrap);
+        qs.slice(1).forEach(function(q){ push(q); });
+      } else {
+        qs.forEach(function(q){ push(q); });
       }
+      others.forEach(function(o){ push(o); });
+    });
+
+    // Greedy fill: a new page starts only between units.
+    var pages = [], cur = [], used = 0;
+    units.forEach(function(u){
+      if (cur.length && used + u.h > limit) { pages.push(cur); cur = []; used = 0; }
+      cur.push(u); used += u.h;
+    });
+    if (cur.length) pages.push(cur);
+
+    var pdf = new jspdf.jsPDF('p', 'pt', 'a4');
+    var pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight();
+    var appEl = document.getElementById('app');
+    var prevVis = appEl ? appEl.style.visibility : null;
+    if (appEl) appEl.style.visibility = 'hidden';
+    var jobs = pages.map(function(pageUnits, i){
+      var page = document.createElement('div');
+      page.style.cssText = 'position:fixed;left:-20000px;top:0;width:' + W + 'px;height:' + PAGE + 'px;box-sizing:border-box;'
+        + 'padding:' + PADT + 'px 34px ' + PADB + 'px;background:#fff;color:#111;overflow:hidden;'
+        + 'font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;'
+        + 'font-size:15px;line-height:1.55';
+      var inner = document.createElement('div');
+      inner.className = 'pp print';
+      pageUnits.forEach(function(u){ inner.appendChild(u.el.cloneNode(true)); });
+      page.appendChild(inner);
+      document.body.appendChild(page);
+      return html2canvas(page, {scale: 2, backgroundColor: '#ffffff', width: W, height: PAGE}).then(function(canvas){
+        if (i) pdf.addPage();
+        var img = canvas.toDataURL('image/jpeg', 0.92);
+        pdf.addImage(img, 'JPEG', 0, 0, pw, ph);
+        document.body.removeChild(page);
+      });
+    });
+
+    return Promise.all(jobs).then(function(){
+      if (appEl) appEl.style.visibility = prevVis || '';
       document.body.removeChild(node);
-      return {pdf: pdf, name: name};
+      return {pdf: pdf, name: name, pages: pages.length};
+    }, function(e){
+      if (appEl) appEl.style.visibility = prevVis || '';
+      throw e;
     });
   }
 
