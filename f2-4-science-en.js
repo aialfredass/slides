@@ -30,6 +30,7 @@
 {kind:"idea",title:"Food chains",line:"A food chain shows the path of energy from plants to animals.",d:{type:"flow",items:["Grass","Grasshopper","Bird","Snake"]}},
 {kind:"idea",title:"Food webs",line:"A food web is formed from several linked food chains.",d:{type:"cycle",items:["Many chains","Linked together","Several paths","Energy flows"]}},
 {kind:"idea",title:"Food pyramids",line:"A food pyramid shows energy decreasing at each level.",d:{type:"steps",items:["Producers at the base","First consumers","Second consumers","Energy decreases"]}},
+{kind:"idea",title:"Organisms depend on one another",line:"Organisms in an ecosystem depend on each other for food, shelter and protection.",d:{type:"compare",items:["Food","Shelter","Protection","Seed dispersal"]}},
 {kind:"idea",title:"Symbiosis",line:"Symbiosis is a close relationship between two different organisms.",d:{type:"compare",items:["Mutualism","Commensalism","Parasitism","Two organisms"]}},
 {kind:"idea",title:"Examples of symbiosis",line:"Each type of symbiosis affects the organisms differently.",d:{type:"parts",items:["Termites and protozoa","Clownfish and anemone","Rafflesia and flies","Fleas and humans"]}},
 {kind:"idea",title:"Abiotic factors",line:"Light, temperature, water and soil affect life in an ecosystem.",d:{type:"layers",items:["Sunlight","Temperature","Water","Soil"]}},
@@ -58,6 +59,8 @@
 {kind:"idea",title:"The food pyramid",line:"The food pyramid shows how much of each food group to eat.",d:{type:"parts",items:["Carbohydrates","Fruit and vegetables","Protein","A little fat"]}},
 {kind:"idea",title:"Food tests",line:"Each nutrient is tested with a different test solution.",d:{type:"compare",items:["Starch test","Glucose test","Protein test","Fat test"]}},
 {kind:"idea",title:"Effects of deficiency",line:"A lack of a nutrient causes a particular deficiency disease.",d:{type:"layers",items:["Lack of protein","Lack of vitamin C","Lack of iron","Lack of calcium"]}},
+{kind:"idea",title:"Absorption and transport of nutrients",line:"Nutrients are absorbed in the small intestine and carried by blood around the body.",d:{type:"flow",items:["Small intestine","Villi","Blood","Body cells"]}},
+{kind:"idea",title:"Defecation",line:"Undigested material is removed as faeces through the large intestine.",d:{type:"steps",items:["Large intestine","Water absorbed","Faeces formed","Removed from body"]}},
 {kind:"idea",title:"Digestion",line:"Food is digested through several organs in order.",d:{type:"flow",items:["Mouth","Oesophagus","Stomach","Small intestine"]}},
 {kind:"idea",title:"A balanced diet",line:"A balanced diet chooses the right food and the right portion size.",d:{type:"cycle",items:["Choose food","Portion size","Meal times","Health"]}},
 {kind:"idea",title:"Chapter summary",line:"Enough nutrients support energy, growth and health.",d:{type:"cycle",items:["Nutrients","Energy","Growth","Health"]}},
@@ -80,6 +83,8 @@
 {kind:"idea",title:"Non-infectious diseases",line:"Non-infectious diseases are linked to lifestyle.",d:{type:"layers",items:["Diabetes","Hypertension","Obesity","Cancer"]}},
 {kind:"idea",title:"Prevention",line:"Disease is prevented through healthy daily habits.",d:{type:"cycle",items:["Eat healthily","Exercise","Do not smoke","Health checks"]}},
 {kind:"idea",title:"Personal hygiene",line:"Personal hygiene prevents infection and skin disease.",d:{type:"steps",items:["Shower daily","Brush your teeth","Wash your hands","Clean clothes"]}},
+{kind:"idea",title:"Body defence: the first line",line:"Skin, mucus and tears stop pathogens from entering the body.",d:{type:"parts",items:["Skin","Mucus","Tears","Stomach acid"]}},
+{kind:"idea",title:"Body defence: antibodies",line:"White blood cells engulf pathogens and produce antibodies to fight them.",d:{type:"cycle",items:["Pathogen enters","White blood cells","Antibodies made","Pathogen defeated"]}},
 {kind:"idea",title:"First aid",line:"Early first aid reduces the harm from an injury.",d:{type:"parts",items:["Small cuts","Burns","Sprains","Get help"]}},
 {kind:"idea",title:"The role of the community",line:"Community health is protected by several groups working together.",d:{type:"compare",items:["Clinics and hospitals","Schools","Families","Health campaigns"]}},
 {kind:"idea",title:"Chapter summary",line:"Looking after yourself and preventing disease keeps life productive.",d:{type:"cycle",items:["Look after yourself","Avoid disease","Healthy","Productive"]}},
@@ -87,8 +92,8 @@
 {kind:"example",title:"Worked example",ex:{q:"How can dengue fever be prevented in a housing area?",steps:["Identify the cause: Aedes mosquitoes breed in stagnant water.","Remove standing water from containers and drains.","Use mosquito repellent or nets.","Get treatment quickly if a fever lasts."],a:"By removing stagnant water, protecting against mosquito bites and getting early treatment."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is the vector for dengue fever?",a:"The Aedes mosquito."},{q:"What does a vaccine do?",a:"It makes the body build antibodies to fight a disease."},{q:"Give two ways to prevent non-infectious disease.",a:"Eat a balanced diet and exercise regularly."}]}
 ]},
-{t:"Water and Solutions",slides:[
-{kind:"opener",chap:"Chapter 5 - Water and Solutions",title:"Water and Solutions",line:"Water is an important solvent, and this chapter covers solutions, dissolving rates and separating mixtures."},
+{t:"Water and Solution",slides:[
+{kind:"opener",chap:"Chapter 5 - Water and Solution",title:"Water and Solution",line:"Water is an important solvent, and this chapter covers solutions, dissolving rates and separating mixtures."},
 {kind:"index",title:"What this chapter covers",items:["Properties of water","Water as a solvent","Solutions and suspensions","Saturated solutions","Rate of dissolving","Separating mixtures","Hardness of water","Water treatment"]},
 {kind:"idea",title:"Properties of water",line:"Water is a colourless, odourless liquid that all life needs.",d:{type:"parts",items:["A liquid","Colourless","Odourless","Natural solvent"]}},
 {kind:"idea",title:"Water as a solvent",line:"Water dissolves many substances, so it is called the universal solvent.",d:{type:"layers",items:["Universal solvent","Dissolves sugar","Dissolves salt","Many substances dissolve"]}},
@@ -162,6 +167,7 @@
 {kind:"idea",title:"Friction",line:"Friction opposes motion and produces heat.",d:{type:"layers",items:["Opposes motion","Produces heat","Reduces wear","Needs lubrication"]}},
 {kind:"idea",title:"Balanced forces",line:"Forces are balanced when two forces are equal and opposite.",d:{type:"steps",items:["Forces equal in size","Opposite in direction","No movement","Object stays still"]}},
 {kind:"idea",title:"Unbalanced forces",line:"Unbalanced forces make an object move or change direction.",d:{type:"flow",items:["One force is larger","Object moves","Acceleration happens","Direction of force"]}},
+{kind:"idea",title:"Effects of force",line:"A force can change the shape, the speed or the direction of an object.",d:{type:"compare",items:["Change shape","Change speed","Change direction","Change size"]}},
 {kind:"idea",title:"Pressure",line:"Pressure is force acting on a unit of area.",d:{type:"formula",items:["P = F/A","Unit pascal","Small area","Large pressure"]}},
 {kind:"idea",title:"Uses of pressure",line:"Shape and area change the pressure produced.",d:{type:"parts",items:["Sharp knife","Snow shoes","Plant thorns","Hydraulic pump"]}},
 {kind:"idea",title:"Types of motion",line:"Motion can be at constant speed, accelerating or slowing down.",d:{type:"compare",items:["Constant speed","Acceleration","Deceleration","At rest"]}},
@@ -184,6 +190,7 @@
 {kind:"idea",title:"Conduction",line:"Conduction is heat transfer through solids in contact.",d:{type:"parts",items:["Solid material","Particles in contact","Metals conduct well","Wood conducts poorly"]}},
 {kind:"idea",title:"Convection",line:"Convection happens when warm liquid or gas rises and cool liquid sinks.",d:{type:"flow",items:["Liquid heated","Rises to the top","Cools and sinks","Circulation starts"]}},
 {kind:"idea",title:"Radiation",line:"Radiation transfers heat without any medium.",d:{type:"steps",items:["No medium needed","Heat radiated","Black surfaces absorb","Shiny surfaces reflect"]}},
+{kind:"idea",title:"Surfaces and heat",line:"Dark surfaces absorb and release heat faster than light shiny surfaces.",d:{type:"layers",items:["Dark surface","Absorbs heat fast","Shiny surface","Reflects heat"]}},
 {kind:"idea",title:"Conductors and insulators",line:"Metals conduct heat well while wood and plastic do not.",d:{type:"compare",items:["Metals","Wood","Plastic","Trapped air"]}},
 {kind:"idea",title:"Uses of insulation",line:"Insulation keeps heat in or out of containers and clothing.",d:{type:"parts",items:["Thermos flask","Gloves","Thick clothes","House insulation"]}},
 {kind:"idea",title:"Expansion and contraction",line:"Materials expand when heated and contract when cooled.",d:{type:"layers",items:["Heated","Expands","Cooled","Contracts"]}},
@@ -263,8 +270,8 @@
 {kind:"example",title:"Worked example",ex:{q:"Why do the planets stay in orbit instead of flying off into space?",steps:["The Sun has a very large mass.","A large mass produces a strong gravitational pull.","Gravity pulls the planets towards the Sun.","The planets move fast, so they orbit instead of falling in."],a:"Because the Sun's strong gravity pulls on the planets while they move quickly, so they orbit and do not fly away."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"How many planets are in the solar system?",a:"Eight planets."},{q:"Which planet is closest to the Sun?",a:"Mercury."},{q:"What are communication satellites used for?",a:"Sending telephone, television and internet signals between distant places."}]}
 ]},
-{t:"Meteoroids, Asteroids and Comets",slides:[
-{kind:"opener",chap:"Chapter 13 - Meteoroids, Asteroids and Comets",title:"Meteoroids, Asteroids and Comets",line:"Small bodies in the solar system orbit the Sun and sometimes enter Earth's atmosphere."},
+{t:"Meteoroid, Asteroid, Comet",slides:[
+{kind:"opener",chap:"Chapter 13 - Meteoroid, Asteroid, Comet",title:"Meteoroid, Asteroid, Comet",line:"Small bodies in the solar system orbit the Sun and sometimes enter Earth's atmosphere."},
 {kind:"index",title:"What this chapter covers",items:["Small bodies in the solar system","Meteoroids","Meteors","Meteorites","Asteroids","Comets","Comet tails","Impact effects"]},
 {kind:"idea",title:"Small bodies in the solar system",line:"The solar system also contains small bodies besides the planets.",d:{type:"parts",items:["Meteoroids","Asteroids","Comets","Space dust"]}},
 {kind:"idea",title:"Meteoroids",line:"A meteoroid is a piece of rock travelling in space.",d:{type:"steps",items:["Piece of rock","Enters the atmosphere","Rubs against the air","Burns up"]}},
