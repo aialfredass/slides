@@ -1,7 +1,18 @@
 (function(){
   var D = window.SLIDES, app = document.getElementById('app');
-  var formId = D.forms[0].id, subjectId = null, chapIdx = 0, sIdx = 0;
-  function form(id){ for (var i=0;i<D.forms.length;i++) if (D.forms[i].id===id) return D.forms[i]; return D.forms[0]; }
+  if (!D.boards) D.boards = [{id:'kssm', name:'KSSM', forms:D.forms||[]}];
+  var boardId = D.boards[0].id;
+  var formId = D.boards[0].forms[0].id, subjectId = null, chapIdx = 0, sIdx = 0;
+  function board(id){ for (var i=0;i<D.boards.length;i++) if (D.boards[i].id===id) return D.boards[i]; return D.boards[0]; }
+  function curBoard(){ return board(boardId); }
+  function forms(){ return curBoard().forms; }
+  function findForm(b,id){ for (var j=0;j<b.forms.length;j++) if (b.forms[j].id===id) return b.forms[j]; return null; }
+  function form(id){
+    for (var i=0;i<D.boards.length;i++) for (var j=0;j<D.boards[i].forms.length;j++){
+      if (D.boards[i].forms[j].id===id){ boardId = D.boards[i].id; return D.boards[i].forms[j]; }
+    }
+    return forms()[0];
+  }
   function subj(f,id){ for (var i=0;i<f.subjects.length;i++) if (f.subjects[i].id===id) return f.subjects[i]; return null; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
   function en(s){ return s.lang === 'EN'; }
@@ -28,25 +39,86 @@
 
   function route(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
-    if (!p.length) { subjectId = null; home(); return; }
-    var f = form(p[0]); formId = f.id;
+    if (!p.length) { boards(); return; }
+    var b = null, i;
+    for (i=0;i<D.boards.length;i++) if (D.boards[i].id === p[0]) b = D.boards[i];
+    if (b){
+      boardId = b.id;
+      if (!p[1]) { formsView(); return; }
+      var f = findForm(b, p[1]);
+      if (!f) { formsView(); return; }
+      formId = f.id;
+      if (!p[2]) { subjectId = null; home(); return; }
+      var s = subj(f, p[2]), g = groupOf(f, p[2]);
+      if (s && p[3]) {
+        subjectId = s.id;
+        chapIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), s.chapters.length-1);
+        var dv = deck(s, s.chapters[chapIdx]);
+        sIdx = Math.min(Math.max(parseInt(p[4]||'1',10)-1,0), dv.length-1);
+        slide(); return;
+      }
+      if (s) { subjectId = s.id; chapters(); return; }
+      if (g) { subjectId = g.key; langPick(); return; }
+      subjectId = null; home(); return;
+    }
+    /* legacy links without a board */
+    var lf = form(p[0]);
     if (!p[1]) { subjectId = null; home(); return; }
-    var s = subj(f, p[1]), g = groupOf(f, p[1]);
-    if (s && p[2]) {
-      subjectId = s.id;
-      chapIdx = Math.min(Math.max(parseInt(p[2]||'1',10)-1,0), s.chapters.length-1);
-      var dv = deck(s, s.chapters[chapIdx]);
-      sIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), dv.length-1);
+    var ls = subj(lf, p[1]), lg = groupOf(lf, p[1]);
+    if (ls && p[2]) {
+      subjectId = ls.id;
+      chapIdx = Math.min(Math.max(parseInt(p[2]||'1',10)-1,0), ls.chapters.length-1);
+      var lv = deck(ls, ls.chapters[chapIdx]);
+      sIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), lv.length-1);
       slide(); return;
     }
-    if (s) { subjectId = s.id; chapters(); return; }
-    if (g) { subjectId = g.key; langPick(); return; }
+    if (ls) { subjectId = ls.id; chapters(); return; }
+    if (lg) { subjectId = lg.key; langPick(); return; }
     home();
   }
   function setHash(push){
-    var h = '#/' + formId + (subjectId ? '/' + subjectId + '/' + (chapIdx+1) + '/' + (sIdx+1) : '');
+    var h = '#/' + boardId + '/' + formId + (subjectId ? '/' + subjectId + '/' + (chapIdx+1) + '/' + (sIdx+1) : '');
     if (location.hash === h) return;
     if (push) history.pushState(null,'',h); else history.replaceState(null,'',h);
+  }
+
+  function boards(){
+    var cards = D.boards.map(function(b){
+      var n = 0;
+      b.forms.forEach(function(f){ n += f.subjects.length; });
+      var formsLabel = b.forms.length + (b.id === 'kssr' ? ' standards' : ' forms');
+      return '<button class="board" data-board="'+b.id+'">'
+        + '<span class="bname">'+esc(b.name)+'</span>'
+        + '<span class="btag">'+esc(b.tagline||'')+'</span>'
+        + '<span class="bmeta">'+formsLabel+' · '+n+' subject'+(n===1?'':'s')+'</span>'
+        + '<span class="bgo">Open →</span></button>';
+    }).join('');
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM &amp; KSSR Slides</b></div>'
+      + '<h1>Every chapter as a deck you can present.</h1>'
+      + '<p class="lede">Choose a curriculum. Inside, pick the year, then the subject, then the chapter.</p></div>'
+      + '<div class="wrap"><div class="boards">'+cards+'</div>'
+      + '<div class="foot">Decks follow the textbook chapter by chapter.</div></div>';
+    [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
+      el.onclick = function(){ boardId = el.getAttribute('data-board'); location.hash = '#/' + boardId; window.scrollTo(0,0); };
+    });
+  }
+
+  function formsView(){
+    var b = curBoard();
+    var rows = b.forms.map(function(f){
+      var n = f.subjects.length, ch = 0;
+      f.subjects.forEach(function(s){ ch += s.chapters.length; });
+      return '<li><button data-form="'+f.id+'"><span class="tt">'+esc(f.name)+'</span>'
+        + '<span class="len">'+(n ? n + ' subject' + (n===1?'':'s') + ' · ' + ch + ' chapters' : 'coming soon')+'</span></button></li>';
+    }).join('');
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(b.name)+'</b></div>'
+      + '<h1>'+esc(b.name)+'</h1><p class="lede">'+esc(b.tagline||'')+'</p></div>'
+      + '<div class="wrap"><ol class="chaplist formlist">'+rows+'</ol>'
+      + '<div class="foot"><button class="rev bk" type="button">← KSSM &amp; KSSR</button></div></div>';
+    [].forEach.call(app.querySelectorAll('[data-form]'), function(el){
+      el.onclick = function(){ formId = el.getAttribute('data-form'); subjectId = null; location.hash = '#/' + boardId + '/' + formId; };
+    });
+    app.querySelector('.bk').onclick = function(){ location.hash = '#/'; };
   }
 
   function groups(f){
@@ -73,13 +145,14 @@
         + '<span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
-    var tabs = D.forms.map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
+    var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
       + '<h1>Form 1 to 3, every subject. One deck per chapter.</h1>'
       + '<p class="lede">Pick a form, then a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.</p></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Form">'+tabs+'</div><div class="grid">'+cards+'</div>'
-      + '<div class="foot">Chapter titles follow the KSSM textbooks.</div></div>';
-    [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; setHash(true); home(); window.scrollTo(0,0); }; });
+      + '<div class="foot"><button class="rev bk" type="button">← '+esc(curBoard().name)+'</button> &nbsp; Chapter titles follow the textbook.</div></div>';
+    [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; location.hash = '#/' + boardId + '/' + formId; }; });
+    var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/' + boardId; };
     [].forEach.call(app.querySelectorAll('[data-group]'), function(b){ b.onclick = function(){
       var g = groupOf(f, b.getAttribute('data-group'));
       if (!g) return;
@@ -103,7 +176,7 @@
       + '<div class="wrap"><div class="grid">'+cards+'</div>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-lang]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + b.getAttribute('data-lang'); }; });
-    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + formId; };
+    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + formId; };
   }
 
   function chapters(){
@@ -117,7 +190,7 @@
       + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-chap]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + subjectId + '/' + (parseInt(b.getAttribute('data-chap'),10)+1) + '/1'; }; });
-    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + formId; };
+    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + formId; };
   }
 
   function slide(){
@@ -188,7 +261,7 @@
       + '<div class="sheet" id="sheet" hidden><div class="sheet-in">'
       +   '<div class="sheet-h"><b>'+esc(s.name)+' · '+s.chapters.length+' chapters</b><button class="rev" id="close" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
       +   '<ol>'+list+'</ol></div></div>';
-    document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + formId + '/' + subjectId; };
+    document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/' + formId + '/' + subjectId; };
     document.getElementById('prev').onclick = function(e2){ e2.stopPropagation(); go(-1); };
     document.getElementById('next').onclick = function(e2){ e2.stopPropagation(); go(1); };
     document.getElementById('menu').onclick = function(e2){ e2.stopPropagation(); document.getElementById('sheet').hidden = false; };
@@ -277,7 +350,7 @@
     if (!subjectId) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(1); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
-    else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { location.hash = '#/' + formId + '/' + subjectId; } }
+    else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { location.hash = '#/' + boardId + '/' + formId + '/' + subjectId; } }
     else if (e.key === 'p' || e.key === 'P') { document.body.classList.toggle('clean'); }
   });
   var tx = 0, ty = 0;
