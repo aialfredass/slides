@@ -361,7 +361,9 @@
         } else if (print) {
           var ruled = (it.space === 'lines') || (it.space !== 'blank' && !/maths|sains/.test(s.id || ''));
           var spH = ruled ? Math.max(114, Math.ceil((it.marks || 4) * 1.25) * 38) : Math.max(100, Math.ceil((it.marks || 4) * 1.1) * 30);
-          h += '<div class="space ' + (ruled ? 'lines' : 'blank') + '" style="height:' + spH + 'px"></div>';
+          var rl = '';
+          if (ruled) { var rn = Math.max(1, Math.floor(spH / 31)); for (var ri = 0; ri < rn; ri++) rl += '<span class="rl" style="height:31px;border-bottom:1px solid #dcdcdc"></span>'; }
+          h += '<div class="space ' + (ruled ? 'lines' : 'blank') + '" style="height:' + spH + 'px">' + rl + '</div>';
         } else {
           h += '<div class="waWrap"><textarea class="wa" rows="' + ((it.marks || 4) > 6 ? 5 : 3) + '" placeholder="Tulis jawapan anda di sini"></textarea>'
             + '<button type="button" class="semak">Semak</button></div>';
