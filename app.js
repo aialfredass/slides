@@ -19,6 +19,10 @@
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
   function en(s){ return s.lang === 'EN'; }
   function zh(s){ return s.lang === 'ZH'; }
+  // iPhone/iPad Safari (incl. iPadOS, which reports Macintosh): the print sheet is a dead end there,
+  // so the PDF button hands a real PDF file to the share sheet instead.
+  var IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent || '')
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
   /* Build a 6-8 slide deck for one chapter */
   function deck(s, c){
@@ -72,7 +76,16 @@
     bar.innerHTML = '<button id="pp" type="button">Save as PDF</button>';
     document.body.appendChild(bar);
     var pb2 = document.getElementById('pp');
-    if (pb2) pb2.onclick = function(){ try { window.print(); } catch (e) {} };
+    if (pb2){
+      if (IS_IOS){
+        // Reached from an old tab or a bookmark: never send an iPhone to the print sheet.
+        var k = pdfKey(f, s);
+        if (pdfState.key === k && pdfState.file) { pdfLabel(pb2, 'Save PDF', true); setPdfHint(pb2, 'Tap Save PDF, then choose Save to Files.'); }
+        pb2.onclick = function(){ iosPdf(pb2, f, s, c, p); };
+      } else {
+        pb2.onclick = function(){ try { window.print(); } catch (e) {} };
+      }
+    }
     var st2 = document.createElement('style');
     st2.textContent = '.pbar{position:fixed;right:14px;bottom:14px;z-index:99}'
       + '.pbar button{font:600 15px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;'
@@ -422,7 +435,7 @@
     document.body.appendChild(d);
     return d;
   }
-  function exportPdf(f, s, c, p){
+  function exportPdf(f, s, c, p, onProgress){
     var name = (s.name + ' ' + c.t).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
     var node = buildPdfDom(f, s, c, p);
     var pp = node.querySelector('.pp');
@@ -470,7 +483,13 @@
     var appEl = document.getElementById('app');
     var prevVis = appEl ? appEl.style.visibility : null;
     if (appEl) appEl.style.visibility = 'hidden';
-    var jobs = pages.map(function(pageUnits, i){
+    // One page at a time: a phone cannot hold a dozen full-page canvases at once.
+    // Pages are filled by measuring the real rendered height, so a question can never be
+    // split across a page break even when a measured height drifts by a pixel or two.
+    var nextUnit = 0, rendered = 0;
+    var avail = PAGE - PADT - PADB;
+    function renderPage(){
+      if (nextUnit >= units.length) return Promise.resolve();
       var page = document.createElement('div');
       page.style.cssText = 'position:fixed;left:-20000px;top:0;width:' + W + 'px;height:' + PAGE + 'px;box-sizing:border-box;'
         + 'padding:' + PADT + 'px 34px ' + PADB + 'px;background:#fff;color:#111;overflow:hidden;'
@@ -478,28 +497,41 @@
         + 'font-size:15px;line-height:1.55';
       var inner = document.createElement('div');
       inner.className = 'pp print';
-      pageUnits.forEach(function(u){
-        var cl = u.el.cloneNode(true);
-        if (u.h > limit){
-          var sp = cl.querySelector ? cl.querySelector('.space') : null;
-          if (sp){ var cut = u.h - limit + 24; var hh = Math.max(80, (parseFloat(sp.style.height) || 100) - cut); sp.style.height = hh + 'px'; }
-        }
-        inner.appendChild(cl);
-      });
       page.appendChild(inner);
       document.body.appendChild(page);
-      return html2canvas(page, {scale: 2, backgroundColor: '#ffffff', width: W, height: PAGE}).then(function(canvas){
-        if (i) pdf.addPage();
+      var placed = 0, top = 0;
+      while (nextUnit < units.length){
+        var u = units[nextUnit];
+        var cl = u.el.cloneNode(true);
+        if (u.h > avail){
+          var sp = cl.querySelector ? cl.querySelector('.space') : null;
+          if (sp){ var cut = u.h - avail + 24; var hh = Math.max(80, (parseFloat(sp.style.height) || 100) - cut); sp.style.height = hh + 'px'; }
+        }
+        inner.appendChild(cl);
+        if (!top) top = inner.getBoundingClientRect().top;
+        var bottom = cl.getBoundingClientRect().bottom - top;
+        if (bottom > avail + 1 && placed > 0){ inner.removeChild(cl); break; }
+        nextUnit++; placed++;
+      }
+      var idx = rendered++;
+      return html2canvas(page, {scale: 2, backgroundColor: '#ffffff', width: W, height: PAGE, logging: false}).then(function(canvas){
+        if (idx) pdf.addPage();
         var img = canvas.toDataURL('image/jpeg', 0.92);
         pdf.addImage(img, 'JPEG', 0, 0, pw, ph);
         document.body.removeChild(page);
+        canvas.width = 0; canvas.height = 0;
+        if (onProgress) { try { onProgress(rendered, Math.max(rendered, pages.length)); } catch (e) {} }
+        return renderPage();
+      }, function(e){
+        if (page.parentNode) document.body.removeChild(page);
+        throw e;
       });
-    });
+    }
 
-    return Promise.all(jobs).then(function(){
+    return renderPage().then(function(){
       if (appEl) appEl.style.visibility = prevVis || '';
       document.body.removeChild(node);
-      return {pdf: pdf, name: name, pages: pages.length};
+      return {pdf: pdf, name: name, pages: rendered};
     }, function(e){
       if (appEl) appEl.style.visibility = prevVis || '';
       throw e;
@@ -522,6 +554,70 @@
     return out;
   }
   var latAns = {};
+  // Kept across question navigation so a paper only has to be built once.
+  var pdfState = { blob: null, url: null, file: null, name: '', key: '', pages: 0, busy: false };
+
+  function pdfKey(f, s){ return f.id + '/' + s.id + '/' + (chapIdx + 1); }
+  function pdfLabel(btn, txt, ready){ btn.textContent = txt; btn.className = 'rev' + (ready ? ' ready' : ''); btn.disabled = false; }
+  function setPdfHint(btn, txt){
+    var id = (btn.id || 'pdf') + 'hint';
+    var h = document.getElementById(id);
+    if (!h){ h = document.createElement('div'); h.id = id; h.className = 'pdfhint'; btn.parentNode.insertBefore(h, btn.nextSibling); }
+    h.textContent = txt || ''; h.hidden = !txt;
+  }
+  function openPdfBlob(){
+    if (!pdfState.blob) return false;
+    if (!pdfState.url) pdfState.url = URL.createObjectURL(pdfState.blob);
+    var w = window.open(pdfState.url, '_blank');
+    if (!w) location.href = pdfState.url;
+    return true;
+  }
+  // A share sheet with a real PDF file is the one route iOS Safari cannot swallow:
+  // Save to Files is a single tap from there. Must be called straight from a tap.
+  function sharePdfFile(btn){
+    var file = pdfState.file;
+    if (!file) return;
+    if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file], title: pdfState.name }).then(function(){
+        setPdfHint(btn, '');
+      }, function(err){
+        if (err && err.name === 'AbortError') return;   // he closed the share sheet
+        setPdfHint(btn, 'Sharing is blocked here, so the PDF opens instead.');
+        openPdfBlob();
+      });
+      return;
+    }
+    setPdfHint(btn, 'No share sheet here, so the PDF opens instead.');
+    openPdfBlob();
+  }
+  function iosPdf(btn, f, s, c, p){
+    var key = pdfKey(f, s);
+    if (pdfState.busy) return;
+    if (pdfState.key === key && pdfState.file) { sharePdfFile(btn); return; }
+    pdfState.busy = true;
+    pdfLabel(btn, 'Preparing PDF…', false);
+    setPdfHint(btn, 'Building the paper. This takes a few seconds on a phone.');
+    exportPdf(f, s, c, p, function(done, total){ pdfLabel(btn, 'Preparing PDF… ' + done + ' / ' + total, false); }).then(function(r){
+      var blob = r.pdf.output('blob');
+      pdfState.blob = blob; pdfState.url = null; pdfState.name = r.name; pdfState.pages = r.pages;
+      try { pdfState.file = new File([blob], r.name, { type: 'application/pdf' }); }
+      catch (e) { pdfState.file = blob; pdfState.file.name = r.name; }
+      pdfState.key = key; pdfState.busy = false;
+      pdfLabel(btn, 'Save PDF', true);
+      setPdfHint(btn, 'Tap Save PDF, then choose Save to Files.');
+    }, function(err){
+      pdfState.busy = false;
+      pdfLabel(btn, 'PDF failed. Tap to retry', false);
+      setPdfHint(btn, '');
+      if (window.console && console.error) console.error('pdf build failed', err);
+    });
+  }
+  function openPrintRoute(f, s){
+    var u = location.origin + location.pathname + '?print=1&auto=1&form=' + encodeURIComponent(f.id)
+      + '&subject=' + encodeURIComponent(s.id) + '&chap=' + (chapIdx + 1);
+    var w = window.open(u, '_blank');
+    if (!w) location.href = u;
+  }
   var latHand = {};
   try { var _h = localStorage.getItem('kssm-hand'); if (_h) latHand = JSON.parse(_h) || {}; } catch(e){ latHand = {}; }
   function handSave(){ try { localStorage.setItem('kssm-hand', JSON.stringify(latHand)); } catch(e){} }
@@ -724,13 +820,18 @@
     document.getElementById('next').onclick = function(){ go(1); };
     document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
     var pb = document.getElementById('pdf');
+    var pKey = pdfKey(f, s);
+    if (pdfState.key === pKey && pdfState.file) { pdfLabel(pb, 'Save PDF', true); setPdfHint(pb, 'Tap Save PDF, then choose Save to Files.'); }
     pb.onclick = function(){
-      var u = location.origin + location.pathname + '?print=1&auto=1&form=' + encodeURIComponent(formId)
-        + '&subject=' + encodeURIComponent(subjectId) + '&chap=' + (chapIdx + 1);
-      var w = window.open(u, '_blank');
-      if (!w) location.href = u;
+      if (!IS_IOS) { openPrintRoute(f, s); return; }
+      iosPdf(pb, f, s, c, p);
     };
     window.__latihanPdf = function(){ return exportPdf(f, s, c, p).then(function(r){ return r.pdf.output('datauristring'); }); };
+    window.__pdfBlobUrl = function(){ return pdfState.blob ? (pdfState.url || (pdfState.url = URL.createObjectURL(pdfState.blob))) : ''; };
+    window.__pdfFile = function(){
+      if (!pdfState.file) return null;
+      return { name: pdfState.file.name, type: pdfState.file.type, size: pdfState.file.size, pages: pdfState.pages };
+    };
   }
 
   function slide(){

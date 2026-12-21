@@ -231,6 +231,10 @@ html,body{max-width:100%;overflow-x:hidden}
 .lnav .back{display:none}
 .larrow{width:46px;height:44px;display:grid;place-items:center;font-size:22px;line-height:1;padding:0}
 .rev.back{background:#251f21;color:#fff;padding:9px 15px;border-radius:10px;font-size:14px;font-weight:600}
+.rev.ready{background:#3f6f63;color:#fff;padding:9px 16px;border-radius:10px;font-size:14px;font-weight:700;box-shadow:0 4px 14px rgba(63,111,99,.35)}
+.rev:disabled{opacity:.6}
+.pdfhint{flex-basis:100%;text-align:center;font-size:13px;color:#6f686b;margin:2px 0 0}
+.pbar .pdfhint{flex-basis:auto;text-align:right;background:rgba(255,255,255,.97);border:1px solid #e3ddd9;border-radius:10px;padding:6px 10px;margin:6px 0 0;max-width:240px;box-shadow:0 2px 8px rgba(0,0,0,.10);font-size:12px}
 .hand{font-family:var(--sans);font-weight:400;letter-spacing:0}
 .lansBig.hand{font-size:34px;line-height:1.35}
 .lwork.hand{font-size:19px;line-height:1.75;color:#2b2a2e}
@@ -327,7 +331,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='113';
+window.SLIDES_BUILD='114';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -603,6 +607,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=113"></script>
+<script src="app.js?v=114"></script>
 </body>
 </html>
