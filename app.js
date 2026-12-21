@@ -345,7 +345,9 @@
             return '<button type="button" class="opt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
           }).join('') + '</div>';
         } else if (print) {
-          h += '<div class="space ' + (it.space === 'lines' ? 'lines' : 'blank') + '" style="height:' + (it.space === 'lines' ? Math.max(114, Math.ceil(((it.marks || 4) * 1.25)) * 38) : Math.max(100, Math.ceil(((it.marks || 4) * 1.1)) * 30)) + 'px"></div>';
+          var ruled = (it.space === 'lines') || (it.space !== 'blank' && !/maths|sains/.test(s.id || ''));
+          var spH = ruled ? Math.max(114, Math.ceil((it.marks || 4) * 1.25) * 38) : Math.max(100, Math.ceil((it.marks || 4) * 1.1) * 30);
+          h += '<div class="space ' + (ruled ? 'lines' : 'blank') + '" style="height:' + spH + 'px"></div>';
         } else {
           h += '<div class="waWrap"><textarea class="wa" rows="' + ((it.marks || 4) > 6 ? 5 : 3) + '" placeholder="Tulis jawapan anda di sini"></textarea>'
             + '<button type="button" class="semak">Semak</button></div>';
