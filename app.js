@@ -85,14 +85,20 @@
 
   function boards(){
     var cards = D.boards.map(function(b){
-      var n = 0;
-      b.forms.forEach(function(f){ n += f.subjects.length; });
+      var seen = {}, n = 0, ch = 0;
+      b.forms.forEach(function(f){
+        groups(f).forEach(function(g){
+          if (seen[g.key]) return;
+          seen[g.key] = 1; n += 1;
+          if (g.variants[0] && g.variants[0].chapters) ch += g.variants[0].chapters.length;
+        });
+      });
       var full = b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah';
       var range = b.forms.length ? (b.forms[0].name + ' to ' + b.forms[b.forms.length-1].name) : '';
       return '<button class="board" data-board="'+b.id+'">'
         + '<span class="bname">'+esc(b.name)+'</span>'
         + '<span class="btag">'+esc(full)+'</span>'
-        + '<span class="bmeta">'+esc(range)+' · '+n+' subject'+(n===1?'':'s')+'</span>'
+        + '<span class="bmeta">'+esc(range)+' · '+n+' subject'+(n===1?'':'s')+' · '+ch+' chapter'+(ch===1?'':'s')+'</span>'
         + '<span class="bgo">Open →</span></button>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM &amp; KSSR Slides</b></div>'
