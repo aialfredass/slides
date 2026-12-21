@@ -138,17 +138,18 @@
     return out;
   }
   function timeline(items){
-    var n = Math.min(items.length,5) || 1, out = '', y = H/2, x0 = 90, x1 = W-90;
+    var n = Math.min(items.length,5) || 1, out = '', y = H/2, x0 = 155, x1 = W-155;
     out += '<line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="rgba(255,255,255,.4)" stroke-width="3" stroke-dasharray="14 10"/>';
-    var spacing = (x1-x0)/(n-1||1), maxW = Math.min(210, spacing - 16);
+    var spacing = (x1-x0)/(n-1||1), maxW = Math.min(210, spacing - 14);
     for (var i=0;i<n;i++){
       var x = x0 + (x1-x0)*i/(n-1||1), up = i%2===0;
+      var anchor = (n === 1) ? 'middle' : (i === 0 ? 'start' : (i === n-1 ? 'end' : 'middle'));
       var f = fit(items[i], maxW, 62, {base: 24, min: 12, maxLines: 2});
       var cy = up ? y - 78 - (f.lines.length-1)*f.size*0.59 : y + 104 + (f.lines.length-1)*f.size*0.59;
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.5)+'s" dur="0.45s" fill="freeze"/>'
         + '<line x1="'+x+'" y1="'+y+'" x2="'+x+'" y2="'+(up? y-58 : y+58)+'" stroke="rgba(255,255,255,.45)" stroke-width="2"/>'
         + '<circle cx="'+x+'" cy="'+y+'" r="12" fill="#fff"/>'
-        + textBlock(f.lines, x, cy, f.size, 'middle', '#fff', f.weight) + '</g>';
+        + textBlock(f.lines, x, cy, f.size, anchor, '#fff', f.weight) + '</g>';
     }
     out += '<circle r="11" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M'+x0+' '+y+' L'+x1+' '+y+'"/></circle>';
     return out;
