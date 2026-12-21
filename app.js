@@ -186,8 +186,7 @@
       return '<button class="card" data-group="'+g.key+'" style="--c:'+(v.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in">'
         + '<span class="nm">'+esc(g.name)+'</span>'
-        + '<span class="row"><span class="chip'+(many?'':' '+(en(v)?'en':''))+'">'+(many?'BM + EN':esc(v.lang))+'</span>'
-        + '<span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
+        + '<span class="row"><span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
@@ -221,8 +220,7 @@
       return '<button class="card" data-lang="'+s.id+'" style="--c:'+(s.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in"><span class="nm">'+esc(s.name)+'</span>'
         + '<span class="sub">'+esc(s.note||'')+'</span>'
-        + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
-        + '<span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
+        + '<span class="row"><span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1>'+esc(g.name)+'</h1></div>'
