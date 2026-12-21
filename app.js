@@ -65,6 +65,20 @@
     document.body.className = '';
     document.body.innerHTML = paperHtml(p, f, s, c, true);
     document.body.style.padding = '0';
+    document.title = (s.name + ' ' + c.t).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
+    var bar = document.createElement('div');
+    bar.className = 'pbar';
+    bar.innerHTML = '<button id="pp" type="button">Save as PDF</button>';
+    document.body.appendChild(bar);
+    var pb2 = document.getElementById('pp');
+    if (pb2) pb2.onclick = function(){ try { window.print(); } catch (e) {} };
+    var st2 = document.createElement('style');
+    st2.textContent = '.pbar{position:fixed;right:14px;bottom:14px;z-index:99}'
+      + '.pbar button{font:600 15px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;'
+      + 'background:#3f6f63;color:#fff;border:0;border-radius:999px;padding:14px 22px;box-shadow:0 6px 18px rgba(0,0,0,.18)}'
+      + '@media print{.pbar{display:none !important}}';
+    document.head.appendChild(st2);
+    if (/[?&]auto=1/.test(location.search)) setTimeout(function(){ try { window.print(); } catch (e) {} }, 700);
     return true;
   }
 
@@ -708,9 +722,10 @@
     document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
     var pb = document.getElementById('pdf');
     pb.onclick = function(){
-      pb.disabled = true; pb.textContent = 'PDF…';
-      exportPdf(f, s, c, p).then(function(r){ r.pdf.save(r.name); pb.disabled = false; pb.textContent = 'PDF'; })
-        .catch(function(){ pb.disabled = false; pb.textContent = 'PDF'; });
+      var u = location.origin + location.pathname + '?print=1&auto=1&form=' + encodeURIComponent(formId)
+        + '&subject=' + encodeURIComponent(subjectId) + '&chap=' + (chapIdx + 1);
+      var w = window.open(u, '_blank');
+      if (!w) location.href = u;
     };
     window.__latihanPdf = function(){ return exportPdf(f, s, c, p).then(function(r){ return r.pdf.output('datauristring'); }); };
   }
