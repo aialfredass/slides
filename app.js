@@ -90,6 +90,21 @@
     if (lg) { subjectId = lg.key; langPick(); return; }
     home();
   }
+  function placeBack(){
+    var bk = document.getElementById('bk');
+    if (!bk || !bk.parentNode) return;
+    var foot = bk.parentNode;
+    if (!foot.classList || !foot.classList.contains('foot')) return;
+    var top = app.querySelector('.top');
+    if (!top) return;
+    var row = document.createElement('div');
+    row.className = 'backrow';
+    bk.className = 'rev back';
+    row.appendChild(bk);
+    top.appendChild(row);
+    if (!foot.children.length) foot.parentNode.removeChild(foot);
+  }
+  try { new MutationObserver(function(){ placeBack(); }).observe(app, {childList: true}); } catch(e){}
   function setHash(push){
     var h = '#/' + boardId + '/' + modeId + '/' + formId + (subjectId ? '/' + subjectId + '/' + (chapIdx+1) + '/' + (sIdx+1) : '');
     if (location.hash === h) return;
@@ -113,7 +128,7 @@
         + '<span class="bgo">Open →</span></button>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
-      + '<h1>Slides</h1></div>'
+      + '<h1>Curriculum</h1></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div></div>';
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
       el.onclick = function(){ boardId = el.getAttribute('data-board'); location.hash = '#/' + boardId; window.scrollTo(0,0); };
@@ -201,7 +216,7 @@
     if (!g) { home(); return; }
     var cards = g.variants.map(function(s){
       return '<button class="card" data-lang="'+s.id+'" style="--c:'+(s.colour||'#2b4a63')+'">'
-        + '<span class="band"></span><span class="in"><span class="nm">'+(en(s)?'English':'Bahasa Melayu')+'</span>'
+        + '<span class="band"></span><span class="in"><span class="nm">'+esc(s.name)+'</span>'
         + '<span class="sub">'+esc(s.note||'')+'</span>'
         + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
         + '<span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
