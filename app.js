@@ -8,6 +8,7 @@
 
   /* Build a 6-8 slide deck for one chapter */
   function deck(s, c){
+    if (c.slides && c.slides.length) return c.slides;
     var e = en(s), qs = (c.quiz && c.quiz.length ? c.quiz : (c.pq ? [c.pq] : []));
     var out = [];
     out.push({kind:'opener', title:c.t, chap:c.n, teach:c.teach,
@@ -69,8 +70,10 @@
     var body = '';
     if (sl.kind === 'opener'){
       body = '<div class="lead"><div class="chap">'+esc(sl.chap||'')+'</div><h2>'+esc(sl.title)+'</h2>'
-        + '<p class="teach">'+esc(sl.teach||'')+'</p>'
+        + '<p class="teach">'+esc(sl.line||sl.teach||'')+'</p>'
         + '<div class="pill">'+(e?'What you will learn':'Apa yang akan dipelajari')+'</div></div>';
+    } else if (sl.kind === 'idea'){
+      body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><p class="teach">'+esc(sl.line||'')+'</p></div>';
     } else if (sl.kind === 'terms'){
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2><div class="terms">'
         + sl.terms.map(function(t){ return '<div class="term"><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>'; }).join('')
