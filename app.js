@@ -420,6 +420,8 @@
     });
     if (cur.length) pages.push(cur);
 
+    window.__lastPlan = { units: units.map(function(u){ return { h: u.h, t: (u.el.textContent || '').trim().slice(0, 26) }; }),
+      pages: pages.map(function(pp2){ return pp2.length; }), pageHeight: PAGE, limit: limit };
     var pdf = new jspdf.jsPDF('p', 'pt', 'a4');
     var pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight();
     var appEl = document.getElementById('app');
