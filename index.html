@@ -21,7 +21,7 @@ html,body{margin:0;padding:0}
 body{background:var(--sand);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
 button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
-.wrap.top{padding:calc(18px + env(safe-area-inset-top)) 0 6px;display:flow-root}
+.wrap.top{padding:calc(26px + env(safe-area-inset-top)) 0 6px;display:flow-root}
 .brand{display:flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer}
 .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);display:grid;place-items:center;flex:0 0 auto}
 .mark i{display:block;width:15px;height:3px;border-radius:2px;background:var(--sand);box-shadow:0 6px 0 var(--sand),0 12px 0 var(--sand)}
@@ -55,7 +55,7 @@ h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:22px 0 8px;font
 body.clean .inkbar{opacity:.3}
 
 @media (max-width:720px){.inkbar{bottom:58px;right:8px;padding:4px 5px}.inkbar .ib{font-size:13px;padding:5px 6px}.inkbar .sw{width:15px;height:15px}}
-.boards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 10px}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0 10px}
 .board{display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 1px 2px rgba(37,31,33,.06);min-height:210px}
 .board .bname{font-size:34px;font-weight:700;letter-spacing:-.01em}
 .board .btag{color:#6f686b;font-size:15px}
@@ -324,7 +324,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='96';
+window.SLIDES_BUILD='97';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -596,6 +596,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=96"></script>
+<script src="app.js?v=97"></script>
 </body>
 </html>
