@@ -170,7 +170,7 @@
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(b))+'</h1></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div>'
-      + '<div class="foot"><button class="rev bk" type="button">← Slides</button></div></div>';
+      + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-mode]'), function(el){
       el.onclick = function(){ modeId = el.getAttribute('data-mode'); subjectId = null; formId = curBoard().forms[0].id; location.hash = '#/' + boardId + '/' + modeId; window.scrollTo(0,0); };
     });
@@ -196,7 +196,7 @@
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
-      + '<div class="foot"><button class="rev bk" type="button">← Slides</button></div></div>';
+      + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){
       var nf = b.getAttribute('data-form');
       if (nf === formId) return;
