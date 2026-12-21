@@ -38,6 +38,7 @@
 {kind:"idea",title:"Membahagi pecahan",line:"Pembahagian pecahan dilakukan dengan mendarab pecahan kedua yang diterbalikkan.",d:{type:"formula",items:["Pecahan pertama","Terbalikkan pecahan kedua","Darab","Permudahkan"]}},
 {kind:"idea",title:"Mempermudah pecahan",line:"Pecahan algebra dipermudah dengan membatalkan faktor yang sama.",d:{type:"compare",items:["Faktorkan pengangka","Faktorkan penyebut","Batal faktor sama","Tulis bentuk ringkas"]}},
 {kind:"idea",title:"Kembangan dan pemfaktoran berlawanan",line:"Kembangan membuka kurungan manakala pemfaktoran menutupnya, jadi satu menyemak yang lain.",d:{type:"compare",items:["Kembangan: buka kurungan","Pemfaktoran: tutup kurungan","Semak jawapan","Dua proses songsang"]}},
+{kind:"idea",title:"Hukum operasi asas aritmetik",line:"Hukum tukar tertib, sekutu dan taburan membolehkan ungkapan algebra disusun semula.",d:{type:"formula",items:["a + b = b + a","a x b = b x a","a(b + c) = ab + ac","Kumpulan tidak ubah hasil"]}},
 {kind:"idea",title:"Kesilapan lazim",line:"Sebutan tidak boleh dibatalkan sebelum difaktorkan.",d:{type:"steps",items:["Salah: x² - 9 = x - 3","Betul: (x-3)(x+3)","Salah: batal sebutan","Betul: batal faktor"]}},
 {kind:"terms",title:"Istilah penting",terms:[["kembangan","pendaraban untuk membuang kurungan"],["pemfaktoran","menulis ungkapan sebagai hasil darab faktor"],["faktor sepunya","faktor yang sama bagi semua sebutan"],["trinomial","ungkapan algebra dengan tiga sebutan"],["pecahan algebra","pecahan yang mengandungi ungkapan algebra"]]},
 {kind:"example",title:"Contoh soalan berjawab",ex:{q:"Faktorkan x² + 7x + 12.",steps:["Cari dua nombor yang berjumlah 7 dan berdarab 12.","Nombor itu ialah 3 dan 4.","Tulis dalam bentuk (x + p)(x + q).","Semak: (x+3)(x+4) = x² + 7x + 12."],a:"x² + 7x + 12 = (x + 3)(x + 4)."}},
@@ -91,12 +92,14 @@
 {kind:"opener",chap:"Bab 5 - Bulatan",title:"Bulatan",line:"Bulatan diukur melalui jejari, lilitan dan luas, dan bab ini mengajar setiap rumusnya."},
 {kind:"index",title:"Kandungan bab ini",items:["Bahagian bulatan","Jejari dan diameter","Lilitan","Luas bulatan","Lengkok","Sektor","Sudut dalam bulatan","Tangen"]},
 {kind:"idea",title:"Bahagian bulatan",line:"Bulatan mempunyai pusat, jejari, diameter dan lilitan.",d:{type:"parts",items:["Pusat","Jejari","Diameter","Lilitan"]}},
+{kind:"idea",title:"Sifat simetri bulatan",line:"Bulatan mempunyai paksi simetri yang tidak terhingga dan simetri putaran.",d:{type:"layers",items:["Paksi simetri","Semua melalui pusat","Simetri putaran","Bilangan tidak terhingga"]}},
 {kind:"idea",title:"Jejari dan diameter",line:"Diameter ialah dua kali jejari, dan jejari ialah separuh diameter.",d:{type:"formula",items:["d = 2r","r = d/2","Jejari separuh","Diameter penuh"]}},
 {kind:"idea",title:"Lilitan",line:"Lilitan bulatan ialah π darab diameter atau 2π darab jejari.",d:{type:"formula",items:["C = πd","C = 2πr","π = 3.142","Guna kalkulator"]}},
 {kind:"idea",title:"Luas bulatan",line:"Luas bulatan ialah π darab jejari kuasa dua.",d:{type:"formula",items:["A = πr²","r ialah jejari","π = 3.142","Unit persegi"]}},
 {kind:"idea",title:"Lengkok",line:"Panjang lengkok ialah pecahan lilitan mengikut sudut di pusat.",d:{type:"steps",items:["Cari lilitan","Cari sudut","Bahagi dengan 360","Darab"]}},
 {kind:"idea",title:"Sektor",line:"Luas sektor ialah pecahan luas bulatan mengikut sudut di pusat.",d:{type:"formula",items:["Luas sektor","Sudut bahagi 360","Darab luas bulatan","Unit persegi"]}},
 {kind:"idea",title:"Perentas dan tembereng",line:"Perentas membahagi bulatan kepada dua tembereng.",d:{type:"parts",items:["Perentas","Tembereng kecil","Tembereng besar","Lengkok"]}},
+{kind:"idea",title:"Sifat simetri perentas",line:"Garis dari pusat yang berserenjang dengan perentas membahagi dua perentas itu.",d:{type:"steps",items:["Lukis perentas","Garis dari pusat","Berserenjang","Membahagi dua sama"]}},
 {kind:"idea",title:"Sudut pada pusat",line:"Sudut pada pusat ialah dua kali sudut pada lilitan bagi lengkok yang sama.",d:{type:"layers",items:["Sudut pusat","Dua kali sudut lilitan","Lengkok sama","Nisbah tetap"]}},
 {kind:"idea",title:"Sudut dalam separuh bulatan",line:"Sudut pada lilitan yang dicangkum oleh diameter ialah 90 darjah.",d:{type:"steps",items:["Diameter","Sudut 90 darjah","Segi tiga tepat","Sentiasa sama"]}},
 {kind:"idea",title:"Tangen",line:"Tangen menyentuh bulatan pada satu titik dan bersudut tepat dengan jejari.",d:{type:"compare",items:["Tangen","Jejari","Bersudut tepat","Satu titik sentuh"]}},
@@ -118,6 +121,7 @@
 {kind:"idea",title:"Kon",line:"Kon mempunyai tapak bulatan, satu bucu dan tinggi sendeng.",d:{type:"parts",items:["Tapak bulatan","Bucu atas","Tinggi sendeng","Isi padu"]}},
 {kind:"idea",title:"Piramid",line:"Piramid mempunyai tapak poligon dan muka berbentuk segi tiga.",d:{type:"steps",items:["Tapak poligon","Muka segi tiga","Bertemu di bucu","Kira isi padu"]}},
 {kind:"idea",title:"Prisma",line:"Prisma mempunyai keratan rentas yang sama sepanjang tingginya.",d:{type:"formula",items:["Luas keratan","Tinggi","Isi padu","Muka rata"]}},
+{kind:"idea",title:"Bentangan bentuk tiga dimensi",line:"Bentangan ialah susunan muka rata yang boleh dilipat menjadi bentuk tiga dimensi.",d:{type:"parts",items:["Bentangan kubus","Bentangan kuboid","Bentangan silinder","Bentangan piramid"]}},
 {kind:"idea",title:"Isi padu kuboid",line:"Isi padu kuboid ialah panjang darab lebar darab tinggi.",d:{type:"formula",items:["V = p x l x t","Unit padu","Contoh 2 x 3 x 4","24 cm padu"]}},
 {kind:"idea",title:"Isi padu silinder",line:"Isi padu silinder ialah luas bulatan darab tinggi.",d:{type:"formula",items:["V = πr²t","r ialah jejari","t ialah tinggi","Unit padu"]}},
 {kind:"idea",title:"Isi padu kon",line:"Isi padu kon ialah satu pertiga isi padu silinder yang sama tapak dan tinggi.",d:{type:"formula",items:["V = 1/3 πr²t","Satu pertiga","Tapak sama","Tinggi sama"]}},
@@ -285,4 +289,4 @@
 {kind:"example",title:"Contoh soalan berjawab",ex:{q:"Sebuah beg mengandungi 5 bola merah dan 3 bola biru. Cari kebarangkalian mencabut bola biru.",steps:["Bilangan kes diingini: 3 bola biru.","Jumlah bola: 5 + 3 = 8.","Kebarangkalian: 3/8, yang tidak boleh dipermudah lagi."],a:"Kebarangkalian mencabut bola biru ialah 3/8."}},
 {kind:"quiz",title:"Semak faham",qs:[{q:"Apakah ruang sampel bagi sebiji dadu?",a:"1, 2, 3, 4, 5 dan 6, iaitu enam hasil."},{q:"Jika P(A) = 0.4, apakah kebarangkalian pelengkapnya?",a:"0.6."},{q:"Sebuah syiling dilambung 80 kali. Berapakah jangkaan bilangan gambar?",a:"40 kali, kerana 80 darab 1/2."}]}
 ]}
-]}
+]},
