@@ -123,7 +123,7 @@ window.__dataReady=Promise.all(FILES.map(function(p){
   return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
     .then(function(t){
       if(!t) return null;
-      try { var o=(new Function("return ("+t+")"))(); o.__form=p[0]; return o; }
+      try { var o=(new Function("return ("+t.replace(/,\s*$/,"")+")"))(); o.__form=p[0]; return o; }
       catch(e){ console.warn("bad subject file",p[1],e); return null; }
     });
 })).then(function(list){
