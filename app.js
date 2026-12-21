@@ -40,6 +40,10 @@
   }
   function curDeck(){ var s = subj(form(formId), subjectId); return s ? deck(s, s.chapters[chapIdx]) : null; }
 
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    while (t && t !== document.body){ if (t.classList && t.classList.contains('brand')) { location.hash = '#/'; return; } t = t.parentNode; }
+  }, true);
   function route(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
     if (!p.length) { boards(); return; }
