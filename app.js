@@ -26,14 +26,22 @@
   }
   function curDeck(){ var s = subj(form(formId), subjectId); return s ? deck(s, s.chapters[chapIdx]) : null; }
 
-  function parseHash(){
+  function route(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
-    if (!p.length) return;
+    if (!p.length) { subjectId = null; home(); return; }
     var f = form(p[0]); formId = f.id;
-    if (p[1]) { var s = subj(f,p[1]); if (s) { subjectId = s.id;
+    if (!p[1]) { subjectId = null; home(); return; }
+    var s = subj(f, p[1]), g = groupOf(f, p[1]);
+    if (s && p[2]) {
+      subjectId = s.id;
       chapIdx = Math.min(Math.max(parseInt(p[2]||'1',10)-1,0), s.chapters.length-1);
       var dv = deck(s, s.chapters[chapIdx]);
-      sIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), dv.length-1); } }
+      sIdx = Math.min(Math.max(parseInt(p[3]||'1',10)-1,0), dv.length-1);
+      slide(); return;
+    }
+    if (s) { subjectId = s.id; chapters(); return; }
+    if (g) { subjectId = g.key; langPick(); return; }
+    home();
   }
   function setHash(push){
     var h = '#/' + formId + (subjectId ? '/' + subjectId + '/' + (chapIdx+1) + '/' + (sIdx+1) : '');
@@ -41,25 +49,75 @@
     if (push) history.pushState(null,'',h); else history.replaceState(null,'',h);
   }
 
+  function groups(f){
+    var order = [], map = {};
+    f.subjects.forEach(function(s){
+      var g = s.group || s.id;
+      if (!map[g]) { map[g] = {key:g, name:s.groupName || s.name.replace(/ \((BM|English)\)$/,''), variants:[]}; order.push(map[g]); }
+      map[g].variants.push(s);
+    });
+    return order;
+  }
+  function groupOf(f, key){ var g = groups(f).filter(function(x){return x.key===key;}); return g.length?g[0]:null; }
+
   function home(){
     document.body.classList.remove('clean');
     var f = form(formId);
-    var cards = f.subjects.map(function(s){
-      return '<button class="card" data-sub="'+s.id+'" style="--c:'+(s.colour||'#2b4a63')+'">'
+    var cards = groups(f).map(function(g){
+      var v = g.variants[0], many = g.variants.length > 1;
+      return '<button class="card" data-group="'+g.key+'" style="--c:'+(v.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in">'
-        + '<span class="nm">'+esc(s.name)+'</span><span class="sub">'+esc(s.note||'')+'</span>'
-        + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
-        + '<span class="count">'+s.chapters.length+' chapter'+(s.chapters.length===1?'':'s')+'</span></span>'
+        + '<span class="nm">'+esc(g.name)+'</span>'
+        + '<span class="sub">'+(many ? (g.variants.length===2?'Malay and English decks':'Decks') : esc(v.note||''))+'</span>'
+        + '<span class="row"><span class="chip'+(many?'':' '+(en(v)?'en':''))+'">'+(many?'BM + EN':esc(v.lang))+'</span>'
+        + '<span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
     var tabs = D.forms.map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
       + '<h1>Form 1 to 3, every subject. One deck per chapter.</h1>'
-      + '<p class="lede">Pick a form, then a subject, then a chapter. Each chapter is a deck: what you will learn, the key terms, teaching slides with animated diagrams, a worked example, and a quiz.</p></div>'
+      + '<p class="lede">Pick a form, then a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.</p></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Form">'+tabs+'</div><div class="grid">'+cards+'</div>'
-      + '<div class="foot">Chapter titles follow the KSSM textbooks. Mathematics and Science come as separate Malay and English decks.</div></div>';
+      + '<div class="foot">Chapter titles follow the KSSM textbooks.</div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; setHash(true); home(); window.scrollTo(0,0); }; });
-    [].forEach.call(app.querySelectorAll('[data-sub]'), function(b){ b.onclick = function(){ subjectId = b.getAttribute('data-sub'); chapIdx = 0; sIdx = 0; setHash(true); slide(); }; });
+    [].forEach.call(app.querySelectorAll('[data-group]'), function(b){ b.onclick = function(){
+      var g = groupOf(f, b.getAttribute('data-group'));
+      if (!g) return;
+      if (g.variants.length > 1){ location.hash = '#/' + formId + '/' + g.key; }
+      else { location.hash = '#/' + formId + '/' + g.variants[0].id; }
+    }; });
+  }
+
+  function langPick(){
+    var f = form(formId), g = groupOf(f, subjectId);
+    if (!g) { home(); return; }
+    var cards = g.variants.map(function(s){
+      return '<button class="card" data-lang="'+s.id+'" style="--c:'+(s.colour||'#2b4a63')+'">'
+        + '<span class="band"></span><span class="in"><span class="nm">'+(en(s)?'English':'Bahasa Melayu')+'</span>'
+        + '<span class="sub">'+esc(s.note||'')+'</span>'
+        + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
+        + '<span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
+    }).join('');
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
+      + '<h1>'+esc(g.name)+'</h1><p class="lede">Choose the language for this deck.</p></div>'
+      + '<div class="wrap"><div class="grid">'+cards+'</div>'
+      + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
+    [].forEach.call(app.querySelectorAll('[data-lang]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + b.getAttribute('data-lang'); }; });
+    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + formId; };
+  }
+
+  function chapters(){
+    var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
+    var rows = s.chapters.map(function(c,i){
+      return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
+        + '<span class="len">'+deck(s,c).length+'</span></button></li>';
+    }).join('');
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
+      + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters · tap a chapter to open its deck.</p></div>'
+      + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
+      + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
+    [].forEach.call(app.querySelectorAll('[data-chap]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + subjectId + '/' + (parseInt(b.getAttribute('data-chap'),10)+1) + '/1'; }; });
+    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + formId; };
   }
 
   function slide(){
@@ -116,7 +174,7 @@
       + '<div class="sheet" id="sheet" hidden><div class="sheet-in">'
       +   '<div class="sheet-h"><b>'+esc(s.name)+' · '+s.chapters.length+' chapters</b><button class="rev" id="close" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
       +   '<ol>'+list+'</ol></div></div>';
-    document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); subjectId = null; setHash(true); home(); };
+    document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + formId + '/' + subjectId; };
     document.getElementById('prev').onclick = function(e2){ e2.stopPropagation(); go(-1); };
     document.getElementById('next').onclick = function(e2){ e2.stopPropagation(); go(1); };
     document.getElementById('menu').onclick = function(e2){ e2.stopPropagation(); document.getElementById('sheet').hidden = false; };
@@ -144,7 +202,7 @@
     if (!subjectId) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(1); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
-    else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { subjectId = null; setHash(true); home(); } }
+    else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { location.hash = '#/' + formId + '/' + subjectId; } }
     else if (e.key === 'p' || e.key === 'P') { document.body.classList.toggle('clean'); }
   });
   var tx = 0, ty = 0;
@@ -155,7 +213,6 @@
     var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.6) go(dx < 0 ? 1 : -1);
   }, {passive:true});
-  window.addEventListener('popstate', function(){ parseHash(); if (subjectId) slide(); else home(); });
-  parseHash();
-  if (subjectId) slide(); else home();
+  window.addEventListener('popstate', function(){ route(); });
+  route();
 })();
