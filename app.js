@@ -146,10 +146,16 @@
         + '</span></button>';
     }).join('');
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
-      + '<h1>Form 1 to 3, every subject. One deck per chapter.</h1>'
-      + '<p class="lede">Pick a form, then a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.</p></div>'
-      + '<div class="wrap"><div class="forms" role="group" aria-label="Form">'+tabs+'</div><div class="grid">'+cards+'</div>'
+    var isPrimary = curBoard().id === 'kssr';
+    var head = isPrimary ? (esc(f.name) + ' subjects') : 'Form 1 to 3, every subject. One deck per chapter.';
+    var lede = isPrimary
+      ? 'Pick a subject for ' + esc(f.name) + '. Mathematics, Science and Sejarah are in Chinese; Bahasa Melayu is in Malay and English is in English.'
+      : 'Pick a form, then a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.';
+    var empty = cards ? '' : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b><span>Each subject will list its textbook chapters here, and every chapter opens as its own deck. Nothing is published for '+esc(f.name)+' yet.</span></div>';
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
+      + '<h1>'+head+'</h1>'
+      + '<p class="lede">'+lede+'</p></div>'
+      + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
       + '<div class="foot"><button class="rev bk" type="button">← '+esc(curBoard().name)+'</button> &nbsp; Chapter titles follow the textbook.</div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; location.hash = '#/' + boardId + '/' + formId; }; });
     var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/' + boardId; };
