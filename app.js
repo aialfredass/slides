@@ -59,7 +59,7 @@
       if (s && q[2]) {
         subjectId = s.id;
         chapIdx = Math.min(Math.max(parseInt(q[2]||'1',10)-1,0), s.chapters.length-1);
-        if (modeId === 'latihan') { sIdx = 0; latihanItem(); return; }
+        if (modeId === 'latihan') { sIdx = Math.max(parseInt(q[3] || '1', 10) - 1, 0); latihanItem(); return; }
         var dv = deck(s, s.chapters[chapIdx]);
         sIdx = Math.min(Math.max(parseInt(q[3]||'1',10)-1,0), dv.length-1);
         slide(); return;
@@ -367,16 +367,82 @@
     });
   }
 
+  function flatItems(p){
+    var out = [];
+    (p.sections || []).forEach(function(sec){ (sec.items || []).forEach(function(it){ out.push({sec: sec.id, it: it}); }); });
+    return out;
+  }
   function latihanItem(){
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
-    var c = s.chapters[chapIdx], items = latItems(s, chapIdx);
+    var c = s.chapters[chapIdx];
     var p = paperOf(s, chapIdx);
+    var flat = flatItems(p);
     var head = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1>' + esc(c.t) + '</h1><p class="lede">' + esc(f.name) + ' · ' + esc(s.name) + '</p></div>';
-    app.innerHTML = head + '<div class="wrap">' + paperHtml(p, f, s, c, false)
-      + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button> <button class="rev" id="pdf" type="button">PDF</button></div></div>';
-    wirePaper(app, p, false);
+    if (!flat.length) {
+      app.innerHTML = head + '<div class="wrap"><div class="empty"><b>Latihan for this chapter is not ready yet.</b></div>'
+        + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button></div></div>';
+      document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
+      return;
+    }
+    sIdx = Math.min(Math.max(sIdx, 0), flat.length - 1);
+    var cur = flat[sIdx], it = cur.it;
+    var body = '';
+    if (it.options && it.options.length) {
+      body = '<div class="lopts">' + it.options.map(function(o, j){
+        return '<button type="button" class="lopt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
+      }).join('') + '</div>';
+    } else {
+      body = '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda"></textarea>'
+        + '<button type="button" class="lsemak">Semak</button></div>';
+    }
+    app.innerHTML = head
+      + '<div class="wrap"><div class="lslide">'
+      + '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + '</span><span>Soalan ' + it.n + '</span><span class="lmarks">' + (it.marks || 1) + ' markah</span></div>'
+      + '<div class="lq">' + esc(it.q) + (it.qEn ? '<span class="lqen">' + esc(it.qEn) + '</span>' : '') + '</div>'
+      + body
+      + '<div class="lrev" hidden></div>'
+      + '</div>'
+      + '<div class="lnav"><button class="rev" id="prev" type="button">← Sebelum</button>'
+      + '<span class="lpos">' + (sIdx + 1) + ' / ' + flat.length + '</span>'
+      + '<button class="rev" id="next" type="button">Seterusnya →</button>'
+      + '<button class="rev" id="pdf" type="button">PDF</button>'
+      + '<button class="rev" id="bk" type="button">← Chapters</button></div></div>';
+
+    var rev = app.querySelector('.lrev');
+    function reveal(){
+      var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
+      var work = (it.working && it.working.length) ? '<div class="wk">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
+      rev.innerHTML = '<div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="ra">' + esc(ansTxt) + '</div>' + work;
+      rev.hidden = false;
+    }
+    var opts = app.querySelectorAll('.lopt');
+    if (opts.length) {
+      [].forEach.call(opts, function(b){
+        b.onclick = function(){
+          var j = parseInt(b.getAttribute('data-j'), 10);
+          [].forEach.call(opts, function(x){ x.classList.remove('ok', 'bad'); });
+          b.classList.add(j === it.answer ? 'ok' : 'bad');
+          if (j !== it.answer) opts[it.answer].classList.add('ok');
+          reveal();
+        };
+      });
+    }
+    var ta = app.querySelector('.lwa'), sm = app.querySelector('.lsemak');
+    if (ta && sm) {
+      var done = function(){ if (rev.hidden && ta.value.trim()) reveal(); };
+      sm.onclick = done;
+      ta.onkeydown = function(e){ if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); done(); } };
+      ta.onblur = done;
+    }
+    function go(n){
+      var t = sIdx + n;
+      if (t < 0 || t >= flat.length) return;
+      location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (t + 1);
+    }
+    document.getElementById('prev').onclick = function(){ go(-1); };
+    document.getElementById('next').onclick = function(){ go(1); };
     document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
     var pb = document.getElementById('pdf');
     pb.onclick = function(){

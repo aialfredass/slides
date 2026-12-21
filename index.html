@@ -175,6 +175,22 @@ html,body{max-width:100%;overflow-x:hidden}
 @media(max-width:600px){.opts{grid-template-columns:1fr}.pphead h1{font-size:24px}.qh{font-size:17px}}
 .pp.print .q{background:none;padding:0;border-radius:0}
 .pp.print .space.lines{background:repeating-linear-gradient(#fff 0 30px,#ddd 30px 31px)}
+.lslide{max-width:820px;margin:0 auto;background:#fff;border-radius:22px;padding:34px 30px;min-height:420px;display:flex;flex-direction:column;justify-content:center}
+.lsmeta{display:flex;gap:14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6f686b;margin-bottom:14px}
+.lmarks{margin-left:auto;font-weight:700;color:#251f21}
+.lq{font-size:30px;font-weight:700;line-height:1.28;text-align:center;margin:0 auto 24px;max-width:680px}
+.lqen{display:block;font-style:italic;font-weight:400;font-size:19px;color:#4b4548;margin-top:10px}
+.lopts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:680px;margin:0 auto}
+.lopt{text-align:left;padding:18px 20px;border-radius:16px;border:1px solid #ddd8d4;background:#fff;font-size:19px;min-height:64px}
+.lopt.ok{background:#e7f3ea;border-color:#4c8a5b}
+.lopt.bad{background:#fbeaea;border-color:#b45151}
+.lwaWrap{max-width:680px;margin:0 auto;width:100%}
+.lwa{width:100%;border:1px solid #ddd8d4;border-radius:16px;padding:16px;font-size:19px;font-family:inherit}
+.lsemak{margin-top:10px;padding:12px 22px;border-radius:12px;background:#251f21;color:#fff;font-size:16px}
+.lrev{max-width:680px;margin:18px auto 0;border-left:4px solid #4c8a5b;padding:12px 16px;background:#f6f3f1;border-radius:0 12px 12px 0}
+.lnav{display:flex;gap:10px;align-items:center;justify-content:center;margin:18px 0 0;flex-wrap:wrap}
+.lpos{font-size:14px;color:#6f686b}
+@media(max-width:600px){.lq{font-size:23px}.lopts{grid-template-columns:1fr}.lopt{font-size:17px;min-height:56px}.lslide{padding:24px 18px;border-radius:18px}}
 </style>
 </head>
 <body>
@@ -265,6 +281,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=38"></script>
+<script src="app.js?v=39"></script>
 </body>
 </html>
