@@ -264,6 +264,19 @@ html,body{max-width:100%;overflow-x:hidden}
   .inkbar .sw{width:20px;height:20px}
 }
 
+
+/* deck chrome: header band above the slide, controls below it */
+.stage{display:flex;flex-direction:column}
+.dhead{display:flex;align-items:center;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:rgba(0,0,0,.22);color:#fff}
+.dhead .tag{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px;letter-spacing:.05em;text-transform:uppercase;opacity:.9}
+.dhead .dnum{font-size:12px;opacity:.8;flex:0 0 auto}
+.dback{background:rgba(255,255,255,.2);color:#fff;border-radius:9px;padding:7px 14px;font-size:13px;font-weight:600;flex:0 0 auto}
+.slide{flex:1 1 auto;height:auto;min-height:0}
+.inkbar{position:static;margin:8px auto 0;align-self:center;max-width:calc(100% - 24px)}
+.dfoot{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 12px calc(10px + env(safe-area-inset-bottom))}
+.dfoot .ctrl{position:static;transform:none;left:auto;right:auto;top:auto;bottom:auto;width:56px;height:46px;border-radius:13px;font-size:22px;background:rgba(255,255,255,.16);display:grid;place-items:center}
+.dfoot .ctrl.menu{width:auto;padding:0 16px;font-size:13px;font-weight:600}
+.rot{position:static;display:none;color:rgba(255,255,255,.6);font-size:11px;text-align:center}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 </head>
@@ -271,7 +284,7 @@ html,body{max-width:100%;overflow-x:hidden}
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='58';
+window.SLIDES_BUILD='59';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-bi-latihan.js","latihan"],
@@ -357,6 +370,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=58"></script>
+<script src="app.js?v=59"></script>
 </body>
 </html>

@@ -488,9 +488,12 @@
       b.onclick = function(){
         var m = b.getAttribute('data-m'), a = b.getAttribute('data-a');
         if (m) {
-          mode = m;
-          wrap.querySelectorAll('[data-m]').forEach(function(x){ x.classList.toggle('on', x === b); });
-          cv.style.cursor = (m === 'erase') ? 'cell' : 'crosshair';
+          if (mode === m) { mode = 'off'; } else { mode = m; }
+          wrap.querySelectorAll('[data-m]').forEach(function(x){ x.classList.toggle('on', mode === m && x === b); });
+          cv.style.pointerEvents = (mode === 'off') ? 'none' : 'auto';
+          cv.style.cursor = (mode === 'erase') ? 'cell' : (mode === 'off' ? 'default' : 'crosshair');
+          var hint = wrap.querySelector('.lpadHint');
+          if (hint) hint.textContent = (mode === 'off') ? 'Mod tulis dimatikan. Leret untuk ke slaid seterusnya. Tekan Pen untuk menulis semula.' : 'Tulis jalan kira anda di sini, kemudian tekan Semak.';
         } else if (a === 'undo') {
           strokes.pop(); handSave(); redraw();
         } else if (a === 'clear') {
@@ -648,8 +651,10 @@
       return '<li><button data-jump="'+i+'" aria-current="'+(i===chapIdx)+'"><span class="n">'+(i+1)+'</span><span>'+esc(ch.t)+'</span></button></li>';
     }).join('');
     app.innerHTML = '<div class="stage" style="--c:'+(s.colour||'#2b4a63')+'">'
+      + '<div class="dhead"><button class="dback" id="back" type="button">Back</button>'
+      +   '<span class="tag">'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span>'
+      +   '<span class="dnum">'+(sIdx+1)+' / '+dv.length+'</span></div>'
       + '<div class="slide" id="sl">'
-      +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span><span>'+(sIdx+1)+' / '+dv.length+'</span></div>'
       +   '<div class="body'+single+'"><div class="text">'+body+'</div>'+(vis?'<div class="vis">'+vis+'</div>':'')+'</div>'
       +   '<div class="bar"><i style="width:'+((sIdx+1)/dv.length*100)+'%"></i></div>'
       +   '<canvas class="ink" id="ink" aria-hidden="true"></canvas>'
@@ -667,7 +672,7 @@
       +   '</span>'
       +   '<button class="ib" id="ib-clear" type="button" title="Clear">Clear</button>'
       + '</div>'
-      + '<button class="ctrl back" id="back" type="button">Back</button>'
+      + '<div class="dfoot">'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
       + '<button class="ctrl next" id="next" type="button" aria-label="Next slide"'+(sIdx===dv.length-1?' disabled':'')+'>›</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
