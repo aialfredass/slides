@@ -483,7 +483,7 @@
     if (!flat.length) {
       app.innerHTML = head + '<div class="wrap"><div class="empty"><b>Latihan for this chapter is not ready yet.</b></div>'
         + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button></div></div>';
-      document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
+      document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
       return;
     }
     var total = flat.length * 2;
@@ -568,7 +568,7 @@
     }
     document.getElementById('prev').onclick = function(){ go(-1); };
     document.getElementById('next').onclick = function(){ go(1); };
-    document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
+    document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
     var pb = document.getElementById('pdf');
     pb.onclick = function(){
       pb.disabled = true; pb.textContent = 'PDF…';
