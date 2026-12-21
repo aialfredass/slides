@@ -5,6 +5,7 @@
   var formId = D.boards[0].forms[0].id, subjectId = null, chapIdx = 0, sIdx = 0, modeId = 'slides';
   function board(id){ for (var i=0;i<D.boards.length;i++) if (D.boards[i].id===id) return D.boards[i]; return D.boards[0]; }
   function curBoard(){ return board(boardId); }
+  function buildTag(){ return 'b' + (window.SLIDES_BUILD || '41'); }
   function boardFull(b){ return b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah'; }
   function forms(){ return curBoard().forms; }
   function findForm(b,id){ for (var j=0;j<b.forms.length;j++) if (b.forms[j].id===id) return b.forms[j]; return null; }
@@ -152,7 +153,7 @@
     [].forEach.call(app.querySelectorAll('[data-mode]'), function(el){
       el.onclick = function(){ modeId = el.getAttribute('data-mode'); subjectId = null; formId = curBoard().forms[0].id; location.hash = '#/' + boardId + '/' + modeId; window.scrollTo(0,0); };
     });
-    var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/' + boardId; };
+    var bk = app.querySelector('.bk'); if (bk) bk.onclick = function(){ location.hash = '#/'; };
   }
 
   function home(){
@@ -371,6 +372,7 @@
     (p.sections || []).forEach(function(sec){ (sec.items || []).forEach(function(it){ out.push({sec: sec.id, it: it}); }); });
     return out;
   }
+  var latAns = {};
   function latihanItem(){
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
@@ -385,60 +387,68 @@
       document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
       return;
     }
-    sIdx = Math.min(Math.max(sIdx, 0), flat.length - 1);
-    var cur = flat[sIdx], it = cur.it;
-    var body = '';
-    if (it.options && it.options.length) {
-      body = '<div class="lopts">' + it.options.map(function(o, j){
-        return '<button type="button" class="lopt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
-      }).join('') + '</div>';
+    var total = flat.length * 2;
+    sIdx = Math.min(Math.max(sIdx, 0), total - 1);
+    var qi = Math.floor(sIdx / 2), isAns = (sIdx % 2) === 1;
+    var cur = flat[qi], it = cur.it;
+    var ansKey = modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + qi;
+    var mine = latAns[ansKey];
+    var body, meta = '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + '</span><span>Soalan ' + it.n + '</span>'
+      + '<span class="lmarks">' + (it.marks || 1) + ' markah</span><span class="lkind">' + (isAns ? 'Jawapan' : 'Soalan') + '</span></div>';
+
+    if (!isAns) {
+      if (it.options && it.options.length) {
+        body = '<div class="lopts">' + it.options.map(function(o, j){
+          return '<button type="button" class="lopt' + (mine && mine.j === j ? (j === it.answer ? ' ok' : ' bad') : '') + '" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
+        }).join('') + '</div>';
+      } else {
+        body = '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda">' + (mine && mine.text ? esc(mine.text) : '') + '</textarea>'
+          + '<button type="button" class="lsemak">Semak</button></div>';
+      }
     } else {
-      body = '<div class="lwaWrap"><textarea class="lwa" rows="' + ((it.marks || 4) > 6 ? 4 : 2) + '" placeholder="Tulis jawapan anda"></textarea>'
-        + '<button type="button" class="lsemak">Semak</button></div>';
+      var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
+      var work = (it.working && it.working.length) ? '<div class="lwork">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
+      var his = mine ? (mine.text != null ? esc(mine.text) : (mine.j != null ? String.fromCharCode(65 + mine.j) + '. ' + esc(it.options[mine.j]) : '')) : '';
+      body = '<div class="lqsmall">' + esc(it.q) + '</div>'
+        + (his ? '<div class="lhis"><span class="lhisl">Jawapan anda</span><div>' + his + '</div></div>' : '')
+        + '<div class="lansBox"><div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="lansBig">' + esc(ansTxt) + '</div>' + work + '</div>';
     }
+
     app.innerHTML = head
-      + '<div class="wrap"><div class="lslide">'
-      + '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + '</span><span>Soalan ' + it.n + '</span><span class="lmarks">' + (it.marks || 1) + ' markah</span></div>'
-      + '<div class="lq">' + esc(it.q) + (it.qEn ? '<span class="lqen">' + esc(it.qEn) + '</span>' : '') + '</div>'
+      + '<div class="wrap"><div class="lslide">' + meta
+      + (isAns ? '' : '<div class="lq">' + esc(it.q) + (it.qEn ? '<span class="lqen">' + esc(it.qEn) + '</span>' : '') + '</div>')
       + body
-      + '<div class="lrev" hidden></div>'
       + '</div>'
       + '<div class="lnav"><button class="rev" id="prev" type="button">← Sebelum</button>'
-      + '<span class="lpos">' + (sIdx + 1) + ' / ' + flat.length + '</span>'
+      + '<span class="lpos">' + (sIdx + 1) + ' / ' + total + '</span>'
       + '<button class="rev" id="next" type="button">Seterusnya →</button>'
       + '<button class="rev" id="pdf" type="button">PDF</button>'
-      + '<button class="rev" id="bk" type="button">← Chapters</button></div></div>';
+      + '<button class="rev" id="bk" type="button">← Chapters</button></div>'
+      + '<div class="lbuild">' + esc(buildTag()) + '</div></div>';
 
-    var rev = app.querySelector('.lrev');
-    function reveal(){
-      var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
-      var work = (it.working && it.working.length) ? '<div class="wk">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
-      rev.innerHTML = '<div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="ra">' + esc(ansTxt) + '</div>' + work;
-      rev.hidden = false;
+    function go(n){
+      var t = sIdx + n;
+      if (t < 0 || t >= total) return;
+      location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (t + 1);
     }
     var opts = app.querySelectorAll('.lopt');
     if (opts.length) {
       [].forEach.call(opts, function(b){
         b.onclick = function(){
           var j = parseInt(b.getAttribute('data-j'), 10);
+          latAns[ansKey] = {j: j};
           [].forEach.call(opts, function(x){ x.classList.remove('ok', 'bad'); });
           b.classList.add(j === it.answer ? 'ok' : 'bad');
           if (j !== it.answer) opts[it.answer].classList.add('ok');
-          reveal();
+          setTimeout(function(){ go(1); }, 550);
         };
       });
     }
     var ta = app.querySelector('.lwa'), sm = app.querySelector('.lsemak');
     if (ta && sm) {
-      var done = function(){ if (rev.hidden && ta.value.trim()) reveal(); };
+      var done = function(){ if (ta.value.trim()) { latAns[ansKey] = {text: ta.value.trim()}; go(1); } };
       sm.onclick = done;
       ta.onkeydown = function(e){ if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); done(); } };
-      ta.onblur = done;
-    }
-    function go(n){
-      var t = sIdx + n;
-      if (t < 0 || t >= flat.length) return;
-      location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (t + 1);
     }
     document.getElementById('prev').onclick = function(){ go(-1); };
     document.getElementById('next').onclick = function(){ go(1); };
@@ -625,6 +635,6 @@
     if (!location.hash || location.hash === '#/' || location.hash === '#') { boards(); return; }
     if (document.querySelector('.empty')) route();
   });
-  function boot(){ route(); }
+  function boot(){ var bt=document.getElementById('buildtag'); if (bt) bt.textContent = 'build ' + buildTag(); route(); }
   if (window.__dataReady) window.__dataReady.then(boot).catch(boot); else boot();
 })();
