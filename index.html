@@ -130,6 +130,8 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 h1.fullname{font-size:34px;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
 @media (max-width:720px){ .board .bname.bfull{font-size:27px} }
 @media (max-width:520px){ h1.fullname{font-size:26px} .board .bname.bfull{font-size:23px} }
+html,body{max-width:100%;overflow-x:hidden}
+@media (max-width:520px){.wrap{padding:0 14px}}
 </style>
 </head>
 <body>
@@ -218,6 +220,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 });
 </script>
 <script src="diagram.js?v=19"></script>
-<script src="app.js?v=35"></script>
+<script src="app.js?v=36"></script>
 </body>
 </html>
