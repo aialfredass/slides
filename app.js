@@ -210,10 +210,12 @@
     var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2);
     var mode = 'pen', colour = '#f2c200', drawing = false, last = null;
     function fit(){
-      var r = cv.parentNode.getBoundingClientRect();
+      var r = cv.parentNode.getBoundingClientRect(), old = null;
+      if (cv.width && cv.height){ old = document.createElement('canvas'); old.width = cv.width; old.height = cv.height; old.getContext('2d').drawImage(cv, 0, 0); }
       cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.lineJoin = ctx.lineCap = 'round';
+      if (old){ ctx.save(); ctx.setTransform(1,0,0,1,0,0); ctx.drawImage(old, 0, 0, cv.width, cv.height); ctx.restore(); }
     }
     fit();
     function pos(ev){
@@ -258,7 +260,7 @@
         if (mode === 'er') setMode('pen');
       };
     });
-    window.addEventListener('resize', function(){ fit(); }, {once:true});
+    window.addEventListener('resize', fit);
   }
 
   function go(d){
