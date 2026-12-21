@@ -227,43 +227,132 @@
     document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
   }
 
-  function buildPdfDom(f, s, c, items){
-    var d = document.createElement('div');
-    d.style.cssText = 'position:fixed;left:-20000px;top:0;width:794px;padding:56px 56px 40px;background:#fff;color:#111;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55';
-    var qs = items.map(function(it, i){
-      var body;
-      if (it.type === 'mcq') {
-        body = '<div style="margin:6px 0 0 20px">' + it.options.map(function(o, j){
-          return '<div style="margin:3px 0">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</div>';
-        }).join('') + '</div>';
-      } else if (it.type === 'steps') {
-        body = '<div style="height:96px;border-bottom:1px dotted #c9c4c0;margin:12px 0 0"></div>';
-      } else {
-        body = '<div style="height:56px;border-bottom:1px dotted #c9c4c0;margin:12px 0 0"></div>';
+  function paperOf(s, idx){
+    var ls = latihanSubject(form(formId), s.id);
+    var ch = ls && ls.chapters && ls.chapters[idx];
+    if (ch && ch.paper) return ch.paper;
+    var items = (ch && ch.items) || [];
+    var A = [], B = [], C = [];
+    items.forEach(function(it, i){
+      if (it.type === 'mcq') A.push({n: A.length + 1, marks: 1, q: it.q, options: it.options, answer: it.answer, hint: it.hint});
+      else if (it.type === 'steps') C.push({n: C.length + 1, marks: 10, q: it.q, answer: it.answer, working: it.steps || [], space: 'blank'});
+      else B.push({n: B.length + 1, marks: 4, q: it.q, answer: it.answer, working: [], space: 'lines'});
+    });
+    return {marks: {A: 20, B: 40, C: 40}, sections: [
+      {id: 'A', items: A}, {id: 'B', items: B}, {id: 'C', items: C}
+    ]};
+  }
+  function paperTotals(p){
+    var t = {A: 0, B: 0, C: 0};
+    (p.sections || []).forEach(function(sec){ (sec.items || []).forEach(function(it){ t[sec.id] = (t[sec.id] || 0) + (it.marks || 1); }); });
+    return t;
+  }
+  function omrHtml(n, print){
+    var cells = '';
+    for (var i = 1; i <= n; i++) {
+      cells += '<div class="omrc"><span class="omrn">' + i + '</span>'
+        + ['A','B','C','D'].map(function(L){ return '<span class="bub" data-b="' + i + '" data-l="' + L + '">' + L + '</span>'; }).join('')
+        + '</div>';
+    }
+    return '<div class="omr' + (print ? ' print' : '') + '"><div class="omrh">' + (print ? 'KERTAS JAWAPAN' : 'Kertas jawapan') + '</div><div class="omrg">' + cells + '</div></div>';
+  }
+  function answerScheme(p, print){
+    var h = '<div class="scheme"><h2>Skema jawapan</h2>';
+    (p.sections || []).forEach(function(sec){
+      if (!sec.items.length) return;
+      h += '<h3>Bahagian ' + sec.id + '</h3>';
+      sec.items.forEach(function(it){
+        var ans = (it.answer != null && it.options) ? (String.fromCharCode(65 + it.answer) + '. ' + esc(it.options[it.answer])) : esc(it.answer || '');
+        h += '<div class="sans"><b>' + it.n + '.</b> ' + ans
+          + (it.working && it.working.length ? '<div class="swork">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '')
+          + (it.marks ? '<span class="smk">[' + it.marks + ']</span>' : '')
+          + '</div>';
+      });
+    });
+    return h + '</div>';
+  }
+  function paperHtml(p, f, s, c, print){
+    var T = paperTotals(p), total = T.A + T.B + T.C;
+    var h = '<div class="pp' + (print ? ' print' : '') + '">'
+      + '<div class="pphead"><div class="ppk">' + esc(f.name) + ' · ' + esc(s.name) + '</div>'
+      + '<h1>' + esc(c.t) + '</h1>'
+      + '<div class="ppmarks">Bahagian A ' + T.A + ' · Bahagian B ' + T.B + ' · Bahagian C ' + T.C + ' · Jumlah ' + total + ' markah</div></div>';
+    (p.sections || []).forEach(function(sec){
+      if (!sec.items.length) return;
+      h += '<div class="sec"><div class="sech"><b>Bahagian ' + sec.id + '</b><span>' + sec.items.length + ' soalan · ' + (T[sec.id] || 0) + ' markah</span></div>';
+      sec.items.forEach(function(it){
+        var key = sec.id + it.n;
+        h += '<div class="q" data-key="' + key + '">'
+          + '<div class="qh"><span class="qn">' + it.n + '.</span><span class="qt">' + esc(it.q) + '</span>'
+          + (it.qEn ? '<span class="qen">' + esc(it.qEn) + '</span>' : '')
+          + '<span class="mk">[' + (it.marks || 1) + ']</span></div>';
+        if (it.options && it.options.length) {
+          h += '<div class="opts">' + it.options.map(function(o, j){
+            return '<button type="button" class="opt" data-j="' + j + '">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
+          }).join('') + '</div>';
+        } else if (print) {
+          h += '<div class="space ' + (it.space === 'lines' ? 'lines' : 'blank') + '" style="height:' + Math.max(70, (it.marks || 4) * 11) + 'px"></div>';
+        } else {
+          h += '<div class="waWrap"><textarea class="wa" rows="' + ((it.marks || 4) > 6 ? 5 : 3) + '" placeholder="Tulis jawapan anda di sini"></textarea>'
+            + '<button type="button" class="semak">Semak</button></div>';
+        }
+        if (!print) h += '<div class="reveal" hidden></div>';
+        h += '</div>';
+      });
+      if (sec.id === 'A') h += omrHtml(sec.items.length, print);
+      h += '</div>';
+    });
+    if (print) h += answerScheme(p, print);
+    return h + '</div>';
+  }
+  function wirePaper(root, p, print){
+    if (print) return;
+    [].forEach.call(root.querySelectorAll('.q'), function(qEl){
+      var key = qEl.getAttribute('data-key'), sec = key.charAt(0), n = parseInt(key.slice(1), 10);
+      var it = null;
+      (p.sections || []).forEach(function(s2){ if (s2.id === sec) s2.items.forEach(function(x){ if (x.n === n) it = x; }); });
+      if (!it) return;
+      var rev = qEl.querySelector('.reveal');
+      function reveal(picked){
+        var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
+        var work = (it.working && it.working.length) ? '<div class="wk">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
+        rev.innerHTML = '<div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="ra">' + esc(ansTxt) + '</div>' + work;
+        rev.hidden = false;
       }
-      return '<div style="margin:0 0 24px">'
-        + '<div style="font-weight:600">' + (i + 1) + '. ' + esc(it.q) + '</div>' + body + '</div>';
-    }).join('');
-    var ans = items.map(function(it, i){
-      var t;
-      if (it.type === 'mcq') t = String.fromCharCode(65 + it.answer) + '. ' + esc(it.options[it.answer]);
-      else if (it.type === 'steps') t = (it.steps || []).map(esc).join(' &rarr; ') + ' = <b>' + esc(it.answer) + '</b>';
-      else t = esc(it.answer);
-      return '<div style="margin:0 0 9px"><b>' + (i + 1) + '.</b> ' + t + '</div>';
-    }).join('');
-    d.innerHTML = '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#666">' + esc(f.name) + ' &middot; Latihan</div>'
-      + '<h1 style="font-size:26px;margin:8px 0 4px">' + esc(s.name) + '</h1>'
-      + '<div style="font-size:16px;color:#444;margin-bottom:28px">' + esc(c.t) + '</div>'
-      + qs
-      + '<div style="margin-top:26px;border-top:1px solid #ddd;padding-top:20px">'
-      + '<h2 style="font-size:18px;margin:0 0 12px">Answers</h2>' + ans + '</div>';
+      var opts = qEl.querySelectorAll('.opt');
+      if (opts.length) {
+        [].forEach.call(opts, function(b){
+          b.onclick = function(){
+            var j = parseInt(b.getAttribute('data-j'), 10);
+            [].forEach.call(opts, function(x){ x.classList.remove('ok', 'bad'); });
+            b.classList.add(j === it.answer ? 'ok' : 'bad');
+            if (j !== it.answer) opts[it.answer].classList.add('ok');
+            [].forEach.call(root.querySelectorAll('.bub[data-b="' + n + '"]'), function(bub){
+              bub.classList.toggle('on', bub.getAttribute('data-l') === String.fromCharCode(65 + j));
+            });
+            reveal(j);
+          };
+        });
+      }
+      var ta = qEl.querySelector('.wa'), sm = qEl.querySelector('.semak');
+      if (ta && sm) {
+        var done = function(){ if (rev.hidden && ta.value.trim()) reveal(); };
+        sm.onclick = done;
+        ta.onkeydown = function(e){ if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); done(); } };
+        ta.onblur = done;
+      }
+    });
+  }
+  function buildPdfDom(f, s, c, p){
+    var d = document.createElement('div');
+    d.style.cssText = 'position:fixed;left:-20000px;top:0;width:794px;background:#fff;color:#111;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55';
+    d.innerHTML = paperHtml(p, f, s, c, true);
     document.body.appendChild(d);
     return d;
   }
-
-  function exportPdf(f, s, c, items){
+  function exportPdf(f, s, c, p){
     var name = (s.name + ' ' + c.t).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
-    var node = buildPdfDom(f, s, c, items);
+    var node = buildPdfDom(f, s, c, p);
     return html2canvas(node, {scale: 2, backgroundColor: '#ffffff', windowWidth: 794}).then(function(canvas){
       var pdf = new jspdf.jsPDF('p', 'pt', 'a4');
       var pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight();
@@ -282,54 +371,20 @@
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var c = s.chapters[chapIdx], items = latItems(s, chapIdx);
+    var p = paperOf(s, chapIdx);
     var head = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
-      + '<h1>'+esc(c.t)+'</h1><p class="lede">'+esc(f.name)+' · '+esc(s.name)+'</p></div>';
-    if (!items.length) {
-      app.innerHTML = head + '<div class="wrap"><div class="empty"><b>Latihan for this chapter is not ready yet.</b></div>'
-        + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button> <button class="rev" id="pdf" type="button">PDF</button></div></div>';
-      document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
-      return;
-    }
-    var body = items.map(function(it, i){
-      var inner;
-      if (it.type === 'mcq') {
-        inner = (it.options||[]).map(function(o, oi){
-          return '<button class="opt" data-q="'+i+'" data-o="'+oi+'" style="display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border-radius:12px;border:1px solid #ddd8d4;background:#fff;font-size:17px">'+esc(o)+'</button>';
-        }).join('');
-      } else {
-        inner = '<button class="show" data-q="'+i+'" style="padding:12px 18px;border-radius:12px;background:#251f21;color:#fff;font-size:15px">Show answer</button>'
-          + '<div class="ans" data-ans="'+i+'" hidden style="margin-top:12px;font-size:18px">'
-          + (it.type === 'steps' ? (it.steps||[]).map(function(st){ return '<div>'+esc(st)+'</div>'; }).join('') + '<div style="font-weight:700;margin-top:6px">'+esc(it.answer)+'</div>' : esc(it.answer))
-          + '</div>';
-      }
-      return '<div class="latq" style="background:#fff;border-radius:16px;padding:20px 18px;margin:0 0 14px">'
-        + '<div style="font-size:13px;color:#8d888a;margin-bottom:6px">Question '+(i+1)+'</div>'
-        + '<div style="font-size:19px;font-weight:600;line-height:1.35">'+esc(it.q)+'</div>'
-        + (it.hint ? '<div style="font-size:14px;color:#6f686b;margin-top:8px">Hint: '+esc(it.hint)+'</div>' : '')
-        + '<div style="margin-top:12px">'+inner+'</div></div>';
-    }).join('');
-    app.innerHTML = head + '<div class="wrap">' + body
+      + '<h1>' + esc(c.t) + '</h1><p class="lede">' + esc(f.name) + ' · ' + esc(s.name) + '</p></div>';
+    app.innerHTML = head + '<div class="wrap">' + paperHtml(p, f, s, c, false)
       + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button> <button class="rev" id="pdf" type="button">PDF</button></div></div>';
-    [].forEach.call(app.querySelectorAll('.opt'), function(b){
-      b.onclick = function(){
-        var qi = +b.getAttribute('data-q'), oi = +b.getAttribute('data-o'), it = items[qi];
-        [].forEach.call(app.querySelectorAll('.opt[data-q="'+qi+'"]'), function(x){ x.style.background = '#fff'; x.style.borderColor = '#ddd8d4'; });
-        var ok = (it.answer === oi);
-        b.style.background = ok ? '#e7f3ea' : '#fbeaea';
-        b.style.borderColor = ok ? '#4c8a5b' : '#b45151';
-      };
-    });
-    [].forEach.call(app.querySelectorAll('.show'), function(b){
-      b.onclick = function(){ var qi = b.getAttribute('data-q'); var el = app.querySelector('.ans[data-ans="'+qi+'"]'); if (el) el.hidden = !el.hidden; };
-    });
+    wirePaper(app, p, false);
     document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
     var pb = document.getElementById('pdf');
-    if (pb) pb.onclick = function(){
+    pb.onclick = function(){
       pb.disabled = true; pb.textContent = 'PDF…';
-      exportPdf(f, s, c, items).then(function(r){ r.pdf.save(r.name); pb.disabled = false; pb.textContent = 'PDF'; })
+      exportPdf(f, s, c, p).then(function(r){ r.pdf.save(r.name); pb.disabled = false; pb.textContent = 'PDF'; })
         .catch(function(){ pb.disabled = false; pb.textContent = 'PDF'; });
     };
-    window.__latihanPdf = function(){ return exportPdf(f, s, c, items).then(function(r){ return r.pdf.output('datauristring'); }); };
+    window.__latihanPdf = function(){ return exportPdf(f, s, c, p).then(function(r){ return r.pdf.output('datauristring'); }); };
   }
 
   function slide(){
