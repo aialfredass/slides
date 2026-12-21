@@ -49,6 +49,7 @@
     var f = form(qs.form || formId), s = subj(f, qs.subject || '');
     if (!f || !s) { document.body.innerHTML = '<p style="font:16px sans-serif;padding:24px">Unknown subject for print.</p>'; return true; }
     var ci = Math.max(0, parseInt(qs.chap || '1', 10) - 1);
+    formId = f.id; subjectId = s.id; chapIdx = ci;
     var c = s.chapters[ci], p = paperOf(s, ci);
     if (!c || !p) { document.body.innerHTML = '<p style="font:16px sans-serif;padding:24px">No paper for that chapter.</p>'; return true; }
     var st = document.createElement('style');
