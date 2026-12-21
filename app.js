@@ -15,13 +15,10 @@
     if (c.terms && c.terms.length) out.push({kind:'terms', title:(e?'Key terms':'Istilah penting'), terms:c.terms,
       d:{type:'parts', items:c.terms.map(function(t){return t[0];})}});
     if (c.rules && c.rules.length) out.push({kind:'teach', title:(e?'Rules and steps':'Hukum dan langkah'), rules:c.rules, d:c.d});
-    if (c.d) out.push({kind:'teach', title:(e?'How it works':'Cara ia berfungsi'), rules:(c.rules||[]).slice(0,3),
-      d:{type: (c.d.type==='cycle'?'flow':(c.d.type==='flow'?'steps':'cycle')), items:(c.d.items||[])}});
     out.push({kind:'example', title:(e?'Worked example':'Contoh berjawab'), ex:c.ex,
       d:{type:'formula', items:((c.ex&&c.ex.steps)||[]).slice(0,4)}});
     for (var i=0;i<qs.length;i+=2){
-      out.push({kind:'quiz', title:(e?'Quiz':'Kuiz'), qs:qs.slice(i,i+2),
-        d:{type:'compare', items:qs.slice(i,i+2).map(function(q,k){return {label:(k+1)+'. '+(e?'Answer':'Jawapan'), v:60};})}});
+      out.push({kind:'quiz', title:(e?'Quiz':'Kuiz'), qs:qs.slice(i,i+2), d:null});
     }
     return out;
   }
@@ -67,7 +64,8 @@
     document.body.classList.remove('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
-    var vis = window.renderDiagram ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
+    var vis = (sl.d && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
+    var single = vis ? '' : ' single';
     var body = '';
     if (sl.kind === 'opener'){
       body = '<div class="lead"><div class="chap">'+esc(sl.chap||'')+'</div><h2>'+esc(sl.title)+'</h2>'
@@ -99,7 +97,7 @@
     app.innerHTML = '<div class="stage" style="--c:'+(s.colour||'#2b4a63')+'">'
       + '<div class="slide" id="sl">'
       +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span><span>'+(sIdx+1)+' / '+dv.length+'</span></div>'
-      +   '<div class="body"><div class="text">'+body+'</div><div class="vis">'+vis+'</div></div>'
+      +   '<div class="body'+single+'"><div class="text">'+body+'</div>'+(vis?'<div class="vis">'+vis+'</div>':'')+'</div>'
       +   '<div class="bar"><i style="width:'+((sIdx+1)/dv.length*100)+'%"></i></div>'
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
