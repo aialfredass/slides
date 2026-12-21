@@ -107,6 +107,7 @@
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
       + '<button class="ctrl next" id="next" type="button" aria-label="Next slide">›</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
+      + '<div class="rot">Turn your phone sideways</div>'
       + '</div>'
       + '<div class="sheet" id="sheet" hidden><div class="sheet-in">'
       +   '<div class="sheet-h"><b>'+esc(s.name)+' · '+s.chapters.length+' chapters</b><button class="rev" id="close" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
