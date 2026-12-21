@@ -302,7 +302,6 @@
       if (sec.id === 'A') h += omrHtml(sec.items.length, print);
       h += '</div>';
     });
-    if (print) h += answerScheme(p, print);
     return h + '</div>';
   }
   function wirePaper(root, p, print){
