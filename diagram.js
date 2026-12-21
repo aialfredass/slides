@@ -30,7 +30,7 @@
   function flow(items){
     var n = Math.min(items.length,4) || 1, gap = 34, w = (W - gap*(n-1)) / n, h = 150, y = 190, out = '';
     for (var i=0;i<n;i++){
-      out += node(i*(w+gap), y, w, h, wrap(items[i], 16), 26, i*0.55);
+      out += node(i*(w+gap), y, w, h, wrap(items[i], 15), 31, i*0.55);
       if (i < n-1){
         var ax = i*(w+gap)+w+6, ay = y+h/2;
         out += '<path d="M'+ax+' '+ay+' L'+(ax+gap-12)+' '+ay+'" stroke="rgba(255,255,255,.7)" stroke-width="3" stroke-dasharray="40" stroke-dashoffset="40">'
@@ -39,7 +39,7 @@
           + '<animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55+0.8)+'s" dur="0.3s" fill="freeze"/></path>';
       }
     }
-    out += '<circle r="9" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="4s" repeatCount="indefinite"/>'
+    out += '<circle r="11" fill="#fff" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="4s" repeatCount="indefinite"/>'
       + '<animateMotion dur="4s" repeatCount="indefinite" path="M0 '+y+' L'+W+' '+y+'"/></circle>';
     return out;
   }
@@ -50,9 +50,9 @@
       var a = -Math.PI/2 + i*2*Math.PI/n, x = cx + r*Math.cos(a), y = cy + r*Math.sin(a);
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.5)+'s" dur="0.5s" fill="freeze"/>'
         + '<circle cx="'+x+'" cy="'+y+'" r="62" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.5)" stroke-width="2"/>'
-        + textLines(wrap(items[i],11), x, y-6, 22, 19, 'middle', '#fff') + '</g>';
+        + textLines(wrap(items[i],11), x, y-4, 26, 24, 'middle', '#fff') + '</g>';
     }
-    out += '<circle r="10" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M'+cx+' '+(cy-r)+' A'+r+' '+r+' 0 1 1 '+(cx-0.01)+' '+(cy-r)+'"/></circle>';
+    out += '<circle r="12" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M'+cx+' '+(cy-r)+' A'+r+' '+r+' 0 1 1 '+(cx-0.01)+' '+(cy-r)+'"/></circle>';
     return out;
   }
   function steps(items){
@@ -64,8 +64,8 @@
         + '<rect x="45" y="'+y+'" width="'+w+'" height="'+h+'" rx="14" fill="rgba(255,255,255,.22)">'
         + '<animate attributeName="width" from="0" to="'+w+'" begin="'+(i*0.5)+'s" dur="0.9s" fill="freeze"/></rect>'
         + '<circle cx="95" cy="'+(y+h/2)+'" r="22" fill="#fff"/>'
-        + '<text x="95" y="'+(y+h/2+8)+'" font-size="22" font-weight="700" text-anchor="middle" fill="#251f21">'+(i+1)+'</text>'
-        + textLines(wrap(items[i],42), 140, y+h/2-8, 26, 24, 'start', '#fff') + '</g>';
+        + '<text x="95" y="'+(y+h/2+9)+'" font-size="26" font-weight="700" text-anchor="middle" fill="#251f21">'+(i+1)+'</text>'
+        + textLines(wrap(items[i],40), 145, y+h/2-9, 30, 28, 'start', '#fff') + '</g>';
     }
     return out;
   }
@@ -75,7 +75,7 @@
       var y = 30 + (n-1-i)*h;
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55)+'s" dur="0.5s" fill="freeze"/>'
         + '<rect x="'+(120+i*18)+'" y="'+y+'" width="'+(W-240-i*36)+'" height="'+(h-14)+'" rx="12" fill="rgba(255,255,255,'+(0.12+i*0.07)+')" stroke="rgba(255,255,255,.4)" stroke-width="2"/>'
-        + textLines(wrap(items[n-1-i],34), W/2, y+(h-14)/2+8, 24, 23, 'middle', '#fff') + '</g>';
+        + textLines(wrap(items[n-1-i],32), W/2, y+(h-14)/2+9, 28, 27, 'middle', '#fff') + '</g>';
     }
     return out;
   }
@@ -90,7 +90,7 @@
         + '<rect x="'+x+'" y="'+base+'" width="'+bw+'" height="'+h+'" rx="10" fill="rgba(255,255,255,.85)">'
         + '<animate attributeName="height" from="0" to="'+h+'" dur="0.9s" begin="'+(i*0.4)+'s" fill="freeze"/>'
         + '<animate attributeName="y" from="'+base+'" to="'+(base-h)+'" dur="0.9s" begin="'+(i*0.4)+'s" fill="freeze"/></rect>'
-        + textLines(wrap(label,12), x+bw/2, base+28, 22, 20, 'middle', '#fff') + '</g>';
+        + textLines(wrap(label,12), x+bw/2, base+32, 26, 24, 'middle', '#fff') + '</g>';
     }
     out += '<line x1="40" y1="'+base+'" x2="'+(W-40)+'" y2="'+base+'" stroke="rgba(255,255,255,.5)" stroke-width="2"/>';
     return out;
@@ -103,9 +103,9 @@
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.5)+'s" dur="0.45s" fill="freeze"/>'
         + '<line x1="'+x+'" y1="'+y+'" x2="'+x+'" y2="'+(up? y-58 : y+58)+'" stroke="rgba(255,255,255,.45)" stroke-width="2"/>'
         + '<circle cx="'+x+'" cy="'+y+'" r="12" fill="#fff"/>'
-        + textLines(wrap(items[i],14), x, up? y-72 : y+96, 22, 20, 'middle', '#fff') + '</g>';
+        + textLines(wrap(items[i],14), x, up? y-78 : y+104, 26, 24, 'middle', '#fff') + '</g>';
     }
-    out += '<circle r="9" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M'+x0+' '+y+' L'+x1+' '+y+'"/></circle>';
+    out += '<circle r="11" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M'+x0+' '+y+' L'+x1+' '+y+'"/></circle>';
     return out;
   }
   function parts(items){
@@ -118,7 +118,7 @@
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.6)+'s" dur="0.5s" fill="freeze"/>'
         + '<path d="M'+tx+' '+ty+' L'+lx+' '+ly+'" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none" stroke-dasharray="300" stroke-dashoffset="300">'
         + '<animate attributeName="stroke-dashoffset" from="300" to="0" dur="0.6s" begin="'+(i*0.6)+'s" fill="freeze"/></path>'
-        + textLines(wrap(items[i],20), lx, ly, 24, 21, p[2], '#fff') + '</g>';
+        + textLines(wrap(items[i],20), lx, ly, 28, 25, p[2], '#fff') + '</g>';
     }
     return out;
   }
@@ -127,7 +127,7 @@
     for (var i=0;i<n;i++){
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55)+'s" dur="0.5s" fill="freeze"/>'
         + '<rect x="'+(x0+i*step-step/2+8)+'" y="'+(y-52)+'" width="'+(step-16)+'" height="104" rx="14" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)" stroke-width="2"/>'
-        + textLines(wrap(items[i],12), x0+i*step+step/2, y+8, 26, 24, 'middle', '#fff') + '</g>';
+        + textLines(wrap(items[i],12), x0+i*step+step/2, y+10, 30, 28, 'middle', '#fff') + '</g>';
       if (i<n-1) out += '<text x="'+(x0+i*step+step/2+step/2)+'" y="'+(y+12)+'" font-size="34" text-anchor="middle" fill="rgba(255,255,255,.7)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55+0.4)+'s" dur="0.3s" fill="freeze"/>=</text>';
     }
     return out;
