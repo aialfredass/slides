@@ -360,6 +360,7 @@ window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
  d:{type:"timeline",items:["1511 Portugis","1641 Belanda","1786 Pulau Pinang","1819 Singapura","1824 Melaka"]},
  slides:[
   {kind:"opener",chap:"Bab 1",title:"Kedatangan Kuasa Barat",line:"Tiga kuasa Eropah datang kerana rempah. Kedatangan mereka mengubah politik dan ekonomi Alam Melayu.",d:{type:"cycle",items:["Rempah","Laluan dagang","Pelabuhan","Kuasa Barat"]}},
+  {kind:"index",title:"Kandungan bab ini",items:["Rempah dan laluan perdagangan","Alam Melayu di tengah laluan","1511: Portugis menawan Melaka","1641: Belanda mengambil alih","1786: Pulau Pinang","1819: Singapura","1824: Negeri-negeri Selat","Istilah penting, contoh berjawab dan kuiz"]},
   {kind:"idea",title:"Rempah yang bernilai",line:"Lada hitam dan cengkih hanya tumbuh di rantau ini, dan harganya di Eropah jauh lebih tinggi daripada di sini.",d:{type:"flow",items:["Alam Melayu","Melaka","Lisbon","Eropah"]}},
   {kind:"idea",title:"Alam Melayu di tengah laluan",line:"Selat Melaka menghubungkan China dan India, jadi sesiapa yang mengawalnya mengawal perdagangan timur.",d:{type:"parts",items:["Selat Melaka","Kepulauan rempah","China","India"]}},
   {kind:"idea",title:"1511: Portugis menawan Melaka",line:"Portugis mahu laluan rempah, bukan negeri. Selepas 1511, pedagang mula mencari pelabuhan lain.",d:{type:"compare",items:[{label:"1511 Melaka jatuh",v:92},{label:"Laluan beralih",v:55}]}},
