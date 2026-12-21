@@ -227,21 +227,22 @@ html,body{max-width:100%;overflow-x:hidden}
 @media (max-aspect-ratio:1/1){
   .rot{display:none!important}
   .slide{padding:7cqw 6cqw 26cqw}
-  .furn{font-size:2.5cqw;letter-spacing:.08em}
+  .furn{font-size:3.1cqw;letter-spacing:.06em}
   .furn .dot{width:1.3cqw;height:1.3cqw}
-  .body{grid-template-columns:1fr;gap:4.5cqw;align-items:start;margin-top:3.5cqw}
+  .body{grid-template-columns:1fr;gap:4.5cqw;align-items:center;margin-top:3.5cqw}
+  .body .text{max-height:100%;overflow:auto}
   .body.single .text{max-width:100%}
   .text{order:1;gap:3cqw}
   .vis{order:2;aspect-ratio:auto;max-height:34vh;padding:2.6cqw;border-radius:3cqw}
   .vis svg{width:100%;height:auto;max-height:32vh}
   .chap{font-size:2.6cqw;margin-bottom:2.4cqw}
-  .slide h2{font-size:8.4cqw;line-height:1.08}
+  .slide h2{font-size:9.2cqw;line-height:1.06}
   .teach{font-size:3.9cqw;max-width:100%}
   .pill{font-size:2.4cqw}
   .terms{gap:2.6cqw}
   .term{font-size:3.5cqw}
   .term b{font-size:3.7cqw}
-  .rules{font-size:3.6cqw;padding-left:5.4cqw}
+  .rules{font-size:3.9cqw;padding-left:5.4cqw}
   .rules li{margin:1.5cqw 0}
   .q{font-size:3.6cqw}
   .ans{font-size:4.6cqw}
@@ -262,7 +263,7 @@ html,body{max-width:100%;overflow-x:hidden}
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='52';
+window.SLIDES_BUILD='53';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-bi-latihan.js","latihan"],
@@ -348,6 +349,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=52"></script>
+<script src="app.js?v=53"></script>
 </body>
 </html>
