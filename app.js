@@ -227,6 +227,57 @@
     document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
   }
 
+  function buildPdfDom(f, s, c, items){
+    var d = document.createElement('div');
+    d.style.cssText = 'position:fixed;left:-20000px;top:0;width:794px;padding:56px 56px 40px;background:#fff;color:#111;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55';
+    var qs = items.map(function(it, i){
+      var body;
+      if (it.type === 'mcq') {
+        body = '<div style="margin:6px 0 0 20px">' + it.options.map(function(o, j){
+          return '<div style="margin:3px 0">' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</div>';
+        }).join('') + '</div>';
+      } else if (it.type === 'steps') {
+        body = '<div style="height:96px;border-bottom:1px dotted #c9c4c0;margin:12px 0 0"></div>';
+      } else {
+        body = '<div style="height:56px;border-bottom:1px dotted #c9c4c0;margin:12px 0 0"></div>';
+      }
+      return '<div style="margin:0 0 24px">'
+        + '<div style="font-weight:600">' + (i + 1) + '. ' + esc(it.q) + '</div>' + body + '</div>';
+    }).join('');
+    var ans = items.map(function(it, i){
+      var t;
+      if (it.type === 'mcq') t = String.fromCharCode(65 + it.answer) + '. ' + esc(it.options[it.answer]);
+      else if (it.type === 'steps') t = (it.steps || []).map(esc).join(' &rarr; ') + ' = <b>' + esc(it.answer) + '</b>';
+      else t = esc(it.answer);
+      return '<div style="margin:0 0 9px"><b>' + (i + 1) + '.</b> ' + t + '</div>';
+    }).join('');
+    d.innerHTML = '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#666">' + esc(f.name) + ' &middot; Latihan</div>'
+      + '<h1 style="font-size:26px;margin:8px 0 4px">' + esc(s.name) + '</h1>'
+      + '<div style="font-size:16px;color:#444;margin-bottom:28px">' + esc(c.t) + '</div>'
+      + qs
+      + '<div style="margin-top:26px;border-top:1px solid #ddd;padding-top:20px">'
+      + '<h2 style="font-size:18px;margin:0 0 12px">Answers</h2>' + ans + '</div>';
+    document.body.appendChild(d);
+    return d;
+  }
+
+  function exportPdf(f, s, c, items){
+    var name = (s.name + ' ' + c.t).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
+    var node = buildPdfDom(f, s, c, items);
+    return html2canvas(node, {scale: 2, backgroundColor: '#ffffff', windowWidth: 794}).then(function(canvas){
+      var pdf = new jspdf.jsPDF('p', 'pt', 'a4');
+      var pw = pdf.internal.pageSize.getWidth(), ph = pdf.internal.pageSize.getHeight();
+      var img = canvas.toDataURL('image/jpeg', 0.9);
+      var ih = canvas.height * pw / canvas.width;
+      for (var y = 0; y < ih - 1; y += ph) {
+        if (y) pdf.addPage();
+        pdf.addImage(img, 'JPEG', 0, -y, pw, ih);
+      }
+      document.body.removeChild(node);
+      return {pdf: pdf, name: name};
+    });
+  }
+
   function latihanItem(){
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
@@ -235,7 +286,7 @@
       + '<h1>'+esc(c.t)+'</h1><p class="lede">'+esc(f.name)+' · '+esc(s.name)+'</p></div>';
     if (!items.length) {
       app.innerHTML = head + '<div class="wrap"><div class="empty"><b>Latihan for this chapter is not ready yet.</b></div>'
-        + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button></div></div>';
+        + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button> <button class="rev" id="pdf" type="button">PDF</button></div></div>';
       document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
       return;
     }
@@ -258,7 +309,7 @@
         + '<div style="margin-top:12px">'+inner+'</div></div>';
     }).join('');
     app.innerHTML = head + '<div class="wrap">' + body
-      + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button></div></div>';
+      + '<div class="foot"><button class="rev" id="bk" type="button">← Chapters</button> <button class="rev" id="pdf" type="button">PDF</button></div></div>';
     [].forEach.call(app.querySelectorAll('.opt'), function(b){
       b.onclick = function(){
         var qi = +b.getAttribute('data-q'), oi = +b.getAttribute('data-o'), it = items[qi];
@@ -272,6 +323,13 @@
       b.onclick = function(){ var qi = b.getAttribute('data-q'); var el = app.querySelector('.ans[data-ans="'+qi+'"]'); if (el) el.hidden = !el.hidden; };
     });
     document.getElementById('bk').onclick = function(){ subjectId = null; location.hash = '#/' + boardId + '/' + modeId + '/' + formId; };
+    var pb = document.getElementById('pdf');
+    if (pb) pb.onclick = function(){
+      pb.disabled = true; pb.textContent = 'PDF…';
+      exportPdf(f, s, c, items).then(function(r){ r.pdf.save(r.name); pb.disabled = false; pb.textContent = 'PDF'; })
+        .catch(function(){ pb.disabled = false; pb.textContent = 'PDF'; });
+    };
+    window.__latihanPdf = function(){ return exportPdf(f, s, c, items).then(function(r){ return r.pdf.output('datauristring'); }); };
   }
 
   function slide(){
