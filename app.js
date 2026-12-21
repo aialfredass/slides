@@ -95,10 +95,8 @@
         + '<span class="bgo">Open →</span></button>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM &amp; KSSR Slides</b></div>'
-      + '<h1>Every chapter as a deck you can present.</h1>'
-      + '<p class="lede">Choose a curriculum. Then pick a subject, and switch form or standard with the tabs at the top.</p></div>'
-      + '<div class="wrap"><div class="boards">'+cards+'</div>'
-      + '<div class="foot">Decks follow the textbook chapter by chapter.</div></div>';
+      + '<h1>Slides</h1></div>'
+      + '<div class="wrap"><div class="boards">'+cards+'</div></div>';
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
       el.onclick = function(){ boardId = el.getAttribute('data-board'); location.hash = '#/' + boardId; window.scrollTo(0,0); };
     });
@@ -123,23 +121,16 @@
       return '<button class="card" data-group="'+g.key+'" style="--c:'+(v.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in">'
         + '<span class="nm">'+esc(g.name)+'</span>'
-        + '<span class="sub">'+(many ? (g.variants.length===2?'Malay and English decks':'Decks') : esc(v.note||''))+'</span>'
         + '<span class="row"><span class="chip'+(many?'':' '+(en(v)?'en':''))+'">'+(many?'BM + EN':esc(v.lang))+'</span>'
         + '<span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
-    var isPrimary = curBoard().id === 'kssr';
-    var head = isPrimary ? (esc(f.name) + ' subjects') : (esc(f.name) + ' subjects');
-    var lede = isPrimary
-      ? 'Pick a subject. Mathematics, Science and Sejarah are in Chinese; Bahasa Melayu is in Malay and English is in English.'
-      : 'Pick a subject. For Maths and Science you choose the language first. Then pick a chapter and present the deck.';
-    var empty = cards ? '' : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b><span>Each subject will list its textbook chapters here, and every chapter opens as its own deck. Nothing is published for '+esc(f.name)+' yet.</span></div>';
+    var empty = cards ? '' : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b></div>';
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
-      + '<h1>'+head+'</h1>'
-      + '<p class="lede">'+lede+'</p></div>'
+      + '<h1>'+esc(curBoard().name)+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
-      + '<div class="foot"><button class="rev bk" type="button">← '+esc(curBoard().name)+'</button> &nbsp; Chapter titles follow the textbook.</div></div>';
+      + '<div class="foot"><button class="rev bk" type="button">← Slides</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){
       var nf = b.getAttribute('data-form');
       if (nf === formId) return;
@@ -166,8 +157,8 @@
         + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
         + '<span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
-      + '<h1>'+esc(g.name)+'</h1><p class="lede">Choose the language for this deck.</p></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
+      + '<h1>'+esc(g.name)+'</h1></div>'
       + '<div class="wrap"><div class="grid">'+cards+'</div>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-lang]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + b.getAttribute('data-lang'); }; });
@@ -180,8 +171,8 @@
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
         + '<span class="len">'+deck(s,c).length+'</span></button></li>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
-      + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters · tap a chapter to open its deck.</p></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
+      + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters</p></div>'
       + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-chap]'), function(b){ b.onclick = function(){ location.hash = '#/' + formId + '/' + subjectId + '/' + (parseInt(b.getAttribute('data-chap'),10)+1) + '/1'; }; });
