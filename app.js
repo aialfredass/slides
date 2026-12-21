@@ -46,6 +46,12 @@
     var list = s.chapters.map(function(ch,i){
       return '<li><button data-jump="'+i+'" aria-current="'+(i===idx)+'"><span class="n">'+(i+1)+'</span><span>'+esc(ch.t)+'</span></button></li>';
     }).join('');
+    var qs = (c.quiz && c.quiz.length ? c.quiz : (c.pq ? [c.pq] : []));
+    var quizRows = qs.map(function(q,i){
+      return '<span class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
+        + '<button class="rev" type="button" data-q="'+i+'">'+(en?'Answer':'Jawapan')+'</button>'
+        + '<span class="pa" hidden>'+esc(q.a)+'</span></span>';
+    }).join('');
     var vis = (window.renderDiagram ? window.renderDiagram(c, en) : '');
     app.innerHTML = '<div class="stage" style="--c:'+(s.colour||'#2b4a63')+'">'
       + '<div class="slide" id="sl">'
@@ -62,9 +68,7 @@
       +   '<div class="exrow"><div><span class="lbl">'+(en?'Worked example':'Contoh berjawab')+'</span>'
       +     '<p class="q">'+esc(c.ex?c.ex.q:'')+'</p><ol>'+steps+'</ol></div>'
       +     '<div class="a">'+(en?'Answer: ':'Jawapan: ')+'<b>'+esc(c.ex?c.ex.a:'')+'</b></div></div>'
-      +   '<div class="check"><span class="lbl">'+(en?'Check':'Semak')+'</span><span class="q">'+esc(c.pq?c.pq.q:'')+'</span>'
-      +     '<button class="rev" id="rev" type="button">'+(en?'Show answer':'Tunjuk jawapan')+'</button>'
-      +     '<span class="pa" id="pa" hidden>'+esc(c.pq?c.pq.a:'')+'</span></div>'
+      +   '<div class="quiz"><span class="h">'+(en?'Quiz':'Kuiz')+'</span>'+quizRows+'</div>'
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous chapter"'+(idx===0?' disabled':'')+'>‹</button>'
@@ -82,12 +86,14 @@
     document.getElementById('menu').onclick = function(e){ e.stopPropagation(); document.getElementById('sheet').hidden = false; };
     document.getElementById('close').onclick = function(){ document.getElementById('sheet').hidden = true; };
     document.getElementById('sheet').onclick = function(e){ if (e.target.id === 'sheet') e.currentTarget.hidden = true; };
-    document.getElementById('rev').onclick = function(e){
-      e.stopPropagation();
-      var pa = document.getElementById('pa'), open = pa.hidden;
-      pa.hidden = !open;
-      this.textContent = open ? (en?'Hide answer':'Sembunyi') : (en?'Show answer':'Tunjuk jawapan');
-    };
+    [].forEach.call(document.querySelectorAll('.quiz .rev'), function(b){
+      b.onclick = function(e){
+        e.stopPropagation();
+        var pa = b.parentNode.querySelector('.pa');
+        pa.hidden = !pa.hidden;
+        b.textContent = pa.hidden ? (en?'Answer':'Jawapan') : (en?'Hide':'Sembunyi');
+      };
+    });
     document.getElementById('sl').onclick = function(){ document.body.classList.toggle('clean'); };
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
       b.onclick = function(){ idx = parseInt(b.getAttribute('data-jump'),10); document.getElementById('sheet').hidden = true; setHash(true); slide(); };
