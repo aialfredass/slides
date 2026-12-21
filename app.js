@@ -139,7 +139,7 @@
         + '<span class="bmeta">'+esc(range)+' · '+n+' subject'+(n===1?'':'s')+' · '+ch+' chapter'+(ch===1?'':'s')+'</span>'
         + '<span class="bgo">Open →</span></button>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1>Curriculum</h1></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div></div>';
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
@@ -177,7 +177,7 @@
       + '<span class="bname bfull">Latihan</span>'
       + '<span class="bmeta">'+(lt ? lt + ' question' + (lt===1?'':'s') : 'Not written yet')+'</span>'
       + '<span class="bgo">Open →</span></button>';
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(b))+'</h1></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div>'
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
@@ -202,7 +202,7 @@
     var empty = cards ? '' : (modeId === 'latihan'
       ? '<div class="empty"><b>No latihan for '+esc(f.name)+' yet.</b></div>'
       : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b></div>');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
@@ -231,7 +231,7 @@
         + '<span class="sub">'+esc(s.note||'')+'</span>'
         + '<span class="row"><span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1>'+esc(g.name)+'</h1></div>'
       + '<div class="wrap"><div class="grid">'+cards+'</div>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
@@ -246,7 +246,7 @@
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
         + '<span class="len">'+(n || '—')+'</span></button></li>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters</p></div>'
       + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
@@ -522,7 +522,7 @@
     var c = s.chapters[chapIdx];
     var p = paperOf(s, chapIdx);
     var flat = flatItems(p);
-    var head = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+    var head = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1>' + esc(c.t) + '</h1><p class="lede">' + esc(f.name) + ' · ' + esc(s.name) + '</p></div>';
     if (!flat.length) {
       app.innerHTML = head + '<div class="wrap"><div class="empty"><b>Latihan for this chapter is not ready yet.</b></div>'
