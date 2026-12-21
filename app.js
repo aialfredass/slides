@@ -5,6 +5,7 @@
   var formId = D.boards[0].forms[0].id, subjectId = null, chapIdx = 0, sIdx = 0;
   function board(id){ for (var i=0;i<D.boards.length;i++) if (D.boards[i].id===id) return D.boards[i]; return D.boards[0]; }
   function curBoard(){ return board(boardId); }
+  function boardFull(b){ return b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah'; }
   function forms(){ return curBoard().forms; }
   function findForm(b,id){ for (var j=0;j<b.forms.length;j++) if (b.forms[j].id===id) return b.forms[j]; return null; }
   function form(id){
@@ -96,12 +97,11 @@
       var full = b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah';
       var range = b.forms.length ? (b.forms[0].name + ' to ' + b.forms[b.forms.length-1].name) : '';
       return '<button class="board" data-board="'+b.id+'">'
-        + '<span class="bname">'+esc(b.name)+'</span>'
-        + '<span class="btag">'+esc(full)+'</span>'
+        + '<span class="bname bfull">'+esc(full)+'</span>'
         + '<span class="bmeta">'+esc(range)+' · '+n+' subject'+(n===1?'':'s')+' · '+ch+' chapter'+(ch===1?'':'s')+'</span>'
         + '<span class="bgo">Open →</span></button>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM &amp; KSSR Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1>Slides</h1></div>'
       + '<div class="wrap"><div class="boards">'+cards+'</div></div>';
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
@@ -134,8 +134,8 @@
     }).join('');
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     var empty = cards ? '' : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b></div>';
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
-      + '<h1>'+esc(curBoard().name)+'</h1></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
+      + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
       + '<div class="foot"><button class="rev bk" type="button">← Slides</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){
@@ -164,7 +164,7 @@
         + '<span class="row"><span class="chip'+(en(s)?' en':'')+'">'+esc(s.lang)+'</span>'
         + '<span class="count">'+s.chapters.length+' chapters</span></span></span></button>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1>'+esc(g.name)+'</h1></div>'
       + '<div class="wrap"><div class="grid">'+cards+'</div>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
@@ -178,7 +178,7 @@
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
         + '<span class="len">'+deck(s,c).length+'</span></button></li>';
     }).join('');
-    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>'+esc(curBoard().name)+' Slides</b></div>'
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Slides</b></div>'
       + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters</p></div>'
       + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
