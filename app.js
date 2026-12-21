@@ -319,8 +319,8 @@
       var rev = qEl.querySelector('.reveal');
       function reveal(picked){
         var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
-        var work = (it.working && it.working.length) ? '<div class="wk">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
-        rev.innerHTML = '<div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="ra">' + esc(ansTxt) + '</div>' + work;
+        var work = (it.working && it.working.length) ? '<div class="wk hand">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
+        rev.innerHTML = '<div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="ra hand">' + esc(ansTxt) + '</div>' + work;
         rev.hidden = false;
       }
       var opts = qEl.querySelectorAll('.opt');
@@ -531,12 +531,12 @@
       }
     } else {
       var ansTxt = (it.options && it.answer != null) ? (String.fromCharCode(65 + it.answer) + '. ' + it.options[it.answer]) : (it.answer || '');
-      var work = (it.working && it.working.length) ? '<div class="lwork">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
+      var work = (it.working && it.working.length) ? '<div class="lwork hand">' + it.working.map(function(w){ return '<div>' + esc(w) + '</div>'; }).join('') + '</div>' : '';
       var his = mine ? (mine.text != null ? esc(mine.text) : (mine.j != null ? String.fromCharCode(65 + mine.j) + '. ' + esc(it.options[mine.j]) : '')) : '';
       var padThumb = padStrokes(ansKey).length ? '<div class="lhis"><span class="lhisl">Kerja anda</span><canvas class="lmini"></canvas></div>' : '';
       body = stimHtml(it) + '<div class="lqsmall">' + esc(it.q) + '</div>' + padThumb
         + (his ? '<div class="lhis"><span class="lhisl">Jawapan anda</span><div>' + his + '</div></div>' : '')
-        + '<div class="lansBox"><div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="lansBig">' + esc(ansTxt) + '</div>' + work + '</div>';
+        + '<div class="lansBox"><div class="rh">Jawapan [' + (it.marks || 1) + ' markah]</div><div class="lansBig hand">' + esc(ansTxt) + '</div>' + work + '</div>';
     }
 
     app.innerHTML = head
