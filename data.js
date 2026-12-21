@@ -358,6 +358,16 @@ window.SLIDES={forms:[{id:"f3",name:"Form 3",subjects:[
  terms:[["imperialisme","kegiatan meluaskan kuasa sesebuah negara ke negara lain"],["rempah","hasil dagangan bernilai tinggi dari Alam Melayu"],["pelabuhan bebas","pelabuhan tanpa cukai untuk menarik pedagang"],["perjanjian","persetujuan rasmi antara dua pihak"]],
  rules:["Faktor ekonomi: rempah, bijih timah, pasaran","Faktor politik: persaingan kuasa Eropah","Portugis menawan Melaka 1511, Belanda 1641","British masuk melalui Pulau Pinang 1786, Singapura 1819, Melaka 1824"],
  d:{type:"timeline",items:["1511 Portugis","1641 Belanda","1786 Pulau Pinang","1819 Singapura","1824 Melaka"]},
+ slides:[
+  {kind:"opener",chap:"Bab 1",title:"Kedatangan Kuasa Barat",line:"Tiga kuasa Eropah datang kerana rempah. Kedatangan mereka mengubah politik dan ekonomi Alam Melayu.",d:{type:"cycle",items:["Rempah","Laluan dagang","Pelabuhan","Kuasa Barat"]}},
+  {kind:"idea",title:"Rempah menarik mereka",line:"Lada hitam dan cengkih bernilai tinggi di Eropah, dan hanya tumbuh di rantau ini.",d:{type:"flow",items:["Alam Melayu","Melaka","Lisbon","Eropah"]}},
+  {kind:"idea",title:"1511: Portugis menawan Melaka",line:"Portugis mahu menguasai laluan rempah, bukan memerintah negeri Melayu.",d:{type:"compare",items:[{label:"1511 Melaka jatuh",v:92},{label:"Laluan beralih",v:58}]}},
+  {kind:"idea",title:"1641: Belanda mengambil alih",line:"Belanda menewaskan Portugis dan mengawal Selat Melaka selama 154 tahun.",d:{type:"timeline",items:["1511","1641","1786","1819","1824"]}},
+  {kind:"idea",title:"1786 hingga 1824: British masuk",line:"Tiga pelabuhan menjadi pangkalan British, satu demi satu.",d:{type:"steps",items:["1786 Pulau Pinang","1819 Singapura","1824 Melaka"]}},
+  {kind:"terms",title:"Istilah penting",terms:[["imperialisme","kegiatan meluaskan kuasa ke negara lain"],["rempah","hasil dagangan bernilai tinggi dari Alam Melayu"],["pelabuhan bebas","pelabuhan tanpa cukai untuk menarik pedagang"],["perjanjian","persetujuan rasmi antara dua pihak"]],d:{type:"parts",items:["imperialisme","rempah","pelabuhan bebas","perjanjian"]}},
+  {kind:"example",title:"Contoh berjawab",ex:{q:"Mengapakah Portugis menyerang Melaka pada 1511?",steps:["Melaka pusat perdagangan rempah yang kaya","Portugis mahu menguasai laluan perdagangan timur"],a:"Untuk menguasai perdagangan rempah dan laluan maritim"},d:{type:"formula",items:["Rempah","Laluan","1511"]}},
+  {kind:"quiz",title:"Kuiz",qs:[{q:"Bilakah Belanda mengambil alih Melaka daripada Portugis?",a:"Tahun 1641"},{q:"Mengapakah British membuka Pulau Pinang pada 1786?",a:"Sebagai pelabuhan bebas dan pangkalan perdagangan"},{q:"Apakah tiga pelabuhan British sehingga 1824?",a:"Pulau Pinang, Singapura dan Melaka"}],d:null}
+ ],
  ex:{q:"Mengapakah Portugis menyerang Melaka pada 1511?",steps:["Melaka pusat perdagangan rempah yang kaya","Portugis mahu menguasai laluan perdagangan timur"],a:"Untuk menguasai perdagangan rempah dan laluan maritim"},
  pq:{q:"Bilakah Belanda mengambil alih Melaka daripada Portugis?",a:"Tahun 1641"}},
 {n:"Bab 2",t:"Pentadbiran Negeri-negeri Selat",
