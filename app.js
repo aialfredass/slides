@@ -114,6 +114,7 @@
   }
 
   function boards(){
+    document.body.classList.remove('penmode');
     var cards = D.boards.map(function(b){
       var seen = {}, n = 0, ch = 0;
       b.forms.forEach(function(f){
@@ -429,6 +430,7 @@
   }
   function wirePad(wrap, key){
     var cv = wrap.querySelector('.lpad');
+    document.body.classList.add('penmode');
     var strokes = latHand[key] || (latHand[key] = []);
     var mode = 'pen', drawing = false, cur = null, penSeen = false;
     function redraw(){ drawStrokes(cv, strokes); }
@@ -492,6 +494,7 @@
           if (mode === m) { mode = 'off'; } else { mode = m; }
           wrap.querySelectorAll('[data-m]').forEach(function(x){ x.classList.toggle('on', mode === m && x === b); });
           cv.style.pointerEvents = (mode === 'off') ? 'none' : 'auto';
+          document.body.classList.toggle('penmode', mode !== 'off');
           cv.style.cursor = (mode === 'erase') ? 'cell' : (mode === 'off' ? 'default' : 'crosshair');
           var hint = wrap.querySelector('.lpadHint');
           if (hint) hint.textContent = (mode === 'off') ? 'Mod tulis dimatikan. Leret untuk ke slaid seterusnya. Tekan Pen untuk menulis semula.' : 'Tulis jalan kira anda di sini, kemudian tekan Semak.';
@@ -702,6 +705,7 @@
   function ink(){
     var cv = document.getElementById('ink'), bar = document.getElementById('inkbar');
     if (!cv || !bar) return;
+    document.body.classList.add('penmode');
     var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2);
     var mode = 'pen', colour = '#111111', drawing = false, last = null;
     function fit(){
@@ -767,6 +771,16 @@
     sIdx = n;
     setHash(false); slide();
   }
+  ['selectstart','contextmenu'].forEach(function(ev){
+    document.addEventListener(ev, function(e){
+      if (!document.body.classList.contains('penmode')) return;
+      var t = e.target;
+      while (t && t !== document.body){
+        if (t.classList && (t.classList.contains('slide') || t.classList.contains('lslide'))) { e.preventDefault(); return; }
+        t = t.parentNode;
+      }
+    }, true);
+  });
   document.addEventListener('keydown', function(e){
     if (!subjectId) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(1); }
