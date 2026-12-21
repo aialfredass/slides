@@ -164,6 +164,19 @@
       +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span><span>'+(sIdx+1)+' / '+dv.length+'</span></div>'
       +   '<div class="body'+single+'"><div class="text">'+body+'</div>'+(vis?'<div class="vis">'+vis+'</div>':'')+'</div>'
       +   '<div class="bar"><i style="width:'+((sIdx+1)/dv.length*100)+'%"></i></div>'
+      +   '<canvas class="ink" id="ink" aria-hidden="true"></canvas>'
+      + '</div>'
+      + '<div class="inkbar" id="inkbar">'
+      +   '<button class="ib on" id="ib-pen" type="button" title="Pen">✏️</button>'
+      +   '<button class="ib" id="ib-hl" type="button" title="Highlighter">🖍️</button>'
+      +   '<button class="ib" id="ib-er" type="button" title="Eraser">🩹</button>'
+      +   '<span class="ibs">'
+      +     '<button class="sw" data-col="#e03131" style="--s:#e03131"></button>'
+      +     '<button class="sw" data-col="#1c7ed6" style="--s:#1c7ed6"></button>'
+      +     '<button class="sw" data-col="#2f9e44" style="--s:#2f9e44"></button>'
+      +     '<button class="sw on" data-col="#f2c200" style="--s:#f2c200"></button>'
+      +   '</span>'
+      +   '<button class="ib" id="ib-clear" type="button" title="Clear">Clear</button>'
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
@@ -188,6 +201,64 @@
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
       b.onclick = function(){ chapIdx = parseInt(b.getAttribute('data-jump'),10); sIdx = 0; document.getElementById('sheet').hidden = true; setHash(true); slide(); };
     });
+    ink();
+  }
+
+  function ink(){
+    var cv = document.getElementById('ink'), bar = document.getElementById('inkbar');
+    if (!cv || !bar) return;
+    var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var mode = 'pen', colour = '#f2c200', drawing = false, last = null;
+    function fit(){
+      var r = cv.parentNode.getBoundingClientRect();
+      cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.lineJoin = ctx.lineCap = 'round';
+    }
+    fit();
+    function pos(ev){
+      var r = cv.getBoundingClientRect();
+      return { x: ev.clientX - r.left, y: ev.clientY - r.top };
+    }
+    function style(){
+      if (mode === 'hl'){ ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = 0.35; ctx.lineWidth = 22; ctx.lineCap = 'butt'; }
+      else if (mode === 'er'){ ctx.globalCompositeOperation = 'destination-out'; ctx.globalAlpha = 1; ctx.lineWidth = 30; ctx.lineCap = 'round'; }
+      else { ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; ctx.lineWidth = 3.5; ctx.lineCap = 'round'; }
+      ctx.strokeStyle = colour;
+    }
+    cv.addEventListener('pointerdown', function(ev){
+      ev.stopPropagation(); ev.preventDefault();
+      drawing = true; last = pos(ev);
+      try { cv.setPointerCapture(ev.pointerId); } catch(e){}
+      style(); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(last.x + 0.1, last.y + 0.1); ctx.stroke();
+    });
+    cv.addEventListener('pointermove', function(ev){
+      if (!drawing) return; ev.preventDefault();
+      var p = pos(ev); style();
+      ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p;
+    });
+    ['pointerup','pointercancel','pointerleave'].forEach(function(k){
+      cv.addEventListener(k, function(){ drawing = false; });
+    });
+    cv.addEventListener('click', function(ev){ ev.stopPropagation(); });
+    cv.addEventListener('dblclick', function(ev){ ev.stopPropagation(); });
+    bar.addEventListener('pointerdown', function(ev){ ev.stopPropagation(); });
+    function setMode(m){
+      mode = m; drawing = false;
+      cv.classList.add('live');
+      ['pen','hl','er'].forEach(function(k){ document.getElementById('ib-'+k).classList.toggle('on', k === m); });
+    }
+    document.getElementById('ib-pen').onclick = function(e){ e.stopPropagation(); setMode('pen'); };
+    document.getElementById('ib-hl').onclick = function(e){ e.stopPropagation(); setMode('hl'); };
+    document.getElementById('ib-er').onclick = function(e){ e.stopPropagation(); setMode('er'); };
+    document.getElementById('ib-clear').onclick = function(e){ e.stopPropagation(); ctx.clearRect(0,0,cv.width,cv.height); };
+    [].forEach.call(bar.querySelectorAll('.sw'), function(b){
+      b.onclick = function(e){ e.stopPropagation(); colour = b.getAttribute('data-col');
+        [].forEach.call(bar.querySelectorAll('.sw'), function(x){ x.classList.toggle('on', x === b); });
+        if (mode === 'er') setMode('pen');
+      };
+    });
+    window.addEventListener('resize', function(){ fit(); }, {once:true});
   }
 
   function go(d){
