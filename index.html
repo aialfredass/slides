@@ -55,10 +55,10 @@ h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:20px 0 8px;font
 body.clean .inkbar{opacity:.3}
 @media (max-width:720px){.inkbar{bottom:58px;right:8px;padding:4px 5px}.inkbar .ib{font-size:13px;padding:5px 6px}.inkbar .sw{width:15px;height:15px}}
 .boards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 10px}
-.board{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border-radius:18px;padding:26px 24px;box-shadow:0 1px 2px rgba(37,31,33,.06);min-height:190px}
+.board{display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 1px 2px rgba(37,31,33,.06);min-height:210px}
 .board .bname{font-size:34px;font-weight:700;letter-spacing:-.01em}
 .board .btag{color:#6f686b;font-size:15px}
-.board .bmeta{margin-top:auto;color:#8d888a;font-size:13.5px}
+.board .bmeta{margin-top:auto;color:#6f686b;font-size:15px}
 .board .bgo{font-size:14px;color:#2b4a63;font-weight:600}
 .formlist .tt{font-size:17px}
 .empty{display:flex;flex-direction:column;gap:8px;background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 1px 2px rgba(37,31,33,.06);max-width:620px}
@@ -126,9 +126,10 @@ body.clean .ctrl{opacity:0;pointer-events:none}
 .sheet li button:hover{background:#f7f4f2}
 .sheet li button[aria-current="true"]{background:#eaf1ef}
 .sheet li span.n{color:#8d888a;font-size:12.5px;min-width:20px;flex:0 0 auto}
-.board .bname.bfull{font-size:19px;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.board .bname.bfull{font-size:32px;line-height:1.18;white-space:normal;overflow-wrap:anywhere;margin-bottom:2px}
 h1.fullname{font-size:34px;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
-@media (max-width:520px){ h1.fullname{font-size:26px} .board .bname.bfull{font-size:17px} }
+@media (max-width:720px){ .board .bname.bfull{font-size:27px} }
+@media (max-width:520px){ h1.fullname{font-size:26px} .board .bname.bfull{font-size:23px} }
 </style>
 </head>
 <body>
@@ -155,6 +156,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 });
 </script>
 <script src="diagram.js?v=19"></script>
-<script src="app.js?v=24"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>
