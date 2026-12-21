@@ -123,10 +123,10 @@
     return out;
   }
   function formula(items){
-    var n = Math.min(items.length,5) || 1, out = '', y = H/2, step = Math.min(200, (W-160)/n), x0 = (W - n*step)/2;
+    var n = Math.min(items.length,5) || 1, out = '', y = H/2, step = Math.min(200, (W-140)/n), x0 = (W - n*step)/2;
     for (var i=0;i<n;i++){
       out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55)+'s" dur="0.5s" fill="freeze"/>'
-        + '<rect x="'+(x0+i*step+8)+'" y="'+(y-52)+'" width="'+(step-16)+'" height="104" rx="14" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)" stroke-width="2"/>'
+        + '<rect x="'+(x0+i*step+18)+'" y="'+(y-52)+'" width="'+(step-36)+'" height="104" rx="14" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)" stroke-width="2"/>'
         + textLines(wrap(items[i],12), x0+i*step+step/2, y+10, 30, 28, 'middle', '#fff') + '</g>';
       if (i<n-1) out += '<text x="'+(x0+i*step+step)+'" y="'+(y+12)+'" font-size="34" text-anchor="middle" fill="rgba(255,255,255,.7)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55+0.4)+'s" dur="0.3s" fill="freeze"/>=</text>';
     }
