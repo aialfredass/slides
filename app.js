@@ -1,11 +1,9 @@
 (function(){
   var D = window.SLIDES, app = document.getElementById('app');
   var formId = D.forms[0].id, subjectId = null, idx = 0;
-
   function form(id){ for (var i=0;i<D.forms.length;i++) if (D.forms[i].id===id) return D.forms[i]; return D.forms[0]; }
   function subj(f,id){ for (var i=0;i<f.subjects.length;i++) if (f.subjects[i].id===id) return f.subjects[i]; return null; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
-
   function parseHash(){
     var p = (location.hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
     if (!p.length) return;
@@ -17,7 +15,6 @@
     if (location.hash === h) return;
     if (push) history.pushState(null,'',h); else history.replaceState(null,'',h);
   }
-
   function home(){
     document.body.classList.remove('clean');
     var f = form(formId);
@@ -29,43 +26,45 @@
         + '<span class="count">'+s.chapters.length+' chapter'+(s.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
-    var tabs = D.forms.map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===f.id)+'">'+esc(x.name)+'</button>'; }).join('');
+    var tabs = D.forms.map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>KSSM Slides</b></div>'
       + '<h1>Form 1 to 3, every subject. One slide per chapter.</h1>'
-      + '<p class="lede">Pick a form, then a subject. Each chapter opens as a full 16:9 slide: key points, one worked example with the answer shown, then one question to try with the answer hidden until you tap.</p></div>'
+      + '<p class="lede">Pick a form, then a subject. Each chapter opens as a teaching slide: what the chapter explains, the terms you need, the rules, a worked example, and one short check with the answer hidden until you tap.</p></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Form">'+tabs+'</div><div class="grid">'+cards+'</div>'
       + '<div class="foot">Chapter titles follow the KSSM textbooks. Mathematics and Science come as separate Malay and English decks.</div></div>';
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){ formId = b.getAttribute('data-form'); subjectId = null; setHash(true); home(); window.scrollTo(0,0); }; });
     [].forEach.call(app.querySelectorAll('[data-sub]'), function(b){ b.onclick = function(){ subjectId = b.getAttribute('data-sub'); idx = 0; setHash(true); slide(); }; });
   }
-
   function slide(){
     document.body.classList.remove('clean');
     var f = form(formId), s = subj(f, subjectId);
     if (!s) { home(); return; }
     var c = s.chapters[idx], en = s.lang === 'EN';
-    var keys = (c.k||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('');
+    var terms = (c.terms||[]).map(function(t){ return '<div class="term"><b>'+esc(t[0])+'</b> <span>— '+esc(t[1])+'</span></div>'; }).join('');
+    var rules = (c.rules||[]).map(function(r){ return '<li>'+esc(r)+'</li>'; }).join('');
     var steps = ((c.ex&&c.ex.steps)||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('');
     var list = s.chapters.map(function(ch,i){
       return '<li><button data-jump="'+i+'" aria-current="'+(i===idx)+'"><span class="n">'+(i+1)+'</span><span>'+esc(ch.t)+'</span></button></li>';
     }).join('');
+    var vis = (window.renderDiagram ? window.renderDiagram(c, en) : '');
     app.innerHTML = '<div class="stage" style="--c:'+(s.colour||'#2b4a63')+'">'
       + '<div class="slide" id="sl">'
       +   '<div class="furn"><span class="tag"><span class="dot"></span>'+esc(f.name)+' · '+esc(s.name)+'</span><span>'+(idx+1)+' / '+s.chapters.length+'</span></div>'
       +   '<div class="chap">'+esc(c.n||('Chapter '+(idx+1)))+'</div>'
       +   '<h2>'+esc(c.t)+'</h2>'
-      +   '<div class="cols">'
-      +     '<ul class="keys">'+keys+'</ul>'
-      +     '<div class="side">'
-      +       '<div class="panel ex"><div class="lbl">'+(en?'Worked example':'Contoh berjawab')+'</div>'
-      +         '<p class="q">'+esc(c.ex?c.ex.q:'')+'</p><ol>'+steps+'</ol>'
-      +         '<div class="a">'+(en?'Answer: ':'Jawapan: ')+'<b>'+esc(c.ex?c.ex.a:'')+'</b></div></div>'
-      +       '<div class="panel pq"><div class="lbl">'+(en?'Try this':'Cuba ini')+'</div>'
-      +         '<p class="q">'+esc(c.pq?c.pq.q:'')+'</p>'
-      +         '<button class="rev" id="rev" type="button">'+(en?'Show answer':'Tunjuk jawapan')+'</button>'
-      +         '<div class="pa" id="pa" hidden>'+esc(c.pq?c.pq.a:'')+'</div></div>'
+      +   '<div class="main">'
+      +     '<div class="left">'
+      +       '<div><div class="h">'+(en?'What this chapter explains':'Apa bab ini terangkan')+'</div><p class="teach">'+esc(c.teach||'')+'</p></div>'
+      +       '<div><div class="h">'+(en?'Key terms':'Istilah penting')+'</div><div class="terms">'+terms+'</div></div>'
       +     '</div>'
+      +     '<div class="vis" id="vis">'+vis+'</div>'
       +   '</div>'
+      +   '<div class="exrow"><div><span class="lbl">'+(en?'Worked example':'Contoh berjawab')+'</span>'
+      +     '<p class="q">'+esc(c.ex?c.ex.q:'')+'</p><ol>'+steps+'</ol></div>'
+      +     '<div class="a">'+(en?'Answer: ':'Jawapan: ')+'<b>'+esc(c.ex?c.ex.a:'')+'</b></div></div>'
+      +   '<div class="check"><span class="lbl">'+(en?'Check':'Semak')+'</span><span class="q">'+esc(c.pq?c.pq.q:'')+'</span>'
+      +     '<button class="rev" id="rev" type="button">'+(en?'Show answer':'Tunjuk jawapan')+'</button>'
+      +     '<span class="pa" id="pa" hidden>'+esc(c.pq?c.pq.a:'')+'</span></div>'
       + '</div>'
       + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous chapter"'+(idx===0?' disabled':'')+'>‹</button>'
@@ -77,33 +76,28 @@
       +   '<div class="sheet-h"><b>'+esc(s.name)+' · '+s.chapters.length+' chapters</b><button class="rev" id="close" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
       +   '<ol>'+list+'</ol>'
       + '</div></div>';
-
     document.getElementById('back').onclick = function(e){ e.stopPropagation(); subjectId = null; setHash(true); home(); };
     document.getElementById('prev').onclick = function(e){ e.stopPropagation(); go(-1); };
     document.getElementById('next').onclick = function(e){ e.stopPropagation(); go(1); };
     document.getElementById('menu').onclick = function(e){ e.stopPropagation(); document.getElementById('sheet').hidden = false; };
     document.getElementById('close').onclick = function(){ document.getElementById('sheet').hidden = true; };
     document.getElementById('sheet').onclick = function(e){ if (e.target.id === 'sheet') e.currentTarget.hidden = true; };
-    var rev = document.getElementById('rev');
-    rev.onclick = function(e){
+    document.getElementById('rev').onclick = function(e){
       e.stopPropagation();
-      var pa = document.getElementById('pa');
-      var open = pa.hidden;
+      var pa = document.getElementById('pa'), open = pa.hidden;
       pa.hidden = !open;
-      rev.textContent = open ? (en?'Hide answer':'Sembunyi jawapan') : (en?'Show answer':'Tunjuk jawapan');
+      this.textContent = open ? (en?'Hide answer':'Sembunyi') : (en?'Show answer':'Tunjuk jawapan');
     };
     document.getElementById('sl').onclick = function(){ document.body.classList.toggle('clean'); };
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
       b.onclick = function(){ idx = parseInt(b.getAttribute('data-jump'),10); document.getElementById('sheet').hidden = true; setHash(true); slide(); };
     });
   }
-
   function go(d){
     var s = subj(form(formId), subjectId), n = idx + d;
     if (!s || n < 0 || n >= s.chapters.length) return;
     idx = n; setHash(true); slide();
   }
-
   document.addEventListener('keydown', function(e){
     if (!subjectId) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(1); }
@@ -111,7 +105,6 @@
     else if (e.key === 'Escape') { var sh = document.getElementById('sheet'); if (sh && !sh.hidden) sh.hidden = true; else { subjectId = null; setHash(true); home(); } }
     else if (e.key === 'p' || e.key === 'P') { document.body.classList.toggle('clean'); }
   });
-
   var tx = 0, ty = 0;
   document.addEventListener('touchstart', function(e){ tx = e.changedTouches[0].clientX; ty = e.changedTouches[0].clientY; }, {passive:true});
   document.addEventListener('touchend', function(e){
@@ -120,9 +113,7 @@
     var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.6) go(dx < 0 ? 1 : -1);
   }, {passive:true});
-
   window.addEventListener('popstate', function(){ parseHash(); if (subjectId) slide(); else home(); });
-
   parseHash();
   if (subjectId) slide(); else home();
 })();
