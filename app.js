@@ -16,6 +16,7 @@
   function subj(f,id){ for (var i=0;i<f.subjects.length;i++) if (f.subjects[i].id===id) return f.subjects[i]; return null; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
   function en(s){ return s.lang === 'EN'; }
+  function zh(s){ return s.lang === 'ZH'; }
 
   /* Build a 6-8 slide deck for one chapter */
   function deck(s, c){
@@ -226,12 +227,12 @@
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
         + '<p class="q">'+esc(sl.ex?sl.ex.q:'')+'</p><ol class="rules">'
         + ((sl.ex&&sl.ex.steps)||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')
-        + '</ol><div class="ans"><span>'+(e?'Answer':'Jawapan')+'</span> '+esc(sl.ex?sl.ex.a:'')+'</div></div>';
+        + '</ol><div class="ans"><span>'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</span> '+esc(sl.ex?sl.ex.a:'')+'</div></div>';
     } else if (sl.kind === 'quiz'){
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
         + sl.qs.map(function(q,i){
             return '<div class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
-              + '<button class="rev" type="button">'+(e?'Answer':'Jawapan')+'</button>'
+              + '<button class="rev" type="button">'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</button>'
               + '<span class="pa" hidden>'+esc(q.a)+'</span></div>';
           }).join('') + '</div>';
     }
@@ -275,7 +276,7 @@
     document.getElementById('sheet').onclick = function(e2){ if (e2.target.id === 'sheet') e2.currentTarget.hidden = true; };
     [].forEach.call(document.querySelectorAll('.qrow .rev'), function(b){
       b.onclick = function(e2){ e2.stopPropagation(); var pa = b.parentNode.querySelector('.pa');
-        pa.hidden = !pa.hidden; b.textContent = pa.hidden ? (e?'Answer':'Jawapan') : (e?'Hide':'Sembunyi'); };
+        pa.hidden = !pa.hidden; b.textContent = pa.hidden ? (zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan')) : (zh(s)?'\u9690\u85cf':(e?'Hide':'Sembunyi')); };
     });
     document.getElementById('sl').onclick = function(){ document.body.classList.toggle('clean'); };
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
