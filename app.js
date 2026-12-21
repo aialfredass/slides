@@ -94,12 +94,13 @@
     var bk = document.getElementById('bk');
     if (!bk || !bk.parentNode) return;
     var foot = bk.parentNode;
-    if (!foot.classList || !foot.classList.contains('foot')) return;
+    if (!foot.classList || (!foot.classList.contains('foot') && !foot.classList.contains('lnav'))) return;
     var top = app.querySelector('.top');
     if (!top) return;
     var row = document.createElement('div');
     row.className = 'backrow';
     bk.className = 'rev back';
+    bk.textContent = 'Back';
     row.appendChild(bk);
     top.appendChild(row);
     if (!foot.children.length) foot.parentNode.removeChild(foot);
@@ -666,7 +667,7 @@
       +   '</span>'
       +   '<button class="ib" id="ib-clear" type="button" title="Clear">Clear</button>'
       + '</div>'
-      + '<button class="ctrl back" id="back" type="button">← Subjects</button>'
+      + '<button class="ctrl back" id="back" type="button">Back</button>'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
       + '<button class="ctrl next" id="next" type="button" aria-label="Next slide"'+(sIdx===dv.length-1?' disabled':'')+'>›</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
