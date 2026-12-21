@@ -141,21 +141,21 @@ window.__dataReady=Promise.all(FILES.map(function(p){
   return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
     .then(function(t){
       if(!t) return null;
-      try { var o=(new Function("return ("+t.replace(/,\s*$/,"")+")"))(); o.__form=p[0]; return o; }
+      try { var o=(new Function("return ("+t.replace(/,\s*$/,"")+")"))(); o.__form=p[0]; o.__mode=p[2]||'slides'; return o; }
       catch(e){ console.warn("bad subject file",p[1],e); return null; }
     });
 })).then(function(list){
   list.filter(Boolean).forEach(function(o){
-    var fid=o.__form; delete o.__form;
+    var fid=o.__form, md=o.__mode||'slides'; delete o.__form; delete o.__mode;
     var f=null;
     window.SLIDES.boards.forEach(function(b){ b.forms.forEach(function(x){ if(x.id===fid) f=x; }); });
-    if(f) f.subjects.push(o);
+    if(f){ if(md==='latihan'){ if(!f.latihan) f.latihan=[]; f.latihan.push(o); } else f.subjects.push(o); }
   });
   window.dispatchEvent(new Event('slidesready'));
   return window.SLIDES;
 });
 </script>
 <script src="diagram.js?v=19"></script>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>
