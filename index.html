@@ -29,7 +29,10 @@ button{font-family:inherit;font-size:inherit;color:inherit;background:none;borde
 h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;margin:22px 0 8px;font-weight:600}
 @media(min-width:760px){h1{font-size:38px}}
 .lede{color:var(--ink2);margin:0 0 18px;max-width:46ch;font-size:15.5px}
-.forms{display:flex;gap:8px;padding:4px;background:#eae4e0;border-radius:14px;width:max-content;margin:0 0 22px}
+.forms{display:flex;gap:8px;padding:4px;background:#eae4e0;border-radius:14px;width:max-content;max-width:100%;margin:0 0 22px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.forms::-webkit-scrollbar{display:none}
+.forms button{flex:0 0 auto}
+.forms::after{content:"";flex:0 0 6px}
 .forms button{padding:9px 18px;border-radius:10px;font-weight:600;font-size:14.5px;color:var(--ink2)}
 .forms button[aria-pressed="true"]{background:var(--page);color:var(--ink);box-shadow:0 1px 2px rgba(37,31,33,.12)}
 .grid{display:grid;grid-template-columns:1fr;gap:10px;padding-bottom:8px}
@@ -331,7 +334,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='114';
+window.SLIDES_BUILD='115';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -607,6 +610,6 @@ window.__dataReady=Promise.all(FILES.map(function(p){
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=114"></script>
+<script src="app.js?v=115"></script>
 </body>
 </html>

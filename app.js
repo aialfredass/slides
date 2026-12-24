@@ -258,6 +258,8 @@
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
+    var tabRow = app.querySelector('.forms'), actTab = app.querySelector('.forms button[aria-pressed="true"]');
+    if (tabRow && actTab) { tabRow.scrollLeft = Math.max(0, actTab.offsetLeft - 10); }
     [].forEach.call(app.querySelectorAll('[data-form]'), function(b){ b.onclick = function(){
       var nf = b.getAttribute('data-form');
       if (nf === formId) return;
