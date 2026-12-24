@@ -210,6 +210,11 @@
   }
   function groupOf(f, key){ var g = groups(f).filter(function(x){return x.key===key;}); return g.length?g[0]:null; }
   function latihanSubject(f, id){ if (!f.latihan) return null; for (var i=0;i<f.latihan.length;i++) if (f.latihan[i].id===id) return f.latihan[i]; return null; }
+  function latDone(s, idx){
+    var pre = 'latihan:' + formId + ':' + s.id + ':' + idx + ':', n = 0;
+    for (var k in latAns) if (latAns.hasOwnProperty(k) && k.indexOf(pre) === 0) n++;
+    return n;
+  }
   function latItems(s, idx){ var ls = latihanSubject(form(formId), s.id); if (!ls || !ls.chapters || !ls.chapters[idx]) return []; return ls.chapters[idx].items || []; }
   function latihanTotals(f){ var n = 0; (f.latihan||[]).forEach(function(l){ (l.chapters||[]).forEach(function(c){ n += (c.items||[]).length; }); }); return n; }
 
@@ -297,11 +302,14 @@
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var rows = s.chapters.map(function(c,i){
       var n = modeId === 'latihan' ? latItems(s,i).length : deck(s,c).length;
+      var done = modeId === 'latihan' ? latDone(s, i) : 0;
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
+        + (done ? '<span class="done">'+done+'/'+n+'</span>' : '')
         + '<span class="len">'+(n || '—')+'</span></button></li>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
-      + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters</p></div>'
+      + '<h1>'+esc(s.name)+'</h1><p class="lede">'+esc(f.name)+' · '+s.chapters.length+' chapters'
+      + (modeId === 'latihan' ? ' · ' + latihanTotals(f) + ' soalan' : '') + '</p></div>'
       + '<div class="wrap"><ol class="chaplist">'+rows+'</ol>'
       + '<div class="foot"><button class="rev" id="bk" type="button" style="background:#251f21;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px">← Subjects</button></div></div>';
     [].forEach.call(app.querySelectorAll('[data-chap]'), function(b){ b.onclick = function(){
@@ -867,9 +875,11 @@
     } else if (sl.kind === 'quiz'){
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
         + sl.qs.map(function(q,i){
+            var hasA = !!(q.a && String(q.a).trim());
             return '<div class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
-              + '<button class="rev" type="button">'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</button>'
-              + '<span class="pa" hidden>'+esc(q.a)+'</span></div>';
+              + (hasA ? '<button class="rev" type="button">'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</button>'
+                      + '<span class="pa" hidden>'+esc(q.a)+'</span>' : '')
+              + '</div>';
           }).join('') + '</div>';
     }
     var list = s.chapters.map(function(ch,i){
