@@ -184,6 +184,8 @@
           if (g.variants[0] && g.variants[0].chapters) ch += g.variants[0].chapters.length;
         });
       });
+      var st0 = (window.__STATS && window.__STATS.boards) ? window.__STATS.boards[b.id] : null;
+      if (st0) { n = st0.n; ch = st0.ch; }
       var full = b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah';
       var range = b.forms.length ? (b.forms[0].name + ' to ' + b.forms[b.forms.length-1].name) : '';
       return '<button class="board" data-board="'+b.id+'">'
@@ -226,6 +228,8 @@
       ch += 0; lt += latihanTotals(f);
     });
     b.forms.forEach(function(f){ groups(f).forEach(function(g){ if (g.variants[0] && g.variants[0].chapters) ch += g.variants[0].chapters.length; }); });
+    var st1 = (window.__STATS && window.__STATS.boards) ? window.__STATS.boards[b.id] : null;
+    if (st1) { n = st1.n; ch = st1.chModes; lt = st1.lt; }
     var cards = '<button class="board" data-mode="slides">'
       + '<span class="bname bfull">Slides</span>'
       + '<span class="bmeta">'+n+' subject'+(n===1?'':'s')+' · '+ch+' chapter'+(ch===1?'':'s')+'</span>'
