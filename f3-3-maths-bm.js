@@ -52,7 +52,9 @@
       "steps": [
        "Bilangan faktor 3 ialah 4",
        "3 × 3 × 3 × 3 = 3^4",
-       "3^2 = 9, 3^3 = 27, 3^4 = 81",
+       "3^2 = 9",
+       "3^3 = 27",
+       "3^4 = 81",
        "Jawapan: 3^4 = 81"
       ],
       "a": "3^4 = 81"
@@ -74,7 +76,12 @@
      "qs": [
       {
        "q": "Tulis 5 × 5 × 5 dalam bentuk indeks dan hitung nilainya.",
-       "a": "Bilangan faktor 5 ialah 3, jadi 5^3. 5 × 5 = 25 dan 25 × 5 = 125, jadi 5^3 = 125."
+       "a": [
+        "Bilangan faktor 5 ialah 3, jadi 5^3",
+        "5 × 5 = 25",
+        "25 × 5 = 125",
+        "jadi 5^3 = 125"
+       ]
       }
      ]
     },
@@ -144,7 +151,8 @@
       "steps": [
        "Asas sama, jadi tambah indeks: 2^3 × 2^4 = 2^(3 + 4)",
        "= 2^7",
-       "2^3 = 8 dan 2^4 = 16",
+       "2^3 = 8",
+       "2^4 = 16",
        "8 × 16 = 128",
        "Jawapan: 2^7 = 128"
       ],
@@ -167,7 +175,12 @@
      "qs": [
       {
        "q": "Permudahkan 3^2 × 3^3 dan hitung nilainya.",
-       "a": "Asas sama, jadi tambah indeks: 3^(2 + 3) = 3^5. 9 × 27 = 243, jadi 3^5 = 243."
+       "a": [
+        "Asas sama, jadi tambah indeks",
+        "3^(2 + 3) = 3^5",
+        "9 × 27 = 243",
+        "jadi 3^5 = 243"
+       ]
       }
      ]
     },
@@ -213,7 +226,12 @@
      "qs": [
       {
        "q": "Permudahkan 2^7 ÷ 2^3 dan hitung nilainya.",
-       "a": "Asas sama, jadi tolak indeks: 2^(7 − 3) = 2^4. 128 ÷ 8 = 16, jadi 2^4 = 16."
+       "a": [
+        "Asas sama, jadi tolak indeks",
+        "2^(7 − 3) = 2^4",
+        "128 ÷ 8 = 16",
+        "jadi 2^4 = 16"
+       ]
       }
      ]
     },
@@ -259,7 +277,12 @@
      "qs": [
       {
        "q": "Permudahkan (3^2)^3 dan hitung nilainya.",
-       "a": "Kuasa di luar didarab dengan indeks di dalam: 2 × 3 = 6, jadi (3^2)^3 = 3^6. Nilainya 729."
+       "a": [
+        "Kuasa di luar didarab dengan indeks di dalam",
+        "2 × 3 = 6",
+        "jadi (3^2)^3 = 3^6",
+        "Nilainya 729"
+       ]
       }
      ]
     },
@@ -282,7 +305,8 @@
      "ex": {
       "q": "Hitung 9^0 dan terangkan mengapa jawapannya begitu.",
       "steps": [
-       "Hukum bahagi: 9^3 ÷ 9^3 = 9^(3 − 3) = 9^0",
+       "Hukum bahagi: 9^3 ÷ 9^3 = 9^(3 − 3)",
+       "= 9^0",
        "Tetapi 9^3 ÷ 9^3 = 1 kerana sesuatu nombor dibahagi dirinya sendiri sama dengan 1",
        "Jadi 9^0 = 1",
        "Jawapan: 1"
@@ -306,7 +330,11 @@
      "qs": [
       {
        "q": "Hitung 15^0 dan nyatakan sebabnya.",
-       "a": "Mana-mana nombor bukan sifar berindeks sifar bernilai 1, kerana 15^2 ÷ 15^2 = 1. Jadi 15^0 = 1."
+       "a": [
+        "Mana-mana nombor bukan sifar berindeks sifar bernilai 1",
+        "kerana 15^2 ÷ 15^2 = 1",
+        "Jadi 15^0 = 1"
+       ]
       }
      ]
     },
@@ -352,7 +380,11 @@
      "qs": [
       {
        "q": "Hitung 3^-2.",
-       "a": "3^-2 = 1 ÷ 3^2. 3^2 = 9, jadi 3^-2 = 1/9."
+       "a": [
+        "3^-2 = 1 ÷ 3^2",
+        "3^2 = 9",
+        "jadi 3^-2 = 1/9"
+       ]
       }
      ]
     },
@@ -399,7 +431,12 @@
      "qs": [
       {
        "q": "Hitung 16^(3/4).",
-       "a": "Punca ke-4 bagi 16 ialah 2, kerana 2^4 = 16. Kemudian 2^3 = 8, jadi jawapannya 8."
+       "a": [
+        "Punca ke-4 bagi 16 ialah 2",
+        "kerana 2^4 = 16",
+        "Kemudian 2^3 = 8",
+        "jadi jawapannya 8"
+       ]
       }
      ]
     },
@@ -423,7 +460,8 @@
       "steps": [
        "Hukum indeks hanya sah apabila asasnya sama",
        "Asas 2 dan 3 berbeza, jadi indeks tidak boleh ditambah",
-       "Kira setiap satu dahulu: 2^3 = 8 dan 3^2 = 9",
+       "Kira setiap satu dahulu: 2^3 = 8",
+       "3^2 = 9",
        "8 × 9 = 72",
        "Jawapan: tidak boleh digabung; nilainya 72"
       ],
@@ -446,7 +484,13 @@
      "qs": [
       {
        "q": "Bolehkah 2^3 + 2^2 digabungkan menjadi 2^5? Terangkan.",
-       "a": "Tidak. Hukum darab menambah indeks, bukan penambahan. 2^3 = 8 dan 2^2 = 4, jadi jumlahnya 12, bukan 2^5 = 32."
+       "a": [
+        "Tidak. Hukum darab menambah indeks, bukan penambahan",
+        "2^3 = 8",
+        "2^2 = 4",
+        "jadi jumlahnya 12",
+        "bukan 2^5 = 32"
+       ]
       }
      ]
     },
@@ -494,7 +538,11 @@
      "qs": [
       {
        "q": "Permudahkan 4b^2 × 2b^4.",
-       "a": "Darab pekali: 4 × 2 = 8. Tambah indeks: b^2 × b^4 = b^6. Jawapannya 8b^6."
+       "a": [
+        "Darab pekali: 4 × 2 = 8",
+        "Tambah indeks: b^2 × b^4 = b^6",
+        "Jawapannya 8b^6"
+       ]
       }
      ]
     },
@@ -589,7 +637,11 @@
      "qs": [
       {
        "q": "Selesaikan 3^x = 81.",
-       "a": "81 = 3^4 kerana 3 didarab 4 kali. Samakan indeks, jadi x = 4. Semak: 3^4 = 81."
+       "a": [
+        "81 = 3^4 kerana 3 didarab 4 kali",
+        "Samakan indeks, jadi x = 4",
+        "Semak: 3^4 = 81"
+       ]
       }
      ]
     },
@@ -612,9 +664,11 @@
       "q": "Betulkan pernyataan ini: 2² + 2³ = 2⁵.",
       "steps": [
        "Hukum darab menambah indeks, bukan penambahan",
-       "2² = 4 dan 2³ = 8",
+       "2² = 4",
+       "2³ = 8",
        "4 + 8 = 12",
-       "Jawapan: 2² + 2³ = 12, bukan 2⁵ (2⁵ = 32)"
+       "Jawapan: 2² + 2³ = 12",
+       "bukan 2⁵ (2⁵ = 32)"
       ],
       "a": "2² + 2³ = 12, bukan 2⁵"
      }
@@ -635,7 +689,13 @@
      "qs": [
       {
        "q": "Betulkan pernyataan ini: (2 + 3)² = 2² + 3².",
-       "a": "(2 + 3)² = 5² = 25, manakala 2² + 3² = 4 + 9 = 13. Kedua-duanya tidak sama, jadi pernyataan itu salah."
+       "a": [
+        "(2 + 3)² = 5²",
+        "= 25",
+        "manakala 2² + 3² = 4 + 9",
+        "= 13",
+        "Kedua-duanya tidak sama, jadi pernyataan itu salah"
+       ]
       }
      ]
     },
@@ -661,7 +721,8 @@
       "steps": [
        "Jarak = laju × masa",
        "= 3 × 10^8 × 2",
-       "3 × 2 = 6, jadi 6 × 10^8",
+       "3 × 2 = 6",
+       "jadi 6 × 10^8",
        "Jawapan: 6 × 10^8 m"
       ],
       "a": "6 × 10^8 m"
@@ -683,7 +744,12 @@
      "qs": [
       {
        "q": "Cahaya bergerak 3 × 10^8 m setiap saat. Berapa jauh cahaya bergerak dalam 5 saat?",
-       "a": "Jarak = laju × masa = 3 × 10^8 × 5. Pekali 3 × 5 = 15, jadi jaraknya 15 × 10^8 m."
+       "a": [
+        "Jarak = laju × masa",
+        "= 3 × 10^8 × 5",
+        "Pekali 3 × 5 = 15",
+        "jadi jaraknya 15 × 10^8 m"
+       ]
       }
      ]
     },
@@ -729,7 +795,11 @@
      "qs": [
       {
        "q": "Bilangan sel bermula dengan 3 dan berganda setiap jam. Berapa selepas 5 jam?",
-       "a": "Bilangan = 3 × 2^5. 2^5 = 32, jadi 3 × 32 = 96 sel."
+       "a": [
+        "Bilangan = 3 × 2^5",
+        "2^5 = 32",
+        "jadi 3 × 32 = 96 sel"
+       ]
       }
      ]
     },
@@ -765,8 +835,10 @@
      "ex": {
       "q": "Permudahkan (2³ × 2⁴) ÷ 2⁵.",
       "steps": [
-       "Darab: 2³ × 2⁴ = 2^(3+4) = 2⁷",
-       "Bahagi: 2⁷ ÷ 2⁵ = 2^(7−5) = 2²",
+       "Darab: 2³ × 2⁴ = 2^(3+4)",
+       "= 2⁷",
+       "Bahagi: 2⁷ ÷ 2⁵ = 2^(7−5)",
+       "= 2²",
        "Kira: 2² = 4"
       ],
       "a": "4"
@@ -1142,7 +1214,11 @@
      "qs": [
       {
        "q": "Hitung (9 × 10^5) ÷ (3 × 10^2) dalam bentuk piawai.",
-       "a": "Pekali: 9 ÷ 3 = 3. Indeks: 5 − 2 = 3. Jawapannya 3 × 10^3."
+       "a": [
+        "Pekali: 9 ÷ 3 = 3",
+        "Indeks: 5 − 2 = 3",
+        "Jawapannya 3 × 10^3"
+       ]
       }
      ]
     },
@@ -1188,7 +1264,11 @@
      "qs": [
       {
        "q": "Hitung (5 × 10^3) + (4 × 10^2) dalam bentuk piawai.",
-       "a": "Samakan indeks: 4 × 10^2 = 0.4 × 10^3. Kemudian 5 + 0.4 = 5.4, jadi jawapannya 5.4 × 10^3."
+       "a": [
+        "Samakan indeks: 4 × 10^2 = 0.4 × 10^3",
+        "Kemudian 5 + 0.4 = 5.4",
+        "jadi jawapannya 5.4 × 10^3"
+       ]
       }
      ]
     },
@@ -1626,7 +1706,9 @@
       "q": "Encik Rahim menyimpan RM1000.00 dengan faedah mudah 4% setahun selama 3 tahun. Hitung faedah.",
       "steps": [
        "Faedah mudah I = P × r × t",
-       "P = RM1000.00, r = 4% = 0.04, t = 3",
+       "P = RM1000.00",
+       "r = 4% = 0.04",
+       "t = 3",
        "I = 1000 × 0.04 × 3",
        "I = RM120.00",
        "Jawapan: RM120.00"
@@ -1650,7 +1732,12 @@
      "qs": [
       {
        "q": "Simpanan RM2500.00 dengan faedah mudah 3% setahun selama 2 tahun. Hitung faedahnya.",
-       "a": "I = P × r × t = 2500 × 0.03 × 2 = RM150.00. Jadi faedahnya RM150.00."
+       "a": [
+        "I = P × r × t",
+        "= 2500 × 0.03 × 2",
+        "= RM150.00",
+        "Jadi faedahnya RM150.00"
+       ]
       }
      ]
     },
@@ -1673,7 +1760,9 @@
       "q": "Encik Rahim menyimpan RM5000.00 dengan faedah mudah 2.5% setahun selama 4 tahun. Hitung faedah.",
       "steps": [
        "Faedah mudah I = P × r × t",
-       "P = RM5000.00, r = 2.5% = 0.025, t = 4",
+       "P = RM5000.00",
+       "r = 2.5% = 0.025",
+       "t = 4",
        "I = 5000 × 0.025 × 4",
        "I = RM500.00",
        "Jawapan: RM500.00"
@@ -1697,7 +1786,12 @@
      "qs": [
       {
        "q": "Simpanan RM8000.00 dengan faedah mudah 3% setahun selama 5 tahun. Hitung faedahnya.",
-       "a": "I = P × r × t = 8000 × 0.03 × 5 = RM1200.00. Jadi faedahnya RM1200.00."
+       "a": [
+        "I = P × r × t",
+        "= 8000 × 0.03 × 5",
+        "= RM1200.00",
+        "Jadi faedahnya RM1200.00"
+       ]
       }
      ]
     },
@@ -1721,7 +1815,9 @@
       "q": "Encik Rahim menyimpan RM1500.00 dengan faedah mudah 6% setahun selama 2 tahun. Hitung faedah.",
       "steps": [
        "Faedah mudah I = P × r × t",
-       "P = RM1500.00, r = 6% = 0.06, t = 2",
+       "P = RM1500.00",
+       "r = 6% = 0.06",
+       "t = 2",
        "I = 1500 × 0.06 × 2",
        "I = RM180.00",
        "Jawapan: RM180.00"
@@ -1745,7 +1841,12 @@
      "qs": [
       {
        "q": "Simpanan RM4000.00 dengan faedah mudah 5% setahun selama 3 tahun. Hitung faedahnya.",
-       "a": "I = P × r × t = 4000 × 0.05 × 3 = RM600.00. Jadi faedahnya RM600.00."
+       "a": [
+        "I = P × r × t",
+        "= 4000 × 0.05 × 3",
+        "= RM600.00",
+        "Jadi faedahnya RM600.00"
+       ]
       }
      ]
     },
@@ -1768,7 +1869,8 @@
       "q": "Hitung jumlah simpanan selepas 3 tahun jika RM2000.00 disimpan dengan faedah kompaun 5% setahun.",
       "steps": [
        "A = P(1 + r)^n",
-       "r = 5% = 0.05 dan n = 3",
+       "r = 5% = 0.05",
+       "n = 3",
        "A = 2000 × (1 + 0.05)^3",
        "(1 + 0.05)^3 = 1.1576",
        "A = RM2315.25",
@@ -1793,7 +1895,12 @@
      "qs": [
       {
        "q": "Hitung jumlah selepas 2 tahun bagi RM1500.00 dengan faedah kompaun 4% setahun.",
-       "a": "A = P(1 + r)^n = 1500 × (1 + 0.04)^2. (1 + 0.04)^2 = 1.0816, jadi A = RM1622.40."
+       "a": [
+        "A = P(1 + r)^n",
+        "= 1500 × (1 + 0.04)^2",
+        "(1 + 0.04)^2 = 1.0816",
+        "jadi A = RM1622.40"
+       ]
       }
      ]
     },
@@ -1815,10 +1922,14 @@
      "ex": {
       "q": "RM1000.00 disimpan selama 2 tahun pada kadar 5% setahun. Bandingkan faedah mudah dengan faedah kompaun.",
       "steps": [
-       "Faedah mudah: I = 1000 × 0.05 × 2 = RM100.00",
-       "Faedah kompaun: A = 1000 × (1 + 0.05)^2 = RM1102.50",
-       "Faedah kompaun = RM1102.50 − RM1000.00 = RM102.50",
-       "Beza = RM102.50 − RM100.00 = RM2.50",
+       "Faedah mudah: I = 1000 × 0.05 × 2",
+       "= RM100.00",
+       "Faedah kompaun: A = 1000 × (1 + 0.05)^2",
+       "= RM1102.50",
+       "Faedah kompaun = RM1102.50 − RM1000.00",
+       "= RM102.50",
+       "Beza = RM102.50 − RM100.00",
+       "= RM2.50",
        "Jawapan: kompaun lebih tinggi sebanyak RM2.50"
       ],
       "a": "Faedah kompaun RM102.50 berbanding faedah mudah RM100.00; kompaun lebih RM2.50"
@@ -1865,7 +1976,8 @@
       "steps": [
        "Tukar kadar kepada perpuluhan: 4% = 0.04",
        "Tukar bulan kepada tahun: 9 bulan = 3/4 tahun",
-       "I = 3000 × 0.04 × 3/4 = RM90.00",
+       "I = 3000 × 0.04 × 3/4",
+       "= RM90.00",
        "Jawapan: RM90.00"
       ],
       "a": "RM90.00"
@@ -1887,7 +1999,11 @@
      "qs": [
       {
        "q": "RM5000.00 pada 6% setahun selama 8 bulan. Hitung faedah mudahnya.",
-       "a": "8 bulan = 2/3 tahun. I = 5000 × 0.06 × 2/3 = RM200.00."
+       "a": [
+        "8 bulan = 2/3 tahun",
+        "I = 5000 × 0.06 × 2/3",
+        "= RM200.00"
+       ]
       }
      ]
     },
@@ -1912,7 +2028,8 @@
       "q": "Hitung jumlah simpanan selepas 2 tahun jika RM1000.00 disimpan dengan faedah kompaun 6% setahun.",
       "steps": [
        "A = P(1 + r)^n",
-       "r = 6% = 0.06 dan n = 2",
+       "r = 6% = 0.06",
+       "n = 2",
        "A = 1000 × (1 + 0.06)^2",
        "(1 + 0.06)^2 = 1.1236",
        "A = RM1123.60",
@@ -1937,7 +2054,12 @@
      "qs": [
       {
        "q": "Hitung jumlah selepas 4 tahun bagi RM2000.00 dengan faedah kompaun 5% setahun.",
-       "a": "A = P(1 + r)^n = 2000 × (1 + 0.05)^4. (1 + 0.05)^4 = 1.2155, jadi A = RM2431.01."
+       "a": [
+        "A = P(1 + r)^n",
+        "= 2000 × (1 + 0.05)^4",
+        "(1 + 0.05)^4 = 1.2155",
+        "jadi A = RM2431.01"
+       ]
       }
      ]
     },
@@ -2076,7 +2198,11 @@
      "qs": [
       {
        "q": "Baki kad kredit RM3500.00 dengan caj 1.25% sebulan. Hitung caj faedahnya.",
-       "a": "Caj = 3500 × 0.0125 = RM43.75. Jika baki tidak dijelaskan, caj ini ditambah pada baki bulan berikutnya."
+       "a": [
+        "Caj = 3500 × 0.0125",
+        "= RM43.75",
+        "Jika baki tidak dijelaskan, caj ini ditambah pada baki bulan berikutnya"
+       ]
       }
      ]
     },
@@ -2123,7 +2249,10 @@
      "qs": [
       {
        "q": "Hutang RM4800.00 dibayar dalam 12 bulan. Berapa ansuran sebulan?",
-       "a": "Ansuran = 4800 ÷ 12 = RM400.00 sebulan."
+       "a": [
+        "Ansuran = 4800 ÷ 12",
+        "= RM400.00 sebulan"
+       ]
       }
      ]
     },
@@ -2147,9 +2276,12 @@
      "ex": {
       "q": "Pendapatan bulanan RM3000.00. Jika 50% untuk keperluan dan 30% untuk kehendak, berapa tinggal untuk simpanan?",
       "steps": [
-       "Keperluan = 50% × 3000 = RM1500.00",
-       "Kehendak = 30% × 3000 = RM900.00",
-       "Simpanan = RM3000.00 − RM1500.00 − RM900.00 = RM600.00",
+       "Keperluan = 50% × 3000",
+       "= RM1500.00",
+       "Kehendak = 30% × 3000",
+       "= RM900.00",
+       "Simpanan = RM3000.00 − RM1500.00 − RM900.00",
+       "= RM600.00",
        "Jawapan: RM600.00"
       ],
       "a": "RM600.00"
@@ -2171,7 +2303,11 @@
      "qs": [
       {
        "q": "Pendapatan bulanan RM4500.00 dengan 50% keperluan dan 30% kehendak. Berapa simpanan?",
-       "a": "Keperluan RM2250.00, kehendak RM1350.00, jadi simpanan = RM4500.00 − RM2250.00 − RM1350.00 = RM900.00."
+       "a": [
+        "Keperluan RM2250.00, kehendak RM1350.00",
+        "jadi simpanan = RM4500.00 − RM2250.00 − RM1350.00",
+        "= RM900.00"
+       ]
       }
      ]
     },
@@ -2316,7 +2452,11 @@
      "qs": [
       {
        "q": "Jika simpanan yang sama bermula 2 tahun lebih awal, berapa jumlahnya selepas 6 tahun?",
-       "a": "A = 1000 × (1 + 0.05)^6 = RM1340.10. Bermula lebih awal memberi RM124.59 lebih daripada bermula 2 tahun kemudian (RM1215.51), kerana faedah terkumpul lebih lama."
+       "a": [
+        "A = 1000 × (1 + 0.05)^6",
+        "= RM1340.10",
+        "Bermula lebih awal memberi RM124.59 lebih daripada bermula 2 tahun kemudian (RM1215.51), kerana faedah terkumpul lebih lama"
+       ]
       }
      ]
     },
@@ -2563,7 +2703,8 @@
       "q": "Lukisan berskala 1 : 200. Jika jarak pada lukisan 5 cm, berapakah jarak sebenar dalam meter?",
       "steps": [
        "Skala 1 : 200 bermaksud 1 cm pada lukisan mewakili 200 cm sebenar",
-       "Jarak sebenar = 5 cm × 200 = 1000 cm",
+       "Jarak sebenar = 5 cm × 200",
+       "= 1000 cm",
        "1000 cm = 10 m",
        "Jawapan: 10 m"
       ],
@@ -2586,7 +2727,10 @@
      "qs": [
       {
        "q": "Skala 1 : 400 dan jarak lukisan 7.5 cm. Berapa jarak sebenar dalam meter?",
-       "a": "Jarak sebenar = 7.5 × 400 = 3000 cm = 30 m."
+       "a": [
+        "Jarak sebenar = 7.5 × 400",
+        "= 3000 cm = 30 m"
+       ]
       }
      ]
     },
@@ -2611,7 +2755,8 @@
       "steps": [
        "Tukar unit: 8 m = 800 cm",
        "Jarak lukisan = jarak sebenar ÷ penyebut skala",
-       "= 800 ÷ 200 = 4 cm",
+       "= 800 ÷ 200",
+       "= 4 cm",
        "Jawapan: 4 cm"
       ],
       "a": "4 cm"
@@ -2633,7 +2778,11 @@
      "qs": [
       {
        "q": "Panjang sebenar 12 m dengan skala 1 : 400. Berapa panjang pada lukisan?",
-       "a": "12 m = 1200 cm. Jarak lukisan = 1200 ÷ 400 = 3 cm."
+       "a": [
+        "12 m = 1200 cm",
+        "Jarak lukisan = 1200 ÷ 400",
+        "= 3 cm"
+       ]
       }
      ]
     },
@@ -2657,7 +2806,8 @@
       "q": "Tukar 2.5 m kepada cm, kemudian nyatakan skala 1 : 200 dalam unit yang sama.",
       "steps": [
        "1 m = 100 cm",
-       "2.5 m = 2.5 × 100 = 250 cm",
+       "2.5 m = 2.5 × 100",
+       "= 250 cm",
        "Skala 1 : 200 juga dalam cm",
        "Jawapan: 250 cm; 1 cm mewakili 200 cm"
       ],
@@ -2680,7 +2830,10 @@
      "qs": [
       {
        "q": "Tukar 3 km kepada cm. Nyatakan jawapan dalam bentuk piawai.",
-       "a": "1 km = 1000 m = 100 000 cm. Jadi 3 km = 300 000 cm = 3 × 10^5 cm."
+       "a": [
+        "1 km = 1000 m = 100 000 cm",
+        "Jadi 3 km = 300 000 cm = 3 × 10^5 cm"
+       ]
       }
      ]
     },
@@ -2751,7 +2904,8 @@
       "steps": [
        "Tukar unit: 4.5 m = 450 cm",
        "Jarak lukisan = jarak sebenar ÷ penyebut skala",
-       "= 450 ÷ 50 = 9 cm",
+       "= 450 ÷ 50",
+       "= 9 cm",
        "Jawapan: 9 cm"
       ],
       "a": "9 cm"
@@ -2773,7 +2927,11 @@
      "qs": [
       {
        "q": "Panjang sebenar 6 m dengan skala 1 : 100. Berapa panjang pada lukisan?",
-       "a": "6 m = 600 cm. Jarak lukisan = 600 ÷ 100 = 6 cm."
+       "a": [
+        "6 m = 600 cm",
+        "Jarak lukisan = 600 ÷ 100",
+        "= 6 cm"
+       ]
       }
      ]
     },
@@ -2798,7 +2956,8 @@
       "q": "Lukisan berskala 1 : 50000. Jika jarak pada lukisan 3 cm, berapakah jarak sebenar dalam meter?",
       "steps": [
        "Skala 1 : 50000 bermaksud 1 cm pada lukisan mewakili 50000 cm sebenar",
-       "Jarak sebenar = 3 cm × 50000 = 150000 cm",
+       "Jarak sebenar = 3 cm × 50000",
+       "= 150000 cm",
        "150000 cm = 1500 m",
        "Jawapan: 1500 m"
       ],
@@ -2821,7 +2980,10 @@
      "qs": [
       {
        "q": "Skala 1 : 25000 dan jarak lukisan 4.5 cm. Berapa jarak sebenar dalam meter?",
-       "a": "Jarak sebenar = 4.5 × 25000 = 112500 cm = 1125 m."
+       "a": [
+        "Jarak sebenar = 4.5 × 25000",
+        "= 112500 cm = 1125 m"
+       ]
       }
      ]
     },
@@ -2847,7 +3009,8 @@
       "steps": [
        "Tukar unit: 3 m = 300 cm",
        "Saiz model = saiz asal ÷ penyebut skala",
-       "= 300 ÷ 50 = 6 cm",
+       "= 300 ÷ 50",
+       "= 6 cm",
        "Jawapan: 6 cm"
       ],
       "a": "6 cm"
@@ -2869,7 +3032,11 @@
      "qs": [
       {
        "q": "Objek sebenar 4.5 m dibina sebagai model berskala 1 : 30. Berapa panjang modelnya?",
-       "a": "4.5 m = 450 cm. Saiz model = 450 ÷ 30 = 15 cm."
+       "a": [
+        "4.5 m = 450 cm",
+        "Saiz model = 450 ÷ 30",
+        "= 15 cm"
+       ]
       }
      ]
     },
@@ -3141,7 +3308,8 @@
      "ex": {
       "q": "Skala 1 : 200. Panjang lukisan 7 cm. Cari panjang sebenar dalam m.",
       "steps": [
-       "Sebenar = 7 × 200 = 1400 cm",
+       "Sebenar = 7 × 200",
+       "= 1400 cm",
        "Tukar ke meter: 1400 ÷ 100",
        "Hasilnya 14 m"
       ],
@@ -3307,7 +3475,8 @@
        "sin θ = sisi bertentangan ÷ hipotenus",
        "sin 30° = sisi ÷ 10",
        "sin 30° = 0.5",
-       "Sisi = 0.5 × 10 = 5 cm",
+       "Sisi = 0.5 × 10",
+       "= 5 cm",
        "Jawapan: 5 cm"
       ],
       "a": "5 cm"
@@ -3329,7 +3498,11 @@
      "qs": [
       {
        "q": "Hipotenus 20 cm dan sudut 30°. Cari sisi bertentangan.",
-       "a": "sin 30° = 0.5, jadi sisi = 0.5 × 20 = 10 cm."
+       "a": [
+        "sin 30° = 0.5",
+        "jadi sisi = 0.5 × 20",
+        "= 10 cm"
+       ]
       }
      ]
     },
@@ -3354,7 +3527,8 @@
        "kos θ = sisi bersebelahan ÷ hipotenus",
        "kos 60° = sisi ÷ 20",
        "kos 60° = 0.5",
-       "Sisi = 0.5 × 20 = 10 cm",
+       "Sisi = 0.5 × 20",
+       "= 10 cm",
        "Jawapan: 10 cm"
       ],
       "a": "10 cm"
@@ -3376,7 +3550,11 @@
      "qs": [
       {
        "q": "Hipotenus 16 cm dan sudut 60°. Cari sisi bersebelahan.",
-       "a": "kos 60° = 0.5, jadi sisi = 0.5 × 16 = 8 cm."
+       "a": [
+        "kos 60° = 0.5",
+        "jadi sisi = 0.5 × 16",
+        "= 8 cm"
+       ]
       }
      ]
     },
@@ -3422,7 +3600,10 @@
      "qs": [
       {
        "q": "Sisi bertentangan 9 cm dan bersebelahan 3 cm. Cari tan θ.",
-       "a": "tan θ = 9 ÷ 3 = 3."
+       "a": [
+        "tan θ = 9 ÷ 3",
+        "= 3"
+       ]
       }
      ]
     },
@@ -3495,7 +3676,8 @@
        "Guna tan kerana kedua-dua sisi terlibat",
        "tan 35° = bertentangan ÷ 12",
        "bertentangan = 12 × tan 35°",
-       "= 12 × 0.7002 = 8.4 cm",
+       "= 12 × 0.7002",
+       "= 8.4 cm",
        "Jawapan: 8.4 cm"
       ],
       "a": "8.4 cm"
@@ -3517,7 +3699,11 @@
      "qs": [
       {
        "q": "Sudut 40° dan sisi bersebelahan 15 cm. Cari sisi bertentangan.",
-       "a": "bertentangan = 15 × tan 40° = 15 × 0.8391 = 12.59 cm."
+       "a": [
+        "bertentangan = 15 × tan 40°",
+        "= 15 × 0.8391",
+        "= 12.59 cm"
+       ]
       }
      ]
     },
@@ -3540,7 +3726,8 @@
      "ex": {
       "q": "Sisi bertentangan 3 cm dan sisi bersebelahan 4 cm. Cari sudut θ.",
       "steps": [
-       "tan θ = 3 ÷ 4 = 0.75",
+       "tan θ = 3 ÷ 4",
+       "= 0.75",
        "θ = tan⁻¹(0.75)",
        "θ = 36.9°",
        "Jawapan: 36.9°"
@@ -3564,7 +3751,12 @@
      "qs": [
       {
        "q": "Sisi bertentangan 5 cm dan bersebelahan 8 cm. Cari sudut θ.",
-       "a": "tan θ = 5 ÷ 8 = 0.625. θ = tan⁻¹(0.625) = 32°."
+       "a": [
+        "tan θ = 5 ÷ 8",
+        "= 0.625",
+        "θ = tan⁻¹(0.625)",
+        "= 32°"
+       ]
       }
      ]
     },
@@ -3659,7 +3851,11 @@
      "qs": [
       {
        "q": "Hitung tan 45° × sin 30°.",
-       "a": "tan 45° = 1 dan sin 30° = 0.5. Jadi 1 × 0.5 = 0.5."
+       "a": [
+        "tan 45° = 1",
+        "sin 30° = 0.5",
+        "Jadi 1 × 0.5 = 0.5"
+       ]
       }
      ]
     },
@@ -3686,7 +3882,8 @@
        "tan 30° = tinggi ÷ jarak mengufuk",
        "tinggi = 20 × tan 30°",
        "tan 30° = 0.5774",
-       "tinggi = 20 × 0.5774 = 11.55 m",
+       "tinggi = 20 × 0.5774",
+       "= 11.55 m",
        "Jawapan: 11.55 m"
       ],
       "a": "11.55 m"
@@ -3708,7 +3905,12 @@
      "qs": [
       {
        "q": "Jarak mengufuk 15 m dan sudut dongakan 45°. Cari tingginya.",
-       "a": "tinggi = jarak × tan θ = 15 × tan 45° = 15 × 1 = 15 m."
+       "a": [
+        "tinggi = jarak × tan θ",
+        "= 15 × tan 45°",
+        "= 15 × 1",
+        "= 15 m"
+       ]
       }
      ]
     },
@@ -3735,7 +3937,8 @@
        "Guna tan kerana kedua-dua sisi terlibat",
        "tan 28° = bertentangan ÷ 18",
        "bertentangan = 18 × tan 28°",
-       "= 18 × 0.5317 = 9.57 cm",
+       "= 18 × 0.5317",
+       "= 9.57 cm",
        "Jawapan: 9.57 cm"
       ],
       "a": "9.57 cm"
@@ -3757,7 +3960,11 @@
      "qs": [
       {
        "q": "Sudut 33° dan sisi bersebelahan 25 cm. Cari sisi bertentangan.",
-       "a": "bertentangan = 25 × tan 33° = 25 × 0.6494 = 16.24 cm."
+       "a": [
+        "bertentangan = 25 × tan 33°",
+        "= 25 × 0.6494",
+        "= 16.24 cm"
+       ]
       }
      ]
     },
@@ -4077,7 +4284,10 @@
      "qs": [
       {
        "q": "Sudut pada lilitan 48°. Cari sudut pada pusat yang mencakup busur yang sama.",
-       "a": "Sudut pusat = 2 × 48° = 96°."
+       "a": [
+        "Sudut pusat = 2 × 48°",
+        "= 96°"
+       ]
       }
      ]
     },
@@ -4124,7 +4334,10 @@
      "qs": [
       {
        "q": "Sudut pada pusat 116°. Cari sudut pada lilitan yang mencakup busur yang sama.",
-       "a": "Sudut lilitan = ½ × 116° = 58°."
+       "a": [
+        "Sudut lilitan = ½ × 116°",
+        "= 58°"
+       ]
       }
      ]
     },
@@ -4170,7 +4383,11 @@
      "qs": [
       {
        "q": "Segi tiga dalam separuh bulatan mempunyai satu sudut 35°. Apakah sudut ketiganya?",
-       "a": "Sudut dalam separuh bulatan ialah 90°, jadi jumlah dua sudut lain 90°. Sudut ketiga = 90° − 35° = 55°."
+       "a": [
+        "Sudut dalam separuh bulatan ialah 90°, jadi jumlah dua sudut lain 90°",
+        "Sudut ketiga = 90° − 35°",
+        "= 55°"
+       ]
       }
      ]
     },
@@ -4216,7 +4433,11 @@
      "qs": [
       {
        "q": "Sudut antara jejari OT dan tangen ialah 90°. Jika sudut pada pusat 50°, berapakah sudut dalam segi tiga OTP?",
-       "a": "Segi tiga OTP mempunyai sudut 90° pada T dan 50° pada O. Sudut ketiga = 180° − 90° − 50° = 40°."
+       "a": [
+        "Segi tiga OTP mempunyai sudut 90° pada T dan 50° pada O",
+        "Sudut ketiga = 180° − 90° − 50°",
+        "= 40°"
+       ]
       }
      ]
     },
@@ -4288,7 +4509,8 @@
        "Jejari berserenjang dengan tangen, jadi segi tiga bersudut tegak terbentuk",
        "Panjang tangen = √(OP² − r²)",
        "= √(10² − 6²)",
-       "= √(100 − 36) = √64",
+       "= √(100 − 36)",
+       "= √64",
        "= 8 cm",
        "Jawapan: 8 cm, dan kedua-dua tangen sama panjang"
       ],
@@ -4311,7 +4533,11 @@
      "qs": [
       {
        "q": "Dua tangen dari P dengan jejari 5 cm dan jarak OP 15 cm. Cari panjang tangen.",
-       "a": "Panjang tangen = √(15² − 5²) = √200 = 14.14 cm."
+       "a": [
+        "Panjang tangen = √(15² − 5²)",
+        "= √200",
+        "= 14.14 cm"
+       ]
       }
      ]
     },
@@ -4357,7 +4583,10 @@
      "qs": [
       {
        "q": "Satu sudut sisi empat kitaran ialah 72°. Cari sudut bertentangannya.",
-       "a": "Sudut bertentangan = 180° − 72° = 108°."
+       "a": [
+        "Sudut bertentangan = 180° − 72°",
+        "= 108°"
+       ]
       }
      ]
     },
@@ -4870,7 +5099,11 @@
      "qs": [
       {
        "q": "Kotak berukuran 12 cm × 7 cm. Hitung luas pelannya.",
-       "a": "Luas pelan = panjang × lebar = 12 × 7 = 84 cm²."
+       "a": [
+        "Luas pelan = panjang × lebar",
+        "= 12 × 7",
+        "= 84 cm²"
+       ]
       }
      ]
     },
@@ -5075,7 +5308,8 @@
       "steps": [
        "Kubus mempunyai 6 muka, 12 tepi dan 8 bucu",
        "Jumlah panjang tepi = 12 × sisi",
-       "= 12 × 5 = 60 cm",
+       "= 12 × 5",
+       "= 60 cm",
        "Jawapan: 6 muka, 12 tepi, 8 bucu; jumlah tepi 60 cm"
       ],
       "a": "6 muka, 12 tepi, 8 bucu; jumlah panjang tepi 60 cm"
@@ -5097,7 +5331,11 @@
      "qs": [
       {
        "q": "Kubus bersisi 9 cm. Hitung jumlah panjang semua tepinya.",
-       "a": "Kubus mempunyai 12 tepi yang sama panjang. Jumlah = 12 × 9 = 108 cm."
+       "a": [
+        "Kubus mempunyai 12 tepi yang sama panjang",
+        "Jumlah = 12 × 9",
+        "= 108 cm"
+       ]
       }
      ]
     },
@@ -5144,7 +5382,12 @@
      "qs": [
       {
        "q": "Silinder berjejari 4 cm. Hitung luas pelannya.",
-       "a": "Pelan berbentuk bulatan. Luas = πr² = π × 4² = 50.27 cm²."
+       "a": [
+        "Pelan berbentuk bulatan",
+        "Luas = πr²",
+        "= π × 4²",
+        "= 50.27 cm²"
+       ]
       }
      ]
     },
@@ -5815,7 +6058,9 @@
       "steps": [
        "Syarat pertama: bulatan berjejari 3 cm berpusat A",
        "Syarat kedua: bulatan berjejari 4 cm berpusat B",
-       "3 + 4 = 7 cm, dan AB = 8 cm. Oleh sebab 7 < 8, kedua-dua bulatan tidak bersilang",
+       "3 + 4 = 7 cm",
+       "dan AB = 8 cm",
+       "Oleh sebab 7 < 8, kedua-dua bulatan tidak bersilang",
        "Jawapan: tiada titik"
       ],
       "a": "Tiada titik"
@@ -5980,7 +6225,10 @@
      "qs": [
       {
        "q": "Sebuah sudut 64° dibahagi dua sama besar. Berapakah setiap sudut?",
-       "a": "Setiap sudut = 64° ÷ 2 = 32°."
+       "a": [
+        "Setiap sudut = 64° ÷ 2",
+        "= 32°"
+       ]
       }
      ]
     },
@@ -6436,7 +6684,11 @@
      "qs": [
       {
        "q": "Cari kecerunan garis yang melalui (2, 3) dan (6, 11).",
-       "a": "m = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2."
+       "a": [
+        "m = (11 − 3) ÷ (6 − 2)",
+        "= 8 ÷ 4",
+        "= 2"
+       ]
       }
      ]
     },
@@ -6461,7 +6713,8 @@
       "steps": [
        "Bandingkan dengan bentuk y = mx + c",
        "m ialah pekali x, c ialah pemalar",
-       "m = 3 dan c = 5",
+       "m = 3",
+       "c = 5",
        "Jawapan: kecerunan 3, pintasan-y 5"
       ],
       "a": "Kecerunan 3, pintasan-y 5"
@@ -6483,7 +6736,12 @@
      "qs": [
       {
        "q": "Nyatakan kecerunan dan pintasan-y bagi y = 2x − 7.",
-       "a": "Dalam y = mx + c, m = 2 dan c = −7. Jadi kecerunan 2 dan pintasan-y −7."
+       "a": [
+        "Dalam y = mx + c",
+        "m = 2",
+        "c = −7",
+        "Jadi kecerunan 2 dan pintasan-y −7"
+       ]
       }
      ]
     },
@@ -6552,7 +6810,8 @@
       "q": "Cari pintasan-y bagi garis y = 3x + 5.",
       "steps": [
        "Pintasan-y berlaku apabila x = 0",
-       "Ganti x = 0: y = 3(0) + 5",
+       "Ganti x = 0",
+       "y = 3(0) + 5",
        "y = 5",
        "Jawapan: 5"
       ],
@@ -6575,7 +6834,12 @@
      "qs": [
       {
        "q": "Cari pintasan-y bagi garis y = 2x − 7.",
-       "a": "Ganti x = 0: y = 2(0) − 7 = −7. Jadi pintasan-y ialah −7."
+       "a": [
+        "Ganti x = 0",
+        "y = 2(0) − 7",
+        "= −7",
+        "Jadi pintasan-y ialah −7"
+       ]
       }
      ]
     },
@@ -6621,7 +6885,11 @@
      "qs": [
       {
        "q": "Cari persamaan garis selari dengan y = 5x − 3 dan melalui (0, 1).",
-       "a": "Garis selari, jadi m = 5. Titik (0, 1) memberi c = 1. Persamaannya y = 5x − 1."
+       "a": [
+        "Garis selari, jadi m = 5",
+        "Titik (0, 1) memberi c = 1",
+        "Persamaannya y = 5x − 1"
+       ]
       }
      ]
     },
@@ -6668,7 +6936,11 @@
      "qs": [
       {
        "q": "Cari kecerunan garis serenjang dengan garis berkecerunan 4.",
-       "a": "m₂ = −1 ÷ 4 = -0.25. Semak: 4 × -0.25 = −1."
+       "a": [
+        "m₂ = −1 ÷ 4",
+        "= -0.25",
+        "Semak: 4 × -0.25 = −1"
+       ]
       }
      ]
     },
@@ -6691,9 +6963,11 @@
      "ex": {
       "q": "Cari persamaan garis lurus yang melalui (1, 2) dan (3, 8).",
       "steps": [
-       "Cari kecerunan: m = (8 − 2) ÷ (3 − 1) = 3",
+       "Cari kecerunan: m = (8 − 2) ÷ (3 − 1)",
+       "= 3",
        "Guna satu titik, contohnya (1, 2): 2 = 3(1) + c",
-       "c = 2 − 3 = -1",
+       "c = 2 − 3",
+       "= -1",
        "Persamaan: y = 3x − 1",
        "Jawapan: y = 3x − 1"
       ],
@@ -6716,7 +6990,13 @@
      "qs": [
       {
        "q": "Cari persamaan garis yang melalui (2, 1) dan (5, 13).",
-       "a": "m = (13 − 1) ÷ (5 − 2) = 4. Ganti (2, 1): 1 = 4(2) + c, jadi c = -7. Persamaannya y = 4x − 7."
+       "a": [
+        "m = (13 − 1) ÷ (5 − 2)",
+        "= 4",
+        "Ganti (2, 1): 1 = 4(2) + c",
+        "jadi c = -7",
+        "Persamaannya y = 4x − 7"
+       ]
       }
      ]
     },
@@ -6741,7 +7021,8 @@
       "steps": [
        "Guna y = mx + c dengan m = 2",
        "Ganti titik (3, 7): 7 = 2(3) + c",
-       "c = 7 − 6 = 1",
+       "c = 7 − 6",
+       "= 1",
        "Persamaan: y = 2x + 1",
        "Jawapan: y = 2x + 1"
       ],
@@ -6764,7 +7045,12 @@
      "qs": [
       {
        "q": "Cari persamaan garis dengan kecerunan 3 melalui (4, 5).",
-       "a": "y = mx + c dengan m = 3. Ganti (4, 5): 5 = 3(4) + c, jadi c = -7. Persamaannya y = 3x − 7."
+       "a": [
+        "y = mx + c dengan m = 3",
+        "Ganti (4, 5): 5 = 3(4) + c",
+        "jadi c = -7",
+        "Persamaannya y = 3x − 7"
+       ]
       }
      ]
     },
@@ -6791,7 +7077,8 @@
        "Samakan kedua-dua persamaan: 2x + 1 = -1x + 7",
        "Kumpul sebutan x: (2 − -1)x = 7 − 1",
        "x = 2",
-       "y = 2(2) + 1 = 5",
+       "y = 2(2) + 1",
+       "= 5",
        "Jawapan: (2, 5)"
       ],
       "a": "(2, 5)"
@@ -6813,7 +7100,13 @@
      "qs": [
       {
        "q": "Cari titik persilangan y = 3x − 2 dan y = -1x + 6.",
-       "a": "Samakan: 3x + -2 = -1x + 6, jadi x = 2. Kemudian y = 3(2) + -2 = 4. Titiknya (2, 4)."
+       "a": [
+        "Samakan: 3x + -2 = -1x + 6",
+        "jadi x = 2",
+        "Kemudian y = 3(2) + -2",
+        "= 4",
+        "Titiknya (2, 4)"
+       ]
       }
      ]
     },
@@ -6885,7 +7178,8 @@
       "q": "Apakah kecerunan garis mengufuk dan garis menegak?",
       "steps": [
        "Garis mengufuk tidak naik atau turun, jadi perubahan y = 0",
-       "m = 0 ÷ perubahan x = 0",
+       "m = 0 ÷ perubahan x",
+       "= 0",
        "Garis menegak tidak berubah x, jadi pembahagi 0",
        "Jawapan: mengufuk m = 0, menegak m tidak tertakrif"
       ],
@@ -6908,7 +7202,11 @@
      "qs": [
       {
        "q": "Garis y = 4 ialah garis mengufuk. Apakah kecerunannya dan mengapa?",
-       "a": "Kecerunannya 0, kerana nilai y tidak berubah apabila x berubah, jadi perubahan y = 0 dan m = 0 ÷ perubahan x = 0."
+       "a": [
+        "Kecerunannya 0, kerana nilai y tidak berubah apabila x berubah",
+        "jadi perubahan y = 0",
+        "dan m = 0 ÷ perubahan x = 0"
+       ]
       }
      ]
     },
