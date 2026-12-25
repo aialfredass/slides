@@ -16,6 +16,13 @@
     return forms()[0];
   }
   function subj(f,id){ for (var i=0;i<f.subjects.length;i++) if (f.subjects[i].id===id) return f.subjects[i]; return null; }
+  function rowsHtml(v){
+    if (v == null) return "";
+    if (Object.prototype.toString.call(v) === "[object Array]") {
+      return "<span class=\"arows\">" + v.map(function(r){ return "<span class=\"arow\">" + esc(r) + "</span>"; }).join("") + "</span>";
+    }
+    return esc(v);
+  }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];}); }
   function en(s){ return s.lang === 'EN'; }
   function zh(s){ return s.lang === 'ZH'; }
@@ -875,14 +882,14 @@
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
         + '<p class="q">'+esc(sl.ex?sl.ex.q:'')+'</p><ol class="rules">'
         + ((sl.ex&&sl.ex.steps)||[]).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')
-        + '</ol><div class="ans"><span>'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</span> '+esc(sl.ex?sl.ex.a:'')+'</div></div>';
+        + '</ol><div class="ans"><span>'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</span>'+rowsHtml(sl.ex?sl.ex.a:'')+'</div></div>';
     } else if (sl.kind === 'quiz'){
       body = '<div class="lead"><h2>'+esc(sl.title)+'</h2>'
         + sl.qs.map(function(q,i){
             var hasA = !!(q.a && String(q.a).trim());
             return '<div class="qrow"><span class="q">'+(i+1)+'. '+esc(q.q)+'</span>'
               + (hasA ? '<button class="rev" type="button">'+(zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan'))+'</button>'
-                      + '<span class="pa" hidden>'+esc(q.a)+'</span>' : '')
+                      + '<span class="pa" hidden>'+rowsHtml(q.a)+'</span>' : '')
               + '</div>';
           }).join('') + '</div>';
     }
