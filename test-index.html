@@ -608,7 +608,8 @@ window.__loadForm=function(fid){ if(!fid) return Promise.resolve();
   })).then(function(list){ __mergeSubjects(list); delete window.__loadingForm[fid];
     window.dispatchEvent(new Event("slidesready")); return window.SLIDES; });
   return window.__loadingForm[fid]; };
-function __hashForm(){ var p=(location.hash||"").replace(/^#\/?/,"").split("/").filter(Boolean); if(!p.length) return null; var q=p.slice(1); if(q[0]==="slides"||q[0]==="latihan") q=q.slice(1); return q[0]||null; }
+function __hashForm(){ var p=(location.hash||"").replace(/^#\/?/,"").split("/").filter(Boolean); if(!p.length) return null; var q=p.slice(1); if(q[0]==="slides"||q[0]==="latihan") q=q.slice(1); if(q[0]) return q[0];
+  var bid=p[0], out=null; (window.SLIDES.boards||[]).forEach(function(b){ if(b.id===bid && b.forms && b.forms.length) out=b.forms[0].id; }); return out; }
 window.__dataReady=(function(){ var f=__hashForm(); if(!f){ window.dispatchEvent(new Event("slidesready")); return Promise.resolve(window.SLIDES); } return window.__loadForm(f); })();
 window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) window.__loadForm(f); else window.dispatchEvent(new Event("slidesready")); });
 </script>
