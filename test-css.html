@@ -337,6 +337,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 .slide .lead .teach{text-align:left;font-size:4.2cqw;line-height:1.45}
 .slide .lead .rules{text-align:left}
 /* the card: question, steps, answer share one white block */
+.slide .lead:has(> .q){gap:0}
 .slide .lead:has(> .q) > .q{background:#fff;color:#251f21;border-radius:2cqw 2cqw 0 0;margin:0;padding:2.6cqw 2.8cqw 1.2cqw;font-size:4.6cqw;font-weight:600;line-height:1.4}
 .slide .lead:has(> .q) > .rules{background:#fff;color:#251f21;margin:0;padding:0 2.8cqw 1.4cqw 6cqw;font-size:4.1cqw;line-height:1.5}
 .slide .lead:has(> .q) > .ans{background:#fff;color:#251f21;border-radius:0 0 2cqw 2cqw;margin:0;padding:1.2cqw 2.8cqw 2.8cqw;font-size:4.8cqw;font-weight:700;line-height:1.4}
