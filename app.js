@@ -871,7 +871,7 @@
 
     function go(n){
       var t = sIdx + n;
-      if (t < 0 || t >= total) return;
+      if (t < 0 || t > total) return;
       location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (t + 1);
     }
     var opts = app.querySelectorAll('.lopt');
