@@ -365,6 +365,21 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 .slide .arow + .arow{margin-top:.5cqw}
 .slide .lead > .ans .arows{margin-top:.4cqw}
 .slide .lead > .qrow .pa .arows{font-weight:700}
+
+/* 124: continue card + latihan chapter summary */
+.card.cont{box-shadow:0 2px 12px rgba(28,126,214,.16)}
+.card .k{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1c7ed6}
+.card .bgo{font-size:13px;color:var(--ink2);font-weight:600}
+.chaplist .done.full{color:#2f7d46;background:#e6f4ea;border-radius:999px;padding:2px 8px}
+.lsum{max-width:660px;margin:0 auto}
+.lsumBig{font-size:46px;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:2px 0 12px;font-variant-numeric:tabular-nums}
+.lbar{height:9px;border-radius:999px;background:#ece7e4;overflow:hidden;margin:0 0 16px}
+.lbar i{display:block;height:100%;background:#4c8a5b;border-radius:999px}
+.lsumRow{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #efeae7;font-size:15px}
+.lsumRow span{color:#6f686b}
+.lsumRow b{text-align:right;font-weight:600}
+.lsumNote{color:#6f686b;font-size:14px;margin:14px 0 0}
+@media (max-width:520px){.lsumBig{font-size:40px}.lsumRow{font-size:14.5px}}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap">
@@ -373,7 +388,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='123';
+window.SLIDES_BUILD='124';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -654,7 +669,7 @@ window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) windo
 <script src="diagram.js?v=20"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=123">
+<script src="app.js?v=124">
 (function(){try{fetch("build.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){t=(t||"").trim();
 if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){location.replace(location.pathname+"?b="+encodeURIComponent(t)+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
@@ -667,7 +682,7 @@ if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){loca
   var el = document.getElementById("installhint");
   function sync(){ if(!el) return; el.hidden = standalone || !!(location.hash && location.hash !== "#/" && location.hash !== "#"); }
   sync(); window.addEventListener("hashchange", sync);
-  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=123").catch(function(){}); }
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=124").catch(function(){}); }
 })();
 </script>
 </body>

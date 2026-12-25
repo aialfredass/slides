@@ -6,6 +6,9 @@
   function board(id){ for (var i=0;i<D.boards.length;i++) if (D.boards[i].id===id) return D.boards[i]; return D.boards[0]; }
   function curBoard(){ return board(boardId); }
   function buildTag(){ return 'b' + (window.SLIDES_BUILD || '41'); }
+  var LAST_KEY = 'kssm-last';
+  function lastSave(o){ try { o.ts = Date.now(); localStorage.setItem(LAST_KEY, JSON.stringify(o)); } catch(e){} }
+  function lastGet(){ try { var v = JSON.parse(localStorage.getItem(LAST_KEY) || 'null'); return (v && v.s && v.ct) ? v : null; } catch(e){ return null; } }
   function boardFull(b){ return b.id === 'kssr' ? 'Kurikulum Standard Sekolah Rendah' : 'Kurikulum Standard Sekolah Menengah'; }
   function forms(){ return curBoard().forms; }
   function findForm(b,id){ for (var j=0;j<b.forms.length;j++) if (b.forms[j].id===id) return b.forms[j]; return null; }
@@ -266,13 +269,24 @@
         + '<span class="row"><span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+'</span></span>'
         + '</span></button>';
     }).join('');
+    var rec = lastGet(), cont = '';
+    if (rec){
+      var rf = findForm(curBoard(), rec.f);
+      cont = '<button class="card cont" data-cont="1" style="--c:' + esc(rec.col || '#1c7ed6') + '">'
+        + '<span class="band"></span><span class="in">'
+        + '<span class="k">Teruskan</span>'
+        + '<span class="nm">' + esc(rec.sn || '') + '</span>'
+        + '<span class="sub">' + esc((rf ? rf.name + ' · ' : '') + (rec.ct || '')) + '</span>'
+        + '<span class="row"><span class="count">' + (rec.m === 'latihan' ? 'Latihan' : 'Slides') + ' · ' + ((rec.n || 0) + 1) + (rec.tot ? ' / ' + rec.tot : '') + '</span><span class="bgo">Buka →</span></span>'
+        + '</span></button>';
+    }
     var tabs = forms().map(function(x){ return '<button data-form="'+x.id+'" aria-pressed="'+(x.id===formId)+'">'+esc(x.name)+'</button>'; }).join('');
     var empty = cards ? '' : (modeId === 'latihan'
       ? '<div class="empty"><b>No latihan for '+esc(f.name)+' yet.</b></div>'
       : '<div class="empty"><b>'+esc(f.name)+' decks are being written.</b></div>');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
-      + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cards+'</div>'+empty
+      + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div><div class="grid">'+cont+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
     var tabRow = app.querySelector('.forms'), actTab = app.querySelector('.forms button[aria-pressed="true"]');
     if (tabRow && actTab) { tabRow.scrollLeft = Math.max(0, actTab.offsetLeft - 10); }
@@ -284,6 +298,8 @@
       window.scrollTo(0,0);
     }; });
     var bk = document.getElementById('bk'); if (bk) bk.onclick = function(){ location.hash = '#/' + boardId; };
+    var cb = app.querySelector('[data-cont]');
+    if (cb && rec) cb.onclick = function(){ location.hash = '#/' + rec.b + '/' + rec.m + '/' + rec.f + '/' + rec.s + '/' + ((rec.c || 0) + 1) + '/' + ((rec.n || 0) + 1); };
     [].forEach.call(app.querySelectorAll('[data-group]'), function(b){ b.onclick = function(){
       var g = groupOf(f, b.getAttribute('data-group'));
       if (!g) return;
@@ -315,7 +331,7 @@
       var n = modeId === 'latihan' ? latItems(s,i).length : deck(s,c).length;
       var done = modeId === 'latihan' ? latDone(s, i) : 0;
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
-        + (done ? '<span class="done">'+done+'/'+n+'</span>' : '')
+        + (done ? '<span class="done'+(n && done >= n ? ' full' : '')+'">'+done+'/'+n+(n && done >= n ? ' ✓' : '')+'</span>' : '')
         + '<span class="len">'+(n || '—')+'</span></button></li>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
@@ -743,6 +759,48 @@
     window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(redraw, 150); });
     redraw();
   }
+  function latSummary(f, s, c, flat, total){
+    document.body.classList.add('clean');
+    var n = flat.length, answered = 0, mcq = 0, mcqOk = 0, wrong = [], written = 0, writtenDone = 0;
+    for (var i = 0; i < n; i++){
+      var it = flat[i].it, a = latAns[modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + i];
+      if (it.options && it.options.length){
+        mcq++;
+        if (a && a.j != null){ answered++; if (a.j === it.answer) mcqOk++; else wrong.push(i); }
+      } else {
+        written++;
+        if (a && a.text){ answered++; writtenDone++; }
+      }
+    }
+    var pct = n ? Math.round(answered / n * 100) : 0;
+    var rows = '<div class="lsumRow"><span>Soalan dijawab</span><b>' + answered + ' / ' + n + '</b></div>';
+    if (mcq) rows += '<div class="lsumRow"><span>Betul (soalan objektif)</span><b>' + mcqOk + ' / ' + mcq + '</b></div>';
+    if (written) rows += '<div class="lsumRow"><span>Jawapan bertulis</span><b>' + writtenDone + ' / ' + written + '</b></div>';
+    if (wrong.length) rows += '<div class="lsumRow"><span>Perlu ulang</span><b>Soalan ' + wrong.map(function(i){ return flat[i].it.n; }).join(', ') + '</b></div>';
+    var left = n - answered;
+    var note = !answered ? 'Belum ada jawapan untuk bab ini.'
+      : (left ? ('Tinggal ' + left + ' soalan lagi.') : 'Semua soalan sudah dijawab.');
+    app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
+      + '<h1>' + esc(c.t) + '</h1><p class="lede">' + esc(f.name) + ' · ' + esc(s.name) + ' · Ringkasan</p></div>'
+      + '<div class="wrap"><div class="lslide lsum">'
+      +   '<div class="rh">Ringkasan bab</div>'
+      +   '<div class="lsumBig">' + pct + '%</div>'
+      +   '<div class="lbar"><i style="width:' + pct + '%"></i></div>'
+      +   rows
+      +   '<p class="lsumNote">' + esc(note) + '</p>'
+      + '</div>'
+      + '<div class="lnav">'
+      +   '<button class="rev larrow" id="prev" type="button" aria-label="Slaid sebelum">‹</button>'
+      +   (wrong.length ? '<button class="rev" id="redo" type="button">Cuba yang salah</button>' : '')
+      +   '<button class="rev" id="bk" type="button">← Chapters</button>'
+      + '</div>'
+      + '<div class="lbuild">' + esc(buildTag()) + '</div></div>';
+    document.getElementById('prev').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + total; };
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (wrong[0] * 2 + 1); };
+    document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
+  }
+
   function latihanItem(){
     document.body.classList.add('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
@@ -758,7 +816,10 @@
       return;
     }
     var total = flat.length * 2;
-    sIdx = Math.min(Math.max(sIdx, 0), total - 1);
+    sIdx = Math.min(Math.max(sIdx, 0), total);
+    lastSave({b:boardId, m:modeId, f:formId, s:subjectId, c:chapIdx, n:Math.min(sIdx, total-1), tot:total,
+      ct:c.t, sn:s.name, fn:f.name, col:s.colour});
+    if (sIdx === total) { latSummary(f, s, c, flat, total); return; }
     var qi = Math.floor(sIdx / 2), isAns = (sIdx % 2) === 1;
     var cur = flat[qi], it = cur.it;
     var ansKey = modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + qi;
@@ -859,6 +920,8 @@
     document.body.classList.remove('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
+    lastSave({b:boardId, m:modeId, f:formId, s:subjectId, c:chapIdx, n:sIdx, tot:dv.length,
+      ct:s.chapters[chapIdx].t, sn:s.name, fn:f.name, col:s.colour});
     var vis = (sl.d && sl.kind !== 'opener' && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
     var single = vis ? '' : ' single';
     var body = '';
