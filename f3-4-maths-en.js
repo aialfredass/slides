@@ -52,7 +52,9 @@
       "steps": [
        "There are 4 factors of 3",
        "3 × 3 × 3 × 3 = 3^4",
-       "3^2 = 9, 3^3 = 27, 3^4 = 81",
+       "3^2 = 9",
+       "3^3 = 27",
+       "3^4 = 81",
        "Answer: 3^4 = 81"
       ],
       "a": "3^4 = 81"
@@ -74,7 +76,12 @@
      "qs": [
       {
        "q": "Write 5 × 5 × 5 in index form and work out its value.",
-       "a": "There are 3 factors of 5, so 5^3. 5 × 5 = 25 and 25 × 5 = 125, so 5^3 = 125."
+       "a": [
+        "There are 3 factors of 5, so 5^3",
+        "5 × 5 = 25",
+        "25 × 5 = 125",
+        "so 5^3 = 125"
+       ]
       }
      ]
     },
@@ -144,7 +151,8 @@
       "steps": [
        "Same base, so add the indices: 2^3 × 2^4 = 2^(3 + 4)",
        "= 2^7",
-       "2^3 = 8 and 2^4 = 16",
+       "2^3 = 8",
+       "2^4 = 16",
        "8 × 16 = 128",
        "Answer: 2^7 = 128"
       ],
@@ -167,7 +175,12 @@
      "qs": [
       {
        "q": "Simplify 3^2 × 3^3 and work out its value.",
-       "a": "Same base, so add the indices: 3^(2 + 3) = 3^5. 9 × 27 = 243, so 3^5 = 243."
+       "a": [
+        "Same base, so add the indices",
+        "3^(2 + 3) = 3^5",
+        "9 × 27 = 243",
+        "so 3^5 = 243"
+       ]
       }
      ]
     },
@@ -213,7 +226,12 @@
      "qs": [
       {
        "q": "Simplify 2^7 ÷ 2^3 and work out its value.",
-       "a": "Same base, so subtract the indices: 2^(7 − 3) = 2^4. 128 ÷ 8 = 16, so 2^4 = 16."
+       "a": [
+        "Same base, so subtract the indices",
+        "2^(7 − 3) = 2^4",
+        "128 ÷ 8 = 16",
+        "so 2^4 = 16"
+       ]
       }
      ]
     },
@@ -259,7 +277,12 @@
      "qs": [
       {
        "q": "Simplify (3^2)^3 and work out its value.",
-       "a": "The outer power multiplies the inner index: 2 × 3 = 6, so (3^2)^3 = 3^6. Its value is 729."
+       "a": [
+        "The outer power multiplies the inner index",
+        "2 × 3 = 6",
+        "so (3^2)^3 = 3^6",
+        "Its value is 729"
+       ]
       }
      ]
     },
@@ -282,7 +305,8 @@
      "ex": {
       "q": "Work out 9^0 and explain why the answer is what it is.",
       "steps": [
-       "Division law: 9^3 ÷ 9^3 = 9^(3 − 3) = 9^0",
+       "Division law: 9^3 ÷ 9^3 = 9^(3 − 3)",
+       "= 9^0",
        "But 9^3 ÷ 9^3 = 1 because a number divided by itself is 1",
        "So 9^0 = 1",
        "Answer: 1"
@@ -306,7 +330,11 @@
      "qs": [
       {
        "q": "Work out 15^0 and state the reason.",
-       "a": "Any non-zero number to the power zero is 1, because 15^2 ÷ 15^2 = 1. So 15^0 = 1."
+       "a": [
+        "Any non-zero number to the power zero is 1",
+        "because 15^2 ÷ 15^2 = 1",
+        "So 15^0 = 1"
+       ]
       }
      ]
     },
@@ -352,7 +380,11 @@
      "qs": [
       {
        "q": "Work out 3^-2.",
-       "a": "3^-2 = 1 ÷ 3^2. 3^2 = 9, so 3^-2 = 1/9."
+       "a": [
+        "3^-2 = 1 ÷ 3^2",
+        "3^2 = 9",
+        "so 3^-2 = 1/9"
+       ]
       }
      ]
     },
@@ -399,7 +431,12 @@
      "qs": [
       {
        "q": "Work out 16^(3/4).",
-       "a": "The 4th root of 16 is 2, because 2^4 = 16. Then 2^3 = 8, so the answer is 8."
+       "a": [
+        "The 4th root of 16 is 2",
+        "because 2^4 = 16",
+        "Then 2^3 = 8",
+        "so the answer is 8"
+       ]
       }
      ]
     },
@@ -423,7 +460,8 @@
       "steps": [
        "The index laws only hold when the bases are the same",
        "The bases 2 and 3 differ, so the indices cannot be added",
-       "Work out each one first: 2^3 = 8 and 3^2 = 9",
+       "Work out each one first: 2^3 = 8",
+       "3^2 = 9",
        "8 × 9 = 72",
        "Answer: cannot be combined; the value is 72"
       ],
@@ -446,7 +484,13 @@
      "qs": [
       {
        "q": "Can 2^3 + 2^2 be combined into 2^5? Explain.",
-       "a": "No. The multiplication law adds indices, not addition. 2^3 = 8 and 2^2 = 4, so the sum is 12, not 2^5 = 32."
+       "a": [
+        "No. The multiplication law adds indices, not addition",
+        "2^3 = 8",
+        "2^2 = 4",
+        "so the sum is 12",
+        "not 2^5 = 32"
+       ]
       }
      ]
     },
@@ -494,7 +538,11 @@
      "qs": [
       {
        "q": "Simplify 4b^2 × 2b^4.",
-       "a": "Multiply the coefficients: 4 × 2 = 8. Add the indices: b^2 × b^4 = b^6. The answer is 8b^6."
+       "a": [
+        "Multiply the coefficients: 4 × 2 = 8",
+        "Add the indices: b^2 × b^4 = b^6",
+        "The answer is 8b^6"
+       ]
       }
      ]
     },
@@ -589,7 +637,12 @@
      "qs": [
       {
        "q": "Solve 3^x = 81.",
-       "a": "81 = 3^4 because 3 multiplied 4 times gives 81. Equate the indices, so x = 4. Check: 3^4 = 81."
+       "a": [
+        "81 = 3^4 because 3 multiplied 4 times gives 81",
+        "Equate the indices",
+        "so x = 4",
+        "Check: 3^4 = 81"
+       ]
       }
      ]
     },
@@ -612,9 +665,11 @@
       "q": "Correct this statement: 2² + 2³ = 2⁵.",
       "steps": [
        "The multiplication law adds indices; it does not apply to addition",
-       "2² = 4 and 2³ = 8",
+       "2² = 4",
+       "2³ = 8",
        "4 + 8 = 12",
-       "Answer: 2² + 2³ = 12, not 2⁵ (2⁵ = 32)"
+       "Answer: 2² + 2³ = 12",
+       "not 2⁵ (2⁵ = 32)"
       ],
       "a": "2² + 2³ = 12, not 2⁵"
      }
@@ -635,7 +690,13 @@
      "qs": [
       {
        "q": "Correct this statement: (2 + 3)² = 2² + 3².",
-       "a": "(2 + 3)² = 5² = 25, while 2² + 3² = 4 + 9 = 13. They are not equal, so the statement is wrong."
+       "a": [
+        "(2 + 3)² = 5²",
+        "= 25",
+        "while 2² + 3² = 4 + 9",
+        "= 13",
+        "They are not equal, so the statement is wrong"
+       ]
       }
      ]
     },
@@ -661,7 +722,8 @@
       "steps": [
        "Distance = speed × time",
        "= 3 × 10^8 × 2",
-       "3 × 2 = 6, so 6 × 10^8",
+       "3 × 2 = 6",
+       "so 6 × 10^8",
        "Answer: 6 × 10^8 m"
       ],
       "a": "6 × 10^8 m"
@@ -683,7 +745,12 @@
      "qs": [
       {
        "q": "Light travels 3 × 10^8 m each second. How far does light travel in 5 seconds?",
-       "a": "Distance = speed × time = 3 × 10^8 × 5. The coefficient 3 × 5 = 15, so the distance is 15 × 10^8 m."
+       "a": [
+        "Distance = speed × time",
+        "= 3 × 10^8 × 5",
+        "The coefficient 3 × 5 = 15",
+        "so the distance is 15 × 10^8 m"
+       ]
       }
      ]
     },
@@ -729,7 +796,11 @@
      "qs": [
       {
        "q": "The number of cells starts at 3 and doubles every hour. How many after 5 hours?",
-       "a": "Number = 3 × 2^5. 2^5 = 32, so 3 × 32 = 96 cells."
+       "a": [
+        "Number = 3 × 2^5",
+        "2^5 = 32",
+        "so 3 × 32 = 96 cells"
+       ]
       }
      ]
     },
@@ -765,8 +836,10 @@
      "ex": {
       "q": "Simplify (2³ × 2⁴) ÷ 2⁵.",
       "steps": [
-       "Multiply: 2³ × 2⁴ = 2^(3+4) = 2⁷",
-       "Divide: 2⁷ ÷ 2⁵ = 2^(7−5) = 2²",
+       "Multiply: 2³ × 2⁴ = 2^(3+4)",
+       "= 2⁷",
+       "Divide: 2⁷ ÷ 2⁵ = 2^(7−5)",
+       "= 2²",
        "Calculate: 2² = 4"
       ],
       "a": "4"
@@ -1142,7 +1215,11 @@
      "qs": [
       {
        "q": "Calculate (9 × 10^5) ÷ (3 × 10^2) in standard form.",
-       "a": "Coefficients: 9 ÷ 3 = 3. Indices: 5 − 2 = 3. The answer is 3 × 10^3."
+       "a": [
+        "Coefficients: 9 ÷ 3 = 3",
+        "Indices: 5 − 2 = 3",
+        "The answer is 3 × 10^3"
+       ]
       }
      ]
     },
@@ -1188,7 +1265,11 @@
      "qs": [
       {
        "q": "Calculate (5 × 10^3) + (4 × 10^2) in standard form.",
-       "a": "Match the indices: 4 × 10^2 = 0.4 × 10^3. Then 5 + 0.4 = 5.4, so the answer is 5.4 × 10^3."
+       "a": [
+        "Match the indices: 4 × 10^2 = 0.4 × 10^3",
+        "Then 5 + 0.4 = 5.4",
+        "so the answer is 5.4 × 10^3"
+       ]
       }
      ]
     },
@@ -1623,7 +1704,9 @@
       "q": "Mr Rahim saves RM1000.00 at 4% simple interest a year for 3 years. Work out the interest.",
       "steps": [
        "Simple interest I = P × r × t",
-       "P = RM1000.00, r = 4% = 0.04, t = 3",
+       "P = RM1000.00",
+       "r = 4% = 0.04",
+       "t = 3",
        "I = 1000 × 0.04 × 3",
        "I = RM120.00",
        "Answer: RM120.00"
@@ -1647,7 +1730,12 @@
      "qs": [
       {
        "q": "A saving of RM2500.00 at 3% simple interest a year for 2 years. Work out the interest.",
-       "a": "I = P × r × t = 2500 × 0.03 × 2 = RM150.00. So the interest is RM150.00."
+       "a": [
+        "I = P × r × t",
+        "= 2500 × 0.03 × 2",
+        "= RM150.00",
+        "So the interest is RM150.00"
+       ]
       }
      ]
     },
@@ -1670,7 +1758,9 @@
       "q": "Mr Rahim saves RM5000.00 at 2.5% simple interest a year for 4 years. Work out the interest.",
       "steps": [
        "Simple interest I = P × r × t",
-       "P = RM5000.00, r = 2.5% = 0.025, t = 4",
+       "P = RM5000.00",
+       "r = 2.5% = 0.025",
+       "t = 4",
        "I = 5000 × 0.025 × 4",
        "I = RM500.00",
        "Answer: RM500.00"
@@ -1694,7 +1784,12 @@
      "qs": [
       {
        "q": "A saving of RM8000.00 at 3% simple interest a year for 5 years. Work out the interest.",
-       "a": "I = P × r × t = 8000 × 0.03 × 5 = RM1200.00. So the interest is RM1200.00."
+       "a": [
+        "I = P × r × t",
+        "= 8000 × 0.03 × 5",
+        "= RM1200.00",
+        "So the interest is RM1200.00"
+       ]
       }
      ]
     },
@@ -1718,7 +1813,9 @@
       "q": "Mr Rahim saves RM1500.00 at 6% simple interest a year for 2 years. Work out the interest.",
       "steps": [
        "Simple interest I = P × r × t",
-       "P = RM1500.00, r = 6% = 0.06, t = 2",
+       "P = RM1500.00",
+       "r = 6% = 0.06",
+       "t = 2",
        "I = 1500 × 0.06 × 2",
        "I = RM180.00",
        "Answer: RM180.00"
@@ -1742,7 +1839,12 @@
      "qs": [
       {
        "q": "A saving of RM4000.00 at 5% simple interest a year for 3 years. Work out the interest.",
-       "a": "I = P × r × t = 4000 × 0.05 × 3 = RM600.00. So the interest is RM600.00."
+       "a": [
+        "I = P × r × t",
+        "= 4000 × 0.05 × 3",
+        "= RM600.00",
+        "So the interest is RM600.00"
+       ]
       }
      ]
     },
@@ -1765,7 +1867,8 @@
       "q": "Work out the total saving after 3 years if RM2000.00 is saved at 5% compound interest a year.",
       "steps": [
        "A = P(1 + r)^n",
-       "r = 5% = 0.05 and n = 3",
+       "r = 5% = 0.05",
+       "n = 3",
        "A = 2000 × (1 + 0.05)^3",
        "(1 + 0.05)^3 = 1.1576",
        "A = RM2315.25",
@@ -1790,7 +1893,12 @@
      "qs": [
       {
        "q": "Work out the total after 2 years for RM1500.00 at 4% compound interest a year.",
-       "a": "A = P(1 + r)^n = 1500 × (1 + 0.04)^2. (1 + 0.04)^2 = 1.0816, so A = RM1622.40."
+       "a": [
+        "A = P(1 + r)^n",
+        "= 1500 × (1 + 0.04)^2",
+        "(1 + 0.04)^2 = 1.0816",
+        "so A = RM1622.40"
+       ]
       }
      ]
     },
@@ -1812,10 +1920,14 @@
      "ex": {
       "q": "RM1000.00 is saved for 2 years at 5% a year. Compare the simple interest with the compound interest.",
       "steps": [
-       "Simple interest: I = 1000 × 0.05 × 2 = RM100.00",
-       "Compound: A = 1000 × (1 + 0.05)^2 = RM1102.50",
-       "Compound interest = RM1102.50 − RM1000.00 = RM102.50",
-       "Difference = RM102.50 − RM100.00 = RM2.50",
+       "Simple interest: I = 1000 × 0.05 × 2",
+       "= RM100.00",
+       "Compound: A = 1000 × (1 + 0.05)^2",
+       "= RM1102.50",
+       "Compound interest = RM1102.50 − RM1000.00",
+       "= RM102.50",
+       "Difference = RM102.50 − RM100.00",
+       "= RM2.50",
        "Answer: compound is higher by RM2.50"
       ],
       "a": "Compound interest RM102.50 against simple interest RM100.00; compound is higher by RM2.50"
@@ -1862,7 +1974,8 @@
       "steps": [
        "Change the rate to a decimal: 4% = 0.04",
        "Change months to years: 9 months = 3/4 years",
-       "I = 3000 × 0.04 × 3/4 = RM90.00",
+       "I = 3000 × 0.04 × 3/4",
+       "= RM90.00",
        "Answer: RM90.00"
       ],
       "a": "RM90.00"
@@ -1884,7 +1997,11 @@
      "qs": [
       {
        "q": "RM5000.00 at 6% a year for 8 months. Work out the simple interest.",
-       "a": "8 months = 2/3 years. I = 5000 × 0.06 × 2/3 = RM200.00."
+       "a": [
+        "8 months = 2/3 years",
+        "I = 5000 × 0.06 × 2/3",
+        "= RM200.00"
+       ]
       }
      ]
     },
@@ -1909,7 +2026,8 @@
       "q": "Work out the total saving after 2 years if RM1000.00 is saved at 6% compound interest a year.",
       "steps": [
        "A = P(1 + r)^n",
-       "r = 6% = 0.06 and n = 2",
+       "r = 6% = 0.06",
+       "n = 2",
        "A = 1000 × (1 + 0.06)^2",
        "(1 + 0.06)^2 = 1.1236",
        "A = RM1123.60",
@@ -1934,7 +2052,12 @@
      "qs": [
       {
        "q": "Work out the total after 4 years for RM2000.00 at 5% compound interest a year.",
-       "a": "A = P(1 + r)^n = 2000 × (1 + 0.05)^4. (1 + 0.05)^4 = 1.2155, so A = RM2431.01."
+       "a": [
+        "A = P(1 + r)^n",
+        "= 2000 × (1 + 0.05)^4",
+        "(1 + 0.05)^4 = 1.2155",
+        "so A = RM2431.01"
+       ]
       }
      ]
     },
@@ -2077,7 +2200,11 @@
      "qs": [
       {
        "q": "A credit card balance of RM3500.00 with a 1.25% monthly charge. Work out the interest.",
-       "a": "Charge = 3500 × 0.0125 = RM43.75. If the balance is not settled, this charge is added to the next month's balance."
+       "a": [
+        "Charge = 3500 × 0.0125",
+        "= RM43.75",
+        "If the balance is not settled, this charge is added to the next month's balance"
+       ]
       }
      ]
     },
@@ -2124,7 +2251,10 @@
      "qs": [
       {
        "q": "A debt of RM4800.00 is paid over 12 months. What is the monthly instalment?",
-       "a": "Instalment = 4800 ÷ 12 = RM400.00 a month."
+       "a": [
+        "Instalment = 4800 ÷ 12",
+        "= RM400.00 a month"
+       ]
       }
      ]
     },
@@ -2148,9 +2278,12 @@
      "ex": {
       "q": "Monthly income is RM3000.00. If 50% goes to needs and 30% to wants, how much is left for savings?",
       "steps": [
-       "Needs = 50% × 3000 = RM1500.00",
-       "Wants = 30% × 3000 = RM900.00",
-       "Savings = RM3000.00 − RM1500.00 − RM900.00 = RM600.00",
+       "Needs = 50% × 3000",
+       "= RM1500.00",
+       "Wants = 30% × 3000",
+       "= RM900.00",
+       "Savings = RM3000.00 − RM1500.00 − RM900.00",
+       "= RM600.00",
        "Answer: RM600.00"
       ],
       "a": "RM600.00"
@@ -2172,7 +2305,11 @@
      "qs": [
       {
        "q": "Monthly income is RM4500.00 with 50% for needs and 30% for wants. How much is saved?",
-       "a": "Needs RM2250.00, wants RM1350.00, so savings = RM4500.00 − RM2250.00 − RM1350.00 = RM900.00."
+       "a": [
+        "Needs RM2250.00, wants RM1350.00",
+        "so savings = RM4500.00 − RM2250.00 − RM1350.00",
+        "= RM900.00"
+       ]
       }
      ]
     },
@@ -2313,7 +2450,11 @@
      "qs": [
       {
        "q": "If the same saving starts 2 years later, how much is there after 6 years?",
-       "a": "A = 1000 × (1 + 0.05)^6 = RM1340.10. Starting earlier gives RM124.59 more than starting 2 years later (RM1215.51), because interest compounds for longer."
+       "a": [
+        "A = 1000 × (1 + 0.05)^6",
+        "= RM1340.10",
+        "Starting earlier gives RM124.59 more than starting 2 years later (RM1215.51), because interest compounds for longer"
+       ]
       }
      ]
     },
@@ -2556,7 +2697,8 @@
       "q": "A scale drawing uses 1 : 200. If a length on the drawing is 5 cm, what is the real length in metres?",
       "steps": [
        "1 : 200 means 1 cm on the drawing represents 200 cm in reality",
-       "Real length = 5 cm × 200 = 1000 cm",
+       "Real length = 5 cm × 200",
+       "= 1000 cm",
        "1000 cm = 10 m",
        "Answer: 10 m"
       ],
@@ -2579,7 +2721,10 @@
      "qs": [
       {
        "q": "Scale 1 : 400 and a drawing length of 7.5 cm. What is the real length in metres?",
-       "a": "Real length = 7.5 × 400 = 3000 cm = 30 m."
+       "a": [
+        "Real length = 7.5 × 400",
+        "= 3000 cm = 30 m"
+       ]
       }
      ]
     },
@@ -2604,7 +2749,8 @@
       "steps": [
        "Change units: 8 m = 800 cm",
        "Drawing length = real length ÷ scale denominator",
-       "= 800 ÷ 200 = 4 cm",
+       "= 800 ÷ 200",
+       "= 4 cm",
        "Answer: 4 cm"
       ],
       "a": "4 cm"
@@ -2626,7 +2772,11 @@
      "qs": [
       {
        "q": "A real length of 12 m at a scale of 1 : 400. How long is it on the drawing?",
-       "a": "12 m = 1200 cm. Drawing length = 1200 ÷ 400 = 3 cm."
+       "a": [
+        "12 m = 1200 cm",
+        "Drawing length = 1200 ÷ 400",
+        "= 3 cm"
+       ]
       }
      ]
     },
@@ -2650,7 +2800,8 @@
       "q": "Change 2.5 m to cm, then state the scale 1 : 200 in the same unit.",
       "steps": [
        "1 m = 100 cm",
-       "2.5 m = 2.5 × 100 = 250 cm",
+       "2.5 m = 2.5 × 100",
+       "= 250 cm",
        "The scale 1 : 200 is also in cm",
        "Answer: 250 cm; 1 cm represents 200 cm"
       ],
@@ -2673,7 +2824,10 @@
      "qs": [
       {
        "q": "Change 3 km to cm. Give the answer in standard form.",
-       "a": "1 km = 1000 m = 100 000 cm. So 3 km = 300 000 cm = 3 × 10^5 cm."
+       "a": [
+        "1 km = 1000 m = 100 000 cm",
+        "So 3 km = 300 000 cm = 3 × 10^5 cm"
+       ]
       }
      ]
     },
@@ -2744,7 +2898,8 @@
       "steps": [
        "Change units: 4.5 m = 450 cm",
        "Drawing length = real length ÷ scale denominator",
-       "= 450 ÷ 50 = 9 cm",
+       "= 450 ÷ 50",
+       "= 9 cm",
        "Answer: 9 cm"
       ],
       "a": "9 cm"
@@ -2766,7 +2921,11 @@
      "qs": [
       {
        "q": "A real length of 6 m at a scale of 1 : 100. How long is it on the drawing?",
-       "a": "6 m = 600 cm. Drawing length = 600 ÷ 100 = 6 cm."
+       "a": [
+        "6 m = 600 cm",
+        "Drawing length = 600 ÷ 100",
+        "= 6 cm"
+       ]
       }
      ]
     },
@@ -2791,7 +2950,8 @@
       "q": "A scale drawing uses 1 : 50000. If a length on the drawing is 3 cm, what is the real length in metres?",
       "steps": [
        "1 : 50000 means 1 cm on the drawing represents 50000 cm in reality",
-       "Real length = 3 cm × 50000 = 150000 cm",
+       "Real length = 3 cm × 50000",
+       "= 150000 cm",
        "150000 cm = 1500 m",
        "Answer: 1500 m"
       ],
@@ -2814,7 +2974,10 @@
      "qs": [
       {
        "q": "Scale 1 : 25000 and a drawing length of 4.5 cm. What is the real length in metres?",
-       "a": "Real length = 4.5 × 25000 = 112500 cm = 1125 m."
+       "a": [
+        "Real length = 4.5 × 25000",
+        "= 112500 cm = 1125 m"
+       ]
       }
      ]
     },
@@ -2840,7 +3003,8 @@
       "steps": [
        "Change units: 3 m = 300 cm",
        "Model size = real size ÷ scale denominator",
-       "= 300 ÷ 50 = 6 cm",
+       "= 300 ÷ 50",
+       "= 6 cm",
        "Answer: 6 cm"
       ],
       "a": "6 cm"
@@ -2862,7 +3026,11 @@
      "qs": [
       {
        "q": "A real object of 4.5 m is built as a model at 1 : 30. How long is the model?",
-       "a": "4.5 m = 450 cm. Model size = 450 ÷ 30 = 15 cm."
+       "a": [
+        "4.5 m = 450 cm",
+        "Model size = 450 ÷ 30",
+        "= 15 cm"
+       ]
       }
      ]
     },
@@ -3137,7 +3305,8 @@
      "ex": {
       "q": "Scale 1 : 200. A drawing length is 7 cm. Find the real length in m.",
       "steps": [
-       "Real length = 7 × 200 = 1400 cm",
+       "Real length = 7 × 200",
+       "= 1400 cm",
        "1400 ÷ 100 = 14",
        "The real length is 14 m"
       ],
@@ -3303,7 +3472,8 @@
        "sin θ = opposite side ÷ hypotenuse",
        "sin 30° = side ÷ 10",
        "sin 30° = 0.5",
-       "Side = 0.5 × 10 = 5 cm",
+       "Side = 0.5 × 10",
+       "= 5 cm",
        "Answer: 5 cm"
       ],
       "a": "5 cm"
@@ -3325,7 +3495,11 @@
      "qs": [
       {
        "q": "Hypotenuse 20 cm and angle 30°. Find the opposite side.",
-       "a": "sin 30° = 0.5, so the side = 0.5 × 20 = 10 cm."
+       "a": [
+        "sin 30° = 0.5",
+        "so the side = 0.5 × 20",
+        "= 10 cm"
+       ]
       }
      ]
     },
@@ -3350,7 +3524,8 @@
        "cos θ = adjacent side ÷ hypotenuse",
        "cos 60° = side ÷ 20",
        "cos 60° = 0.5",
-       "Side = 0.5 × 20 = 10 cm",
+       "Side = 0.5 × 20",
+       "= 10 cm",
        "Answer: 10 cm"
       ],
       "a": "10 cm"
@@ -3372,7 +3547,11 @@
      "qs": [
       {
        "q": "Hypotenuse 16 cm and angle 60°. Find the adjacent side.",
-       "a": "cos 60° = 0.5, so the side = 0.5 × 16 = 8 cm."
+       "a": [
+        "cos 60° = 0.5",
+        "so the side = 0.5 × 16",
+        "= 8 cm"
+       ]
       }
      ]
     },
@@ -3418,7 +3597,10 @@
      "qs": [
       {
        "q": "Opposite side 9 cm and adjacent side 3 cm. Find tan θ.",
-       "a": "tan θ = 9 ÷ 3 = 3."
+       "a": [
+        "tan θ = 9 ÷ 3",
+        "= 3"
+       ]
       }
      ]
     },
@@ -3491,7 +3673,8 @@
        "Use tan because both sides are involved",
        "tan 35° = opposite ÷ 12",
        "opposite = 12 × tan 35°",
-       "= 12 × 0.7002 = 8.4 cm",
+       "= 12 × 0.7002",
+       "= 8.4 cm",
        "Answer: 8.4 cm"
       ],
       "a": "8.4 cm"
@@ -3513,7 +3696,11 @@
      "qs": [
       {
        "q": "Angle 40° and adjacent side 15 cm. Find the opposite side.",
-       "a": "opposite = 15 × tan 40° = 15 × 0.8391 = 12.59 cm."
+       "a": [
+        "opposite = 15 × tan 40°",
+        "= 15 × 0.8391",
+        "= 12.59 cm"
+       ]
       }
      ]
     },
@@ -3536,7 +3723,8 @@
      "ex": {
       "q": "Opposite side 3 cm and adjacent side 4 cm. Find the angle θ.",
       "steps": [
-       "tan θ = 3 ÷ 4 = 0.75",
+       "tan θ = 3 ÷ 4",
+       "= 0.75",
        "θ = tan⁻¹(0.75)",
        "θ = 36.9°",
        "Answer: 36.9°"
@@ -3560,7 +3748,12 @@
      "qs": [
       {
        "q": "Opposite side 5 cm and adjacent side 8 cm. Find the angle θ.",
-       "a": "tan θ = 5 ÷ 8 = 0.625. θ = tan⁻¹(0.625) = 32°."
+       "a": [
+        "tan θ = 5 ÷ 8",
+        "= 0.625",
+        "θ = tan⁻¹(0.625)",
+        "= 32°"
+       ]
       }
      ]
     },
@@ -3651,7 +3844,11 @@
      "qs": [
       {
        "q": "Work out tan 45° × sin 30°.",
-       "a": "tan 45° = 1 and sin 30° = 0.5. So 1 × 0.5 = 0.5."
+       "a": [
+        "tan 45° = 1",
+        "sin 30° = 0.5",
+        "So 1 × 0.5 = 0.5"
+       ]
       }
      ]
     },
@@ -3678,7 +3875,8 @@
        "tan 30° = height ÷ horizontal distance",
        "height = 20 × tan 30°",
        "tan 30° = 0.5774",
-       "height = 20 × 0.5774 = 11.55 m",
+       "height = 20 × 0.5774",
+       "= 11.55 m",
        "Answer: 11.55 m"
       ],
       "a": "11.55 m"
@@ -3700,7 +3898,12 @@
      "qs": [
       {
        "q": "Horizontal distance 15 m and angle of elevation 45°. Find the height.",
-       "a": "height = distance × tan θ = 15 × tan 45° = 15 × 1 = 15 m."
+       "a": [
+        "height = distance × tan θ",
+        "= 15 × tan 45°",
+        "= 15 × 1",
+        "= 15 m"
+       ]
       }
      ]
     },
@@ -3727,7 +3930,8 @@
        "Use tan because both sides are involved",
        "tan 28° = opposite ÷ 18",
        "opposite = 18 × tan 28°",
-       "= 18 × 0.5317 = 9.57 cm",
+       "= 18 × 0.5317",
+       "= 9.57 cm",
        "Answer: 9.57 cm"
       ],
       "a": "9.57 cm"
@@ -3749,7 +3953,11 @@
      "qs": [
       {
        "q": "Angle 33° and adjacent side 25 cm. Find the opposite side.",
-       "a": "opposite = 25 × tan 33° = 25 × 0.6494 = 16.24 cm."
+       "a": [
+        "opposite = 25 × tan 33°",
+        "= 25 × 0.6494",
+        "= 16.24 cm"
+       ]
       }
      ]
     },
@@ -4068,7 +4276,10 @@
      "qs": [
       {
        "q": "The angle at the circumference is 48°. Find the angle at the centre on the same arc.",
-       "a": "Angle at the centre = 2 × 48° = 96°."
+       "a": [
+        "Angle at the centre = 2 × 48°",
+        "= 96°"
+       ]
       }
      ]
     },
@@ -4115,7 +4326,10 @@
      "qs": [
       {
        "q": "The angle at the centre is 116°. Find the angle at the circumference on the same arc.",
-       "a": "Angle at the circumference = ½ × 116° = 58°."
+       "a": [
+        "Angle at the circumference = ½ × 116°",
+        "= 58°"
+       ]
       }
      ]
     },
@@ -4161,7 +4375,11 @@
      "qs": [
       {
        "q": "A triangle in a semicircle has one angle of 35°. What is the third angle?",
-       "a": "The angle in a semicircle is 90°, so the other two angles add to 90°. The third angle = 90° − 35° = 55°."
+       "a": [
+        "The angle in a semicircle is 90°, so the other two angles add to 90°",
+        "The third angle = 90° − 35°",
+        "= 55°"
+       ]
       }
      ]
     },
@@ -4207,7 +4425,11 @@
      "qs": [
       {
        "q": "The angle between radius OT and the tangent is 90°. If the angle at the centre is 50°, what is the third angle of triangle OTP?",
-       "a": "Triangle OTP has 90° at T and 50° at O. The third angle = 180° − 90° − 50° = 40°."
+       "a": [
+        "Triangle OTP has 90° at T and 50° at O",
+        "The third angle = 180° − 90° − 50°",
+        "= 40°"
+       ]
       }
      ]
     },
@@ -4276,7 +4498,8 @@
        "The radius is perpendicular to the tangent, forming a right-angled triangle",
        "Tangent length = √(OP² − r²)",
        "= √(10² − 6²)",
-       "= √(100 − 36) = √64",
+       "= √(100 − 36)",
+       "= √64",
        "= 8 cm",
        "Answer: 8 cm, and both tangents are equal"
       ],
@@ -4299,7 +4522,11 @@
      "qs": [
       {
        "q": "Two tangents from P with radius 5 cm and OP = 15 cm. Find the tangent length.",
-       "a": "Tangent length = √(15² − 5²) = √200 = 14.14 cm."
+       "a": [
+        "Tangent length = √(15² − 5²)",
+        "= √200",
+        "= 14.14 cm"
+       ]
       }
      ]
     },
@@ -4345,7 +4572,10 @@
      "qs": [
       {
        "q": "One angle of a cyclic quadrilateral is 72°. Find the opposite angle.",
-       "a": "Opposite angle = 180° − 72° = 108°."
+       "a": [
+        "Opposite angle = 180° − 72°",
+        "= 108°"
+       ]
       }
      ]
     },
@@ -4845,7 +5075,11 @@
      "qs": [
       {
        "q": "A box measures 12 cm × 7 cm. Work out the area of its plan.",
-       "a": "Plan area = length × width = 12 × 7 = 84 cm²."
+       "a": [
+        "Plan area = length × width",
+        "= 12 × 7",
+        "= 84 cm²"
+       ]
       }
      ]
     },
@@ -5056,7 +5290,8 @@
       "steps": [
        "A cube has 6 faces, 12 edges and 8 vertices",
        "Total edge length = 12 × side",
-       "= 12 × 5 = 60 cm",
+       "= 12 × 5",
+       "= 60 cm",
        "Answer: 6 faces, 12 edges, 8 vertices; total edge length 60 cm"
       ],
       "a": "6 faces, 12 edges, 8 vertices; total edge length 60 cm"
@@ -5078,7 +5313,11 @@
      "qs": [
       {
        "q": "A cube with edges of 9 cm. Work out the total length of all its edges.",
-       "a": "A cube has 12 equal edges. Total = 12 × 9 = 108 cm."
+       "a": [
+        "A cube has 12 equal edges",
+        "Total = 12 × 9",
+        "= 108 cm"
+       ]
       }
      ]
     },
@@ -5125,7 +5364,12 @@
      "qs": [
       {
        "q": "A cylinder of radius 4 cm. Work out the area of its plan.",
-       "a": "The plan is a circle. Area = πr² = π × 4² = 50.27 cm²."
+       "a": [
+        "The plan is a circle",
+        "Area = πr²",
+        "= π × 4²",
+        "= 50.27 cm²"
+       ]
       }
      ]
     },
@@ -5788,7 +6032,9 @@
       "steps": [
        "First condition: a circle of radius 3 cm centred at A",
        "Second condition: a circle of radius 4 cm centred at B",
-       "3 + 4 = 7 cm, and AB = 8 cm. Since 7 < 8 the circles do not meet",
+       "3 + 4 = 7 cm",
+       "and AB = 8 cm",
+       "Since 7 < 8 the circles do not meet",
        "Answer: no points"
       ],
       "a": "No points"
@@ -5953,7 +6199,10 @@
      "qs": [
       {
        "q": "An angle of 64° is bisected. What is each angle?",
-       "a": "Each angle = 64° ÷ 2 = 32°."
+       "a": [
+        "Each angle = 64° ÷ 2",
+        "= 32°"
+       ]
       }
      ]
     },
@@ -6406,7 +6655,11 @@
      "qs": [
       {
        "q": "Find the gradient of the line through (2, 3) and (6, 11).",
-       "a": "m = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2."
+       "a": [
+        "m = (11 − 3) ÷ (6 − 2)",
+        "= 8 ÷ 4",
+        "= 2"
+       ]
       }
      ]
     },
@@ -6431,7 +6684,8 @@
       "steps": [
        "Compare with y = mx + c",
        "m is the coefficient of x, c is the constant",
-       "m = 3 and c = 5",
+       "m = 3",
+       "c = 5",
        "Answer: gradient 3, y-intercept 5"
       ],
       "a": "Gradient 3, y-intercept 5"
@@ -6453,7 +6707,12 @@
      "qs": [
       {
        "q": "State the gradient and the y-intercept of y = 2x − 7.",
-       "a": "In y = mx + c, m = 2 and c = −7. So the gradient is 2 and the y-intercept is −7."
+       "a": [
+        "In y = mx + c",
+        "m = 2",
+        "c = −7",
+        "So the gradient is 2 and the y-intercept is −7"
+       ]
       }
      ]
     },
@@ -6522,7 +6781,8 @@
       "q": "Find the y-intercept of the line y = 3x + 5.",
       "steps": [
        "The y-intercept happens when x = 0",
-       "Substitute x = 0: y = 3(0) + 5",
+       "Substitute x = 0",
+       "y = 3(0) + 5",
        "y = 5",
        "Answer: 5"
       ],
@@ -6545,7 +6805,12 @@
      "qs": [
       {
        "q": "Find the y-intercept of the line y = 2x − 7.",
-       "a": "Substitute x = 0: y = 2(0) − 7 = −7. So the y-intercept is −7."
+       "a": [
+        "Substitute x = 0",
+        "y = 2(0) − 7",
+        "= −7",
+        "So the y-intercept is −7"
+       ]
       }
      ]
     },
@@ -6591,7 +6856,11 @@
      "qs": [
       {
        "q": "Find the equation of the line parallel to y = 5x − 3 through (0, 1).",
-       "a": "Parallel, so m = 5. The point (0, 1) gives c = 1. The equation is y = 5x − 1."
+       "a": [
+        "Parallel, so m = 5",
+        "The point (0, 1) gives c = 1",
+        "The equation is y = 5x − 1"
+       ]
       }
      ]
     },
@@ -6638,7 +6907,11 @@
      "qs": [
       {
        "q": "Find the gradient of the line perpendicular to a line with gradient 4.",
-       "a": "m₂ = −1 ÷ 4 = -0.25. Check: 4 × -0.25 = −1."
+       "a": [
+        "m₂ = −1 ÷ 4",
+        "= -0.25",
+        "Check: 4 × -0.25 = −1"
+       ]
       }
      ]
     },
@@ -6661,9 +6934,11 @@
      "ex": {
       "q": "Find the equation of the straight line through (1, 2) and (3, 8).",
       "steps": [
-       "Find the gradient: m = (8 − 2) ÷ (3 − 1) = 3",
+       "Find the gradient: m = (8 − 2) ÷ (3 − 1)",
+       "= 3",
        "Use one point, say (1, 2): 2 = 3(1) + c",
-       "c = 2 − 3 = -1",
+       "c = 2 − 3",
+       "= -1",
        "Equation: y = 3x − 1",
        "Answer: y = 3x − 1"
       ],
@@ -6686,7 +6961,13 @@
      "qs": [
       {
        "q": "Find the equation of the line through (2, 1) and (5, 13).",
-       "a": "m = (13 − 1) ÷ (5 − 2) = 4. Substitute (2, 1): 1 = 4(2) + c, so c = -7. The equation is y = 4x − 7."
+       "a": [
+        "m = (13 − 1) ÷ (5 − 2)",
+        "= 4",
+        "Substitute (2, 1): 1 = 4(2) + c",
+        "so c = -7",
+        "The equation is y = 4x − 7"
+       ]
       }
      ]
     },
@@ -6711,7 +6992,8 @@
       "steps": [
        "Use y = mx + c with m = 2",
        "Substitute (3, 7): 7 = 2(3) + c",
-       "c = 7 − 6 = 1",
+       "c = 7 − 6",
+       "= 1",
        "Equation: y = 2x + 1",
        "Answer: y = 2x + 1"
       ],
@@ -6734,7 +7016,12 @@
      "qs": [
       {
        "q": "Find the equation of the line with gradient 3 through (4, 5).",
-       "a": "y = mx + c with m = 3. Substitute (4, 5): 5 = 3(4) + c, so c = -7. The equation is y = 3x − 7."
+       "a": [
+        "y = mx + c with m = 3",
+        "Substitute (4, 5): 5 = 3(4) + c",
+        "so c = -7",
+        "The equation is y = 3x − 7"
+       ]
       }
      ]
     },
@@ -6761,7 +7048,8 @@
        "Set the two equations equal: 2x + 1 = -1x + 7",
        "Collect the x terms: (2 − -1)x = 7 − 1",
        "x = 2",
-       "y = 2(2) + 1 = 5",
+       "y = 2(2) + 1",
+       "= 5",
        "Answer: (2, 5)"
       ],
       "a": "(2, 5)"
@@ -6783,7 +7071,13 @@
      "qs": [
       {
        "q": "Find the point of intersection of y = 3x − 2 and y = -1x + 6.",
-       "a": "Set them equal: 3x + -2 = -1x + 6, so x = 2. Then y = 3(2) + -2 = 4. The point is (2, 4)."
+       "a": [
+        "Set them equal: 3x + -2 = -1x + 6",
+        "so x = 2",
+        "Then y = 3(2) + -2",
+        "= 4",
+        "The point is (2, 4)"
+       ]
       }
      ]
     },
@@ -6856,7 +7150,8 @@
       "q": "What is the gradient of a horizontal line and of a vertical line?",
       "steps": [
        "A horizontal line does not rise or fall, so the change in y = 0",
-       "m = 0 ÷ change in x = 0",
+       "m = 0 ÷ change in x",
+       "= 0",
        "A vertical line has no change in x, so the divisor is 0",
        "Answer: horizontal m = 0, vertical m is undefined"
       ],
@@ -6879,7 +7174,11 @@
      "qs": [
       {
        "q": "The line y = 4 is horizontal. What is its gradient and why?",
-       "a": "Its gradient is 0, because y does not change as x changes, so the change in y = 0 and m = 0 ÷ change in x = 0."
+       "a": [
+        "Its gradient is 0, because y does not change as x changes",
+        "so the change in y = 0",
+        "and m = 0 ÷ change in x = 0"
+       ]
       }
      ]
     },
