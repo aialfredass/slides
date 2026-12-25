@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#16222b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Slides">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -366,7 +373,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='121';
+window.SLIDES_BUILD='122';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -647,9 +654,21 @@ window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) windo
 <script src="diagram.js?v=20"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=118">
+<script src="app.js?v=122">
 (function(){try{fetch("build.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){t=(t||"").trim();
 if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){location.replace(location.pathname+"?b="+encodeURIComponent(t)+location.hash);}}).catch(function(){});}catch(e){}})();
+</script>
+
+<style>#installhint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;background:rgba(10,16,20,.72);color:#fff;font:500 12px/1.35 -apple-system,system-ui,sans-serif;padding:9px 14px;border-radius:999px;max-width:88vw;text-align:center;pointer-events:none;backdrop-filter:blur(6px)}</style>
+<div id="installhint" hidden>Tap Share &rarr; Add to Home Screen to keep this as an app</div>
+<script>
+(function(){
+  var standalone = (window.navigator.standalone === true) || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  var el = document.getElementById("installhint");
+  function sync(){ if(!el) return; el.hidden = standalone || !!(location.hash && location.hash !== "#/" && location.hash !== "#"); }
+  sync(); window.addEventListener("hashchange", sync);
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=122").catch(function(){}); }
+})();
 </script>
 </body>
 </html>
