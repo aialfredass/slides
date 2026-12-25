@@ -328,15 +328,27 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 .qt{display:block;max-width:44em;margin:0 auto;text-align:left}
 @media (max-aspect-ratio:1/1){.lq{display:block;max-width:30em;margin:0 auto;text-align:left}}
 
-/* slide question card: question, steps and answer inside one white card */
-.slide .lead .qrow{background:#fff;border-radius:1.8cqw;padding:1.7cqw 2.1cqw;margin:0 0 1.2cqw;color:#251f21;display:block}
-.slide .lead .qrow .q{color:#251f21;display:block;font-weight:600}
-.slide .lead .qrow .rev{margin:.9cqw .8cqw 0 0}
-.slide .lead .qrow .pa{display:block;margin-top:.9cqw;color:#251f21;background:#f3eeea;padding:.9cqw 1.2cqw;border-radius:.8cqw}
-.slide .lead > .q{background:#fff;border-radius:1.8cqw 1.8cqw 0 0;padding:1.8cqw 2.1cqw .8cqw;margin:0;color:#251f21}
-.slide .lead > .rules{background:#fff;margin:0;padding:0 2.1cqw .8cqw 4.6cqw;color:#251f21}
-.slide .lead > .ans{background:#fff;border-radius:0 0 1.8cqw 1.8cqw;padding:.6cqw 2.1cqw 1.8cqw;margin:0;color:#251f21}
-.slide .lead > .ans span{color:#6f686b}
+/* ===== slide layout rebuild: one column, one card (four-slide cycle first) ===== */
+.slide{display:flex;flex-direction:column;justify-content:center;gap:2.6cqw;padding:4cqw 5.5cqw 2cqw}
+.slide .body{flex:0 1 auto;min-height:0;margin:0;display:block}
+.slide .body .text,.slide .body.single .text{max-width:100%;width:100%;margin:0 auto;display:flex;flex-direction:column;align-items:stretch;text-align:left}
+.slide .lead{width:100%;display:flex;flex-direction:column;gap:2.2cqw;align-items:stretch;text-align:left}
+.slide .lead h2{text-align:left;font-size:8.2cqw;line-height:1.06}
+.slide .lead .teach{text-align:left;font-size:4.2cqw;line-height:1.45}
+.slide .lead .rules{text-align:left}
+/* the card: question, steps, answer share one white block */
+.slide .lead:has(> .q) > .q{background:#fff;color:#251f21;border-radius:2cqw 2cqw 0 0;margin:0;padding:2.6cqw 2.8cqw 1.2cqw;font-size:4.6cqw;font-weight:600;line-height:1.4}
+.slide .lead:has(> .q) > .rules{background:#fff;color:#251f21;margin:0;padding:0 2.8cqw 1.4cqw 6cqw;font-size:4.1cqw;line-height:1.5}
+.slide .lead:has(> .q) > .ans{background:#fff;color:#251f21;border-radius:0 0 2cqw 2cqw;margin:0;padding:1.2cqw 2.8cqw 2.8cqw;font-size:4.8cqw;font-weight:700;line-height:1.4}
+.slide .lead:has(> .q) > .ans span{display:block;font-size:2.2cqw;letter-spacing:.14em;text-transform:uppercase;color:#7a7175;margin:0 0 .7cqw;font-weight:700}
+/* quiz cards: S3 question alone, S4 question + reveal + answer inside the same card */
+.slide .lead > .qrow{background:#fff;color:#251f21;border-radius:2cqw;margin:0;padding:2.6cqw 2.8cqw;display:flex;flex-direction:column;align-items:flex-start;gap:1.6cqw;font-size:4.6cqw;line-height:1.4}
+.slide .lead > .qrow .q{color:#251f21;font-size:4.6cqw;line-height:1.4;font-weight:600}
+.slide .lead > .qrow:not(:has(.rev)) .q{font-size:5.2cqw;line-height:1.38}
+.slide .lead > .qrow .rev{align-self:flex-start;font-size:3.1cqw;font-weight:700;background:#251f21;color:#fff;padding:1.4cqw 2.8cqw;border:0;border-radius:999px;margin:0;letter-spacing:.02em}
+.slide .lead > .qrow .pa{display:block;width:100%;box-sizing:border-box;color:#251f21;background:#f4efec;padding:1.8cqw 2.2cqw;border-radius:1.2cqw;font-size:4.6cqw;font-weight:700;line-height:1.45;margin:0}
+.slide .lead > .qrow .pa[hidden]{display:none}
+.slide .bar{flex:0 0 auto;margin-top:2.2cqw}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap">
