@@ -591,6 +591,8 @@
     return out;
   }
   var latAns = {};
+  try { var _ans = localStorage.getItem('kssm-ans'); if (_ans) latAns = JSON.parse(_ans) || {}; } catch(e){ latAns = {}; }
+  function ansSave(){ try { localStorage.setItem('kssm-ans', JSON.stringify(latAns)); } catch(e){} }
   // Kept across question navigation so a paper only has to be built once.
   var pdfState = { blob: null, url: null, file: null, name: '', key: '', pages: 0, busy: false };
 
@@ -879,7 +881,7 @@
       [].forEach.call(opts, function(b){
         b.onclick = function(){
           var j = parseInt(b.getAttribute('data-j'), 10);
-          latAns[ansKey] = {j: j};
+          latAns[ansKey] = {j: j}; ansSave();
           [].forEach.call(opts, function(x){ x.classList.remove('ok', 'bad'); });
           b.classList.add(j === it.answer ? 'ok' : 'bad');
           if (j !== it.answer) opts[it.answer].classList.add('ok');
@@ -894,7 +896,7 @@
       wirePad(pad, ansKey);
       if (sm) sm.onclick = function(){ go(1); };
     } else if (ta && sm) {
-      var done = function(){ if (ta.value.trim()) { latAns[ansKey] = {text: ta.value.trim()}; go(1); } };
+      var done = function(){ if (ta.value.trim()) { latAns[ansKey] = {text: ta.value.trim()}; ansSave(); go(1); } };
       sm.onclick = done;
       ta.onkeydown = function(e){ if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); done(); } };
     }
