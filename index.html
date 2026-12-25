@@ -335,7 +335,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='116';
+window.SLIDES_BUILD='117';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -586,31 +586,36 @@ var FILES=[
 ["s6","s6-sej-zh-latihan-b.js","latihan"],
 ["s6","s6-sej-zh-latihan-c.js","latihan"]
 ];
-window.__dataReady=Promise.all(FILES.map(function(p){
-  return fetch(p[1],{cache:"no-store"}).then(function(r){ return r.ok?r.text():null; })
-    .then(function(t){
-      if(!t) return null;
-      try { var o=(new Function("return ("+t.replace(/,\s*$/,"")+")"))(); o.__form=p[0]; o.__mode=p[2]||'slides'; return o; }
-      catch(e){ console.warn("bad subject file",p[1],e); return null; }
-    });
-})).then(function(list){
-  list.filter(Boolean).forEach(function(o){
-    var fid=o.__form, md=o.__mode||'slides'; delete o.__form; delete o.__mode;
-    var f=null;
-    window.SLIDES.boards.forEach(function(b){ b.forms.forEach(function(x){ if(x.id===fid) f=x; }); });
-    if(f){ if(md==='latihan'){ if(!f.latihan) f.latihan=[];
-        var ex=null; f.latihan.forEach(function(x){ if(x.id===o.id) ex=x; });
-        if(ex && ex.chapters && o.chapters){ ex.chapters = ex.chapters.concat(o.chapters); }
-        else f.latihan.push(o);
-      } else f.subjects.push(o); }
-  });
-  window.dispatchEvent(new Event('slidesready'));
-  return window.SLIDES;
-});
+window.__STATS={"boards":{"kssm":{"n":7,"ch":73,"chModes":214,"lt":8410},"kssr":{"n":7,"ch":86,"chModes":478,"lt":13862}}};
+window.__loadedFiles={};window.__loadingForm={};
+function __mergeSubjects(list){ list.filter(Boolean).forEach(function(o){ var fid=o.__form, md=o.__mode||"slides"; delete o.__form; delete o.__mode; var f=null;
+  window.SLIDES.boards.forEach(function(b){ b.forms.forEach(function(x){ if(x.id===fid) f=x; }); });
+  if(f){ if(md==="latihan"){ if(!f.latihan) f.latihan=[];
+      var ex=null; f.latihan.forEach(function(x){ if(x.id===o.id) ex=x; });
+      if(ex && ex.chapters && o.chapters){ ex.chapters = ex.chapters.concat(o.chapters); }
+      else f.latihan.push(o);
+    } else f.subjects.push(o); } }); }
+window.__loadForm=function(fid){ if(!fid) return Promise.resolve();
+  if(window.__loadingForm[fid]) return window.__loadingForm[fid];
+  var entries=FILES.filter(function(p){ return p[0]===fid && !window.__loadedFiles[p[1]]; });
+  if(!entries.length) return Promise.resolve();
+  entries.forEach(function(p){ window.__loadedFiles[p[1]]=1; });
+  window.__loadingForm[fid]=Promise.all(entries.map(function(p){
+    return fetch(p[1],{cache:"default"}).then(function(r){ return r.ok?r.text():null; })
+      .then(function(t){ if(!t) return null;
+        try { var o=(new Function("return ("+t.replace(/,\s*$/,"")+")"))(); o.__form=p[0]; o.__mode=p[2]||"slides"; return o; }
+        catch(e){ console.warn("bad subject file",p[1],e); return null; } });
+  })).then(function(list){ __mergeSubjects(list); delete window.__loadingForm[fid];
+    window.dispatchEvent(new Event("slidesready")); return window.SLIDES; });
+  return window.__loadingForm[fid]; };
+function __hashForm(){ var p=(location.hash||"").replace(/^#\/?/,"").split("/").filter(Boolean); if(!p.length) return null; var q=p.slice(1); if(q[0]==="slides"||q[0]==="latihan") q=q.slice(1); if(q[0]) return q[0];
+  var bid=p[0], out=null; (window.SLIDES.boards||[]).forEach(function(b){ if(b.id===bid && b.forms && b.forms.length) out=b.forms[0].id; }); return out; }
+window.__dataReady=(function(){ var f=__hashForm(); if(!f){ window.dispatchEvent(new Event("slidesready")); return Promise.resolve(window.SLIDES); } return window.__loadForm(f); })();
+window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) window.__loadForm(f); else window.dispatchEvent(new Event("slidesready")); });
 </script>
 <script src="diagram.js?v=19"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=116"></script>
+<script src="app.js?v=117"></script>
 </body>
 </html>
