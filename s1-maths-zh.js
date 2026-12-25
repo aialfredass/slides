@@ -32,7 +32,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "桌上左边有 5 颗糖，右边有 3 颗糖。哪一边多？",
             "steps": [
@@ -46,7 +46,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "篮子里有 4 个苹果，盘子里有 6 个苹果。哪一边少？",
@@ -56,7 +56,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "篮子里有 4 个苹果，盘子里有 6 个苹果。哪一边少？",
@@ -75,7 +75,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "有 3 个小朋友，4 块饼干。一人一块，够分吗？还剩几块？",
             "steps": [
@@ -89,7 +89,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "有 5 个盘子，4 个杯子。一个盘子放一个杯子，够放吗？",
@@ -99,7 +99,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "有 5 个盘子，4 个杯子。一个盘子放一个杯子，够放吗？",
@@ -118,7 +118,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "数一数：0、1、2、3、4、5，一共有几个数？",
             "steps": [
@@ -131,7 +131,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "3 后面一个数是几？",
@@ -141,7 +141,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "3 后面一个数是几？",
@@ -160,7 +160,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "7 后面一个数是几？",
             "steps": [
@@ -173,7 +173,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "9 前面一个数是几？",
@@ -183,7 +183,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "9 前面一个数是几？",
@@ -202,7 +202,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "4 和 6 合成几？",
             "steps": [
@@ -215,7 +215,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "3 和 7 合成几？",
@@ -225,7 +225,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "3 和 7 合成几？",
@@ -244,7 +244,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "12 里面有几个十和几个一？",
             "steps": [
@@ -257,7 +257,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "15 里面有几个十和几个一？",
@@ -267,7 +267,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "15 里面有几个十和几个一？",
@@ -286,7 +286,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "十个十个数：10、20、30，接下来是几？",
             "steps": [
@@ -299,7 +299,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "十个十个数：40、50、60，接下来是几？",
@@ -309,7 +309,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "十个十个数：40、50、60，接下来是几？",
@@ -328,7 +328,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "35 的十位是几？表示多少？",
             "steps": [
@@ -341,7 +341,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "47 的十位和个位各是几？",
@@ -351,7 +351,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "47 的十位和个位各是几？",
@@ -370,7 +370,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "12 和 9，哪个大？",
             "steps": [
@@ -383,7 +383,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "35 和 53，哪个大？",
@@ -393,7 +393,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "35 和 53，哪个大？",
@@ -412,7 +412,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把 3、6、9 从小到大排。",
             "steps": [
@@ -426,7 +426,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把 12、5、8 从小到大排。",
@@ -436,7 +436,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把 12、5、8 从小到大排。",
@@ -455,7 +455,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把 4、8、12 从大到小排。",
             "steps": [
@@ -469,7 +469,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把 20、16、9 从大到小排。",
@@ -479,7 +479,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把 20、16、9 从大到小排。",
@@ -498,7 +498,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "两个两个数：2、4、6，接下来是几？",
             "steps": [
@@ -511,7 +511,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "两个两个数：8、10、12，接下来是几？",
@@ -521,7 +521,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "两个两个数：8、10、12，接下来是几？",
@@ -540,7 +540,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "五个五个数：5、10、15，接下来是几？",
             "steps": [
@@ -553,7 +553,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "五个五个数：20、25、30，接下来是几？",
@@ -563,7 +563,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "五个五个数：20、25、30，接下来是几？",
@@ -582,7 +582,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "1、3、5、7，每次加几？",
             "steps": [
@@ -596,7 +596,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "10、8、6、4，每次减几？",
@@ -606,7 +606,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "10、8、6、4，每次减几？",
@@ -625,7 +625,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一小堆有 5 颗珠子，一共有 3 小堆。大约有多少颗？",
             "steps": [
@@ -639,7 +639,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一小堆有 10 颗糖，一共有 2 小堆。大约有多少颗？",
@@ -649,7 +649,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一小堆有 10 颗糖，一共有 2 小堆。大约有多少颗？",
@@ -668,7 +668,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "23 接近哪个十？",
             "steps": [
@@ -681,7 +681,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "28 接近哪个十？",
@@ -691,7 +691,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "28 接近哪个十？",
@@ -710,7 +710,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "生活里哪里可以看到数目？",
             "steps": [
@@ -724,7 +724,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "课本的页数有什么用？",
@@ -734,7 +734,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "课本的页数有什么用？",
@@ -753,7 +753,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "小明有 7 颗弹珠，又得到 5 颗。现在一共有几颗？",
             "steps": [
@@ -767,7 +767,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "小华有 9 张贴纸，送给同学 4 张。还剩几张？",
@@ -777,7 +777,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "小华有 9 张贴纸，送给同学 4 张。还剩几张？",
@@ -850,7 +850,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "有 3 个苹果，再来 2 个，合起来几个？",
             "steps": [
@@ -864,7 +864,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "有 4 个橘子，再来 3 个，合起来几个？",
@@ -874,7 +874,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "有 4 个橘子，再来 3 个，合起来几个？",
@@ -893,7 +893,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "有 5 个苹果，拿走 2 个，还剩几个？",
             "steps": [
@@ -907,7 +907,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "有 9 颗糖，拿走 4 颗，还剩几颗？",
@@ -917,7 +917,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "有 9 颗糖，拿走 4 颗，还剩几颗？",
@@ -936,7 +936,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算式 3 + 2 = 5 里，加号是哪一个？",
             "steps": [
@@ -950,7 +950,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算式 7 - 4 = 3 里，哪个是减号？",
@@ -960,7 +960,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算式 7 - 4 = 3 里，哪个是减号？",
@@ -979,7 +979,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "有 3 个苹果，再来 2 个。写出算式。",
             "steps": [
@@ -993,7 +993,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "有 6 颗糖，吃掉 2 颗。写出算式。",
@@ -1003,7 +1003,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "有 6 颗糖，吃掉 2 颗。写出算式。",
@@ -1022,7 +1022,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "“一共”是用加法还是减法？",
             "steps": [
@@ -1035,7 +1035,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "“剩下”是用加法还是减法？",
@@ -1045,7 +1045,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "“剩下”是用加法还是减法？",
@@ -1064,7 +1064,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 8 + 5。",
             "steps": [
@@ -1077,7 +1077,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 9 + 4。",
@@ -1087,7 +1087,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 9 + 4。",
@@ -1106,7 +1106,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 13 - 5。",
             "steps": [
@@ -1119,7 +1119,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 15 - 7。",
@@ -1129,7 +1129,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 15 - 7。",
@@ -1148,7 +1148,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 23 + 4。",
             "steps": [
@@ -1161,7 +1161,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 42 + 5。",
@@ -1171,7 +1171,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 42 + 5。",
@@ -1190,7 +1190,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 28 + 5。",
             "steps": [
@@ -1204,7 +1204,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 36 + 7。",
@@ -1214,7 +1214,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 36 + 7。",
@@ -1233,7 +1233,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 46 - 3。",
             "steps": [
@@ -1246,7 +1246,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 58 - 6。",
@@ -1256,7 +1256,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 58 - 6。",
@@ -1275,7 +1275,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 42 - 7。",
             "steps": [
@@ -1289,7 +1289,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 63 - 8。",
@@ -1299,7 +1299,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 63 - 8。",
@@ -1318,7 +1318,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "3 + 4 和 4 + 3，答案一样吗？",
             "steps": [
@@ -1331,7 +1331,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "5 + 6 和 6 + 5，答案一样吗？",
@@ -1341,7 +1341,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "5 + 6 和 6 + 5，答案一样吗？",
@@ -1360,7 +1360,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "6 + 4 = 10，那么 10 - 4 等于几？",
             "steps": [
@@ -1373,7 +1373,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "7 + 5 = 12，那么 12 - 5 等于几？",
@@ -1383,7 +1383,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "7 + 5 = 12，那么 12 - 5 等于几？",
@@ -1402,7 +1402,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "算 2 + 3 + 4。",
             "steps": [
@@ -1415,7 +1415,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "算 3 + 4 + 5。",
@@ -1425,7 +1425,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "算 3 + 4 + 5。",
@@ -1444,7 +1444,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "2 + 2 + 2 等于几？",
             "steps": [
@@ -1458,7 +1458,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "3 + 3 + 3 等于几？",
@@ -1468,7 +1468,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "3 + 3 + 3 等于几？",
@@ -1487,7 +1487,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "10 - 2 - 2 等于几？",
             "steps": [
@@ -1500,7 +1500,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "12 - 3 - 3 等于几？",
@@ -1510,7 +1510,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "12 - 3 - 3 等于几？",
@@ -1529,7 +1529,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "看算式 7 - 3 = 4，编一个故事。",
             "steps": [
@@ -1542,7 +1542,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "看算式 5 + 3 = 8，编一个故事。",
@@ -1552,7 +1552,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "看算式 5 + 3 = 8，编一个故事。",
@@ -1571,7 +1571,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "小明有 8 颗弹珠，姐姐给他 6 颗。一共有几颗？",
             "steps": [
@@ -1585,7 +1585,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "小丽有 15 张贴纸，用了 7 张。还剩几张？",
@@ -1595,7 +1595,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "小丽有 15 张贴纸，用了 7 张。还剩几张？",
@@ -1668,7 +1668,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个蛋糕切成几块以后，一块是什么？",
             "steps": [
@@ -1681,7 +1681,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把三块蛋糕合起来，又变成什么？",
@@ -1691,7 +1691,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把三块蛋糕合起来，又变成什么？",
@@ -1710,7 +1710,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把蛋糕切成两份，要怎样切才是分数？",
             "steps": [
@@ -1723,7 +1723,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把纸剪成两份，一份大一份小，可以说二分之一吗？",
@@ -1733,7 +1733,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把纸剪成两份，一份大一份小，可以说二分之一吗？",
@@ -1752,7 +1752,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把一个东西分成两份，取一份，是几分之几？",
             "steps": [
@@ -1765,7 +1765,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把一个苹果分成两份，两份一样大。取一份是几分之几？",
@@ -1775,7 +1775,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把一个苹果分成两份，两份一样大。取一份是几分之几？",
@@ -1794,7 +1794,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "二分之一是怎么读的？",
             "steps": [
@@ -1807,7 +1807,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把一块比萨分成四份，取一份，怎样读？",
@@ -1817,7 +1817,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把一块比萨分成四份，取一份，怎样读？",
@@ -1836,7 +1836,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一杯水喝了一半，还剩几分之几？",
             "steps": [
@@ -1849,7 +1849,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一张纸对折剪开，一份是整张纸的几分之几？",
@@ -1859,7 +1859,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一张纸对折剪开，一份是整张纸的几分之几？",
@@ -1878,7 +1878,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把一个东西分成四份，取一份，是几分之几？",
             "steps": [
@@ -1891,7 +1891,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个蛋糕分成四份一样大，取一份是几分之几？",
@@ -1901,7 +1901,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个蛋糕分成四份一样大，取一份是几分之几？",
@@ -1920,7 +1920,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一张纸折成四份一样大，一份是几分之几？",
             "steps": [
@@ -1933,7 +1933,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一块比萨分成四份一样大，吃了其中一份，吃了多少？",
@@ -1943,7 +1943,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一块比萨分成四份一样大，吃了其中一份，吃了多少？",
@@ -1962,7 +1962,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把东西分成四份，取两份，是几分之几？",
             "steps": [
@@ -1975,7 +1975,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个橙子分成四份，取两份，是几分之几？",
@@ -1985,7 +1985,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个橙子分成四份，取两份，是几分之几？",
@@ -2004,7 +2004,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把东西分成四份，取三份，是几分之几？",
             "steps": [
@@ -2017,7 +2017,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个蛋糕分成四份，吃了三份，吃了几分之几？",
@@ -2027,7 +2027,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个蛋糕分成四份，吃了三份，吃了几分之几？",
@@ -2046,7 +2046,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个圆分成四份，涂了三份。分数是多少？",
             "steps": [
@@ -2059,7 +2059,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个长方形分成两份，涂了一份。分数是多少？",
@@ -2069,7 +2069,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个长方形分成两份，涂了一份。分数是多少？",
@@ -2088,7 +2088,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "要涂出二分之一，图要怎样分？",
             "steps": [
@@ -2101,7 +2101,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一张纸要涂出二分之一，要涂几份？",
@@ -2111,7 +2111,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一张纸要涂出二分之一，要涂几份？",
@@ -2130,7 +2130,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "要涂出四分之一，图要怎样分？",
             "steps": [
@@ -2143,7 +2143,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个圆要涂出四分之一，要涂几份？",
@@ -2153,7 +2153,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个圆要涂出四分之一，要涂几份？",
@@ -2172,7 +2172,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "同样一张纸，二分之一和四分之一，哪个大？",
             "steps": [
@@ -2186,7 +2186,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "同样一个蛋糕，二分之一和四分之一，哪个小？",
@@ -2196,7 +2196,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "同样一个蛋糕，二分之一和四分之一，哪个小？",
@@ -2215,7 +2215,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把纸对折一次，打开看见几份？",
             "steps": [
@@ -2228,7 +2228,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把纸对折两次，打开看见几份？",
@@ -2238,7 +2238,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把纸对折两次，打开看见几份？",
@@ -2257,7 +2257,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "生活里什么时候会用到分数？",
             "steps": [
@@ -2271,7 +2271,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "四个人分一个比萨，每人一样多，每人吃几分之几？",
@@ -2281,7 +2281,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "四个人分一个比萨，每人一样多，每人吃几分之几？",
@@ -2300,7 +2300,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "妈妈把蛋糕切成四份，弟弟吃了两份。弟弟吃了多少？",
             "steps": [
@@ -2313,7 +2313,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "妈妈把蛋糕切成四份，姐姐吃了三份。姐姐吃了多少？",
@@ -2323,7 +2323,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "妈妈把蛋糕切成四份，姐姐吃了三份。姐姐吃了多少？",
@@ -2396,7 +2396,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "马来西亚的硬币有哪几种？",
             "steps": [
@@ -2410,7 +2410,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "四个 5 仙硬币一共多少仙？",
@@ -2420,7 +2420,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "四个 5 仙硬币一共多少仙？",
@@ -2439,7 +2439,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "马来西亚的纸币有哪几种？",
             "steps": [
@@ -2453,7 +2453,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "两张 5 令吉一共多少令吉？",
@@ -2463,7 +2463,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "两张 5 令吉一共多少令吉？",
@@ -2482,7 +2482,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "看到 20 仙，要知道什么？",
             "steps": [
@@ -2495,7 +2495,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "看到 5 令吉，要看哪两样东西？",
@@ -2505,7 +2505,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "看到 5 令吉，要看哪两样东西？",
@@ -2524,7 +2524,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个 10 仙和一个 20 仙，一共多少仙？",
             "steps": [
@@ -2537,7 +2537,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个 20 仙和一个 50 仙，一共多少仙？",
@@ -2547,7 +2547,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个 20 仙和一个 50 仙，一共多少仙？",
@@ -2566,7 +2566,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "两个 20 仙和一个 10 仙，一共多少仙？",
             "steps": [
@@ -2579,7 +2579,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "三个 10 仙，一共多少仙？",
@@ -2589,7 +2589,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "三个 10 仙，一共多少仙？",
@@ -2608,7 +2608,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个 50 仙可以换几个 10 仙？",
             "steps": [
@@ -2621,7 +2621,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "1 令吉可以换几个 10 仙？",
@@ -2631,7 +2631,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "1 令吉可以换几个 10 仙？",
@@ -2650,7 +2650,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "50 仙和 20 仙，哪个多？",
             "steps": [
@@ -2663,7 +2663,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "5 令吉和 10 令吉，哪个多？",
@@ -2673,7 +2673,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "5 令吉和 10 令吉，哪个多？",
@@ -2692,7 +2692,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "钱从哪里来？",
             "steps": [
@@ -2706,7 +2706,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么说钱是工作换来的？",
@@ -2716,7 +2716,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么说钱是工作换来的？",
@@ -2735,7 +2735,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "怎样记录自己的钱？",
             "steps": [
@@ -2748,7 +2748,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "记录钱有什么好处？",
@@ -2758,7 +2758,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "记录钱有什么好处？",
@@ -2777,7 +2777,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "为什么要把钱存起来？",
             "steps": [
@@ -2791,7 +2791,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "每天存 1 令吉，5 天一共存多少？",
@@ -2801,7 +2801,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "每天存 1 令吉，5 天一共存多少？",
@@ -2820,7 +2820,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "买 2 令吉的面包和 3 令吉的牛奶，一共多少令吉？",
             "steps": [
@@ -2834,7 +2834,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "买 50 仙的橡皮和 20 仙的铅笔，一共多少仙？",
@@ -2844,7 +2844,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "买 50 仙的橡皮和 20 仙的铅笔，一共多少仙？",
@@ -2863,7 +2863,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "有 10 令吉，用了 3 令吉，还剩多少？",
             "steps": [
@@ -2877,7 +2877,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "有 50 仙，用了 20 仙，还剩多少仙？",
@@ -2887,7 +2887,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "有 50 仙，用了 20 仙，还剩多少仙？",
@@ -2906,7 +2906,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "东西 6 令吉，付 10 令吉，找回多少？",
             "steps": [
@@ -2920,7 +2920,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "东西 70 仙，付 1 令吉，找回多少仙？",
@@ -2930,7 +2930,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "东西 70 仙，付 1 令吉，找回多少仙？",
@@ -2949,7 +2949,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "买东西之前要做什么？",
             "steps": [
@@ -2963,7 +2963,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "两支笔一支 2 令吉，一支 3 令吉。哪一支便宜？",
@@ -2973,7 +2973,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "两支笔一支 2 令吉，一支 3 令吉。哪一支便宜？",
@@ -2992,7 +2992,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用钱要怎样小心？",
             "steps": [
@@ -3005,7 +3005,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么不能随便跟同学借钱？",
@@ -3015,7 +3015,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么不能随便跟同学借钱？",
@@ -3034,7 +3034,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "买 2 令吉的笔和 3 令吉的书，付 10 令吉，找回多少？",
             "steps": [
@@ -3048,7 +3048,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "买 30 仙的橡皮和 20 仙的尺，付 1 令吉，找回多少？",
@@ -3058,7 +3058,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "买 30 仙的橡皮和 20 仙的尺，付 1 令吉，找回多少？",
@@ -3131,7 +3131,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一天分成哪四个时段？",
             "steps": [
@@ -3145,7 +3145,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "太阳下山以后是什么时段？",
@@ -3155,7 +3155,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "太阳下山以后是什么时段？",
@@ -3174,7 +3174,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "早上起床以后做什么？",
             "steps": [
@@ -3188,7 +3188,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么要吃早餐？",
@@ -3198,7 +3198,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么要吃早餐？",
@@ -3217,7 +3217,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "钟面上有什么？",
             "steps": [
@@ -3230,7 +3230,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "钟面上一共有几个数字？",
@@ -3240,7 +3240,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "钟面上一共有几个数字？",
@@ -3259,7 +3259,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针和分针有什么不一样？",
             "steps": [
@@ -3272,7 +3272,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针走一大格是多长时间？",
@@ -3282,7 +3282,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针走一大格是多长时间？",
@@ -3301,7 +3301,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针指 3，分针指 12，是几点？",
             "steps": [
@@ -3314,7 +3314,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针指 7，分针指 12，是几点？",
@@ -3324,7 +3324,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针指 7，分针指 12，是几点？",
@@ -3343,7 +3343,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针在 3 和 4 之间，分针指 6，是几点？",
             "steps": [
@@ -3356,7 +3356,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针在 8 和 9 之间，分针指 6，是几点？",
@@ -3366,7 +3366,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针在 8 和 9 之间，分针指 6，是几点？",
@@ -3385,7 +3385,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针在 3 和 4 之间，分针指 3，是几点？",
             "steps": [
@@ -3398,7 +3398,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针在 5 和 6 之间，分针指 3，是几点？",
@@ -3408,7 +3408,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针在 5 和 6 之间，分针指 3，是几点？",
@@ -3427,7 +3427,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针在 3 和 4 之间，分针指 9，是几点？",
             "steps": [
@@ -3440,7 +3440,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针在 6 和 7 之间，分针指 9，是几点？",
@@ -3450,7 +3450,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针在 6 和 7 之间，分针指 9，是几点？",
@@ -3469,7 +3469,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "时针指 9，分针指 12，写出时间。",
             "steps": [
@@ -3483,7 +3483,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "时针在 4 和 5 之间，分针指 6，写出时间。",
@@ -3493,7 +3493,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "时针在 4 和 5 之间，分针指 6，写出时间。",
@@ -3512,7 +3512,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个星期有几天？",
             "steps": [
@@ -3526,7 +3526,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "星期三后面一天是星期几？",
@@ -3536,7 +3536,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "星期三后面一天是星期几？",
@@ -3555,7 +3555,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个星期里，哪几天要上学？",
             "steps": [
@@ -3568,7 +3568,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个星期里，哪几天休息？",
@@ -3578,7 +3578,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个星期里，哪几天休息？",
@@ -3597,7 +3597,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一年有几个月？",
             "steps": [
@@ -3611,7 +3611,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "六月后面一个月是几月？",
@@ -3621,7 +3621,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "六月后面一个月是几月？",
@@ -3640,7 +3640,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "九月后面一个月是几月？",
             "steps": [
@@ -3653,7 +3653,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "十二月是一年的第几个月？",
@@ -3663,7 +3663,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "十二月是一年的第几个月？",
@@ -3682,7 +3682,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "今天是星期一，明天是星期几？",
             "steps": [
@@ -3695,7 +3695,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "今天是星期三，昨天是星期几？",
@@ -3705,7 +3705,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "今天是星期三，昨天是星期几？",
@@ -3724,7 +3724,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "早上先做什么，后做什么？",
             "steps": [
@@ -3738,7 +3738,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "做功课时，先做什么比较好？",
@@ -3748,7 +3748,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "做功课时，先做什么比较好？",
@@ -3767,7 +3767,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "怎样珍惜时间？",
             "steps": [
@@ -3780,7 +3780,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么上学不能迟到？",
@@ -3790,7 +3790,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么上学不能迟到？",
@@ -3809,7 +3809,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "现在是 7 点，一小时后是几点？",
             "steps": [
@@ -3823,7 +3823,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "现在是 9 点，两小时后是几点？",
@@ -3833,7 +3833,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "现在是 9 点，两小时后是几点？",
@@ -3906,7 +3906,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "铅笔和橡皮，哪个比较长？",
             "steps": [
@@ -3919,7 +3919,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "尺和铅笔，哪个比较短？",
@@ -3929,7 +3929,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "尺和铅笔，哪个比较短？",
@@ -3948,7 +3948,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "桌子和椅子，哪个比较高？",
             "steps": [
@@ -3961,7 +3961,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "爸爸和小明，谁比较高？",
@@ -3971,7 +3971,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "爸爸和小明，谁比较高？",
@@ -3990,7 +3990,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "学校比较远，公园比较近。从家里去哪里比较快？",
             "steps": [
@@ -4003,7 +4003,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "从家里去学校要 10 分钟，去公园要 5 分钟。哪里比较近？",
@@ -4013,7 +4013,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "从家里去学校要 10 分钟，去公园要 5 分钟。哪里比较近？",
@@ -4032,7 +4032,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用橡皮量桌子，一共用了 6 个橡皮。桌子有几个橡皮长？",
             "steps": [
@@ -4046,7 +4046,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用橡皮量书本，用了 3 个橡皮。书本有几个橡皮长？",
@@ -4056,7 +4056,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用橡皮量书本，用了 3 个橡皮。书本有几个橡皮长？",
@@ -4075,7 +4075,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "可以用身体的什么来量长度？",
             "steps": [
@@ -4088,7 +4088,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用脚步量课室，走了 8 步。课室有几脚步长？",
@@ -4098,7 +4098,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用脚步量课室，走了 8 步。课室有几脚步长？",
@@ -4117,7 +4117,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用橡皮量两支笔：A 笔 5 个橡皮，B 笔 7 个橡皮。哪支笔长？",
             "steps": [
@@ -4131,7 +4131,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用同一个杯子量两壶水：A 壶 4 杯，B 壶 6 杯。哪一壶水多？",
@@ -4141,7 +4141,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用同一个杯子量两壶水：A 壶 4 杯，B 壶 6 杯。哪一壶水多？",
@@ -4160,7 +4160,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "书包和一张纸，哪个比较重？",
             "steps": [
@@ -4173,7 +4173,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "西瓜和苹果，哪个比较轻？",
@@ -4183,7 +4183,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "西瓜和苹果，哪个比较轻？",
@@ -4202,7 +4202,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用天平称两块石头，左边低，右边高。哪块石头重？",
             "steps": [
@@ -4216,7 +4216,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "天平上左边高，右边低，哪一边比较轻？",
@@ -4226,7 +4226,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "天平上左边高，右边低，哪一边比较轻？",
@@ -4245,7 +4245,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用弹珠称苹果，用了 5 颗弹珠。苹果有几颗弹珠重？",
             "steps": [
@@ -4259,7 +4259,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用弹珠称一本书，用了 8 颗弹珠。书有几颗弹珠重？",
@@ -4269,7 +4269,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用弹珠称一本书，用了 8 颗弹珠。书有几颗弹珠重？",
@@ -4288,7 +4288,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "杯子里的水有多少？可以怎样说？",
             "steps": [
@@ -4302,7 +4302,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一杯水喝了一半，杯里还剩多少？",
@@ -4312,7 +4312,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一杯水喝了一半，杯里还剩多少？",
@@ -4331,7 +4331,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "把一壶水倒进杯子，倒了 4 杯。壶里有几杯水？",
             "steps": [
@@ -4344,7 +4344,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "把一壶水倒进杯子，倒了 6 杯。壶里有几杯水？",
@@ -4354,7 +4354,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "把一壶水倒进杯子，倒了 6 杯。壶里有几杯水？",
@@ -4373,7 +4373,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用同一个杯子量，A 壶 3 杯，B 壶 5 杯。哪一壶多？",
             "steps": [
@@ -4387,7 +4387,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用同一个杯子量，A 壶 7 杯，B 壶 4 杯。哪一壶少？",
@@ -4397,7 +4397,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用同一个杯子量，A 壶 7 杯，B 壶 4 杯。哪一壶少？",
@@ -4416,7 +4416,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "要量桌子的长度，先做什么？",
             "steps": [
@@ -4429,7 +4429,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "猜一猜课本有几拃长，再量一量。怎样做才对？",
@@ -4439,7 +4439,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "猜一猜课本有几拃长，再量一量。怎样做才对？",
@@ -4458,7 +4458,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "生活里什么时候要量东西？",
             "steps": [
@@ -4472,7 +4472,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么买菜时要称一称？",
@@ -4482,7 +4482,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么买菜时要称一称？",
@@ -4501,7 +4501,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "测量时要怎样才公平？",
             "steps": [
@@ -4514,7 +4514,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "两个人量桌子，一个用大橡皮，一个用小橡皮，结果一样吗？",
@@ -4524,7 +4524,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "两个人量桌子，一个用大橡皮，一个用小橡皮，结果一样吗？",
@@ -4543,7 +4543,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用橡皮量桌子，用了 8 个橡皮。桌子有几个橡皮长？",
             "steps": [
@@ -4557,7 +4557,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用橡皮量书架，用了 10 个橡皮。书架有几个橡皮长？",
@@ -4567,7 +4567,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用橡皮量书架，用了 10 个橡皮。书架有几个橡皮长？",
@@ -4640,7 +4640,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "生活里有哪些东西是图形？",
             "steps": [
@@ -4654,7 +4654,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "车轮是什么形状？",
@@ -4664,7 +4664,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "车轮是什么形状？",
@@ -4683,7 +4683,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "立体图形有哪些？",
             "steps": [
@@ -4697,7 +4697,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "哪一种立体图形可以滚动，又没有平平的面？",
@@ -4707,7 +4707,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "哪一种立体图形可以滚动，又没有平平的面？",
@@ -4726,7 +4726,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "还有哪两种立体图形？",
             "steps": [
@@ -4738,7 +4738,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "雪糕筒是什么立体图形？",
@@ -4748,7 +4748,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "雪糕筒是什么立体图形？",
@@ -4767,7 +4767,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "立方体有几个平面？",
             "steps": [
@@ -4781,7 +4781,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "圆柱的面有什么特点？",
@@ -4791,7 +4791,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "圆柱的面有什么特点？",
@@ -4810,7 +4810,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "立方体有几个顶点？",
             "steps": [
@@ -4823,7 +4823,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "立方体有几条边？",
@@ -4833,7 +4833,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "立方体有几条边？",
@@ -4852,7 +4852,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "平面图形有哪些？",
             "steps": [
@@ -4866,7 +4866,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "三角形有几条边？",
@@ -4876,7 +4876,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "三角形有几条边？",
@@ -4895,7 +4895,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "正方形有几条边？",
             "steps": [
@@ -4908,7 +4908,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "圆形有几条直的边？",
@@ -4918,7 +4918,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "圆形有几条直的边？",
@@ -4937,7 +4937,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "长方形有几个顶点？",
             "steps": [
@@ -4950,7 +4950,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "三角形有几个顶点？",
@@ -4960,7 +4960,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "三角形有几个顶点？",
@@ -4979,7 +4979,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "立方体的面是什么图形？",
             "steps": [
@@ -4992,7 +4992,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "圆柱的底面是什么图形？",
@@ -5002,7 +5002,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "圆柱的底面是什么图形？",
@@ -5021,7 +5021,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "窗是什么图形？",
             "steps": [
@@ -5034,7 +5034,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "骰子是什么立体图形？",
@@ -5044,7 +5044,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "骰子是什么立体图形？",
@@ -5063,7 +5063,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "圆形、三角形、圆形、三角形、圆形，下一个是什么？",
             "steps": [
@@ -5077,7 +5077,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "正方形、圆形、正方形、圆形，下一个是什么？",
@@ -5087,7 +5087,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "正方形、圆形、正方形、圆形，下一个是什么？",
@@ -5106,7 +5106,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "正方形、圆形、圆形、正方形、圆形，下一个是什么？",
             "steps": [
@@ -5120,7 +5120,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "三角形、三角形、圆形、三角形、三角形，下一个是什么？",
@@ -5130,7 +5130,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "三角形、三角形、圆形、三角形、三角形，下一个是什么？",
@@ -5149,7 +5149,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "用图形拼图，要怎样做？",
             "steps": [
@@ -5163,7 +5163,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用两个三角形和一个正方形可以拼成什么？",
@@ -5173,7 +5173,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用两个三角形和一个正方形可以拼成什么？",
@@ -5192,7 +5192,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "搭积木模型要怎样做？",
             "steps": [
@@ -5205,7 +5205,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么搭积木要先搭好底座？",
@@ -5215,7 +5215,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么搭积木要先搭好底座？",
@@ -5234,7 +5234,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "哪种立体图形很难叠高？",
             "steps": [
@@ -5248,7 +5248,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "用圆柱叠高，要怎样放才稳？",
@@ -5258,7 +5258,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "用圆柱叠高，要怎样放才稳？",
@@ -5277,7 +5277,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "摸到一个东西，有 6 个平面，每个面是正方形。它是什么？",
             "steps": [
@@ -5290,7 +5290,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "摸到一个东西，圆圆的，会滚动，是什么？",
@@ -5300,7 +5300,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "摸到一个东西，圆圆的，会滚动，是什么？",
@@ -5319,7 +5319,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "图里有 4 个三角形和 3 个圆形。一共有几个图形？",
             "steps": [
@@ -5333,7 +5333,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "图里有 5 个正方形、2 个三角形和 1 个圆形。一共有几个图形？",
@@ -5343,7 +5343,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "图里有 5 个正方形、2 个三角形和 1 个圆形。一共有几个图形？",
@@ -5416,7 +5416,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "要收集同学喜欢的水果，先做什么？",
             "steps": [
@@ -5429,7 +5429,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "收集资料以后，为什么要数一数？",
@@ -5439,7 +5439,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "收集资料以后，为什么要数一数？",
@@ -5458,7 +5458,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "3 个同学喜欢苹果，用画记怎样表示？",
             "steps": [
@@ -5471,7 +5471,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "画了 5 条线，表示几个人？",
@@ -5481,7 +5481,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "画了 5 条线，表示几个人？",
@@ -5500,7 +5500,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "画记怎样表示 5 个？",
             "steps": [
@@ -5513,7 +5513,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "画记里，一组斜线穿过表示几个？",
@@ -5523,7 +5523,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "画记里，一组斜线穿过表示几个？",
@@ -5542,7 +5542,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "两组画记加三条线，一共几个？",
             "steps": [
@@ -5556,7 +5556,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一组画记加两条线，一共几个？",
@@ -5566,7 +5566,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一组画记加两条线，一共几个？",
@@ -5585,7 +5585,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "象形统计图有什么？",
             "steps": [
@@ -5598,7 +5598,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "统计图上的标题有什么用？",
@@ -5608,7 +5608,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "统计图上的标题有什么用？",
@@ -5627,7 +5627,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "看图时先看什么？",
             "steps": [
@@ -5640,7 +5640,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "如果一个图代表 2 个，三个图代表几个？",
@@ -5650,7 +5650,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "如果一个图代表 2 个，三个图代表几个？",
@@ -5669,7 +5669,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "苹果 6 个、香蕉 3 个、橙 2 个。哪一种最多？",
             "steps": [
@@ -5682,7 +5682,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "苹果 4 个、香蕉 7 个、橙 5 个。哪一种最多？",
@@ -5692,7 +5692,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "苹果 4 个、香蕉 7 个、橙 5 个。哪一种最多？",
@@ -5711,7 +5711,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "苹果 6 个、香蕉 3 个、橙 2 个。哪一种最少？",
             "steps": [
@@ -5724,7 +5724,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "苹果 4 个、香蕉 7 个、橙 5 个。哪一种最少？",
@@ -5734,7 +5734,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "苹果 4 个、香蕉 7 个、橙 5 个。哪一种最少？",
@@ -5753,7 +5753,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "最多 8 个，最少 3 个。相差多少？",
             "steps": [
@@ -5765,7 +5765,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "最多 9 个，最少 4 个。相差多少？",
@@ -5775,7 +5775,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "最多 9 个，最少 4 个。相差多少？",
@@ -5794,7 +5794,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "一个图代表 2 个，五个图代表几个？",
             "steps": [
@@ -5807,7 +5807,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "一个图代表 2 个，四个图代表几个？",
@@ -5817,7 +5817,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "一个图代表 2 个，四个图代表几个？",
@@ -5836,7 +5836,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "表格可以记录什么？",
             "steps": [
@@ -5848,7 +5848,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "表格里为什么要有数量？",
@@ -5858,7 +5858,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "表格里为什么要有数量？",
@@ -5877,7 +5877,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "看图回答问题，先做什么？",
             "steps": [
@@ -5890,7 +5890,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "题目问哪一种最多，你会怎样找答案？",
@@ -5900,7 +5900,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "题目问哪一种最多，你会怎样找答案？",
@@ -5919,7 +5919,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "从画记里怎样找答案？",
             "steps": [
@@ -5932,7 +5932,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "苹果那一行有两组画记，香蕉有一组。苹果比香蕉多几个？",
@@ -5942,7 +5942,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "苹果那一行有两组画记，香蕉有一组。苹果比香蕉多几个？",
@@ -5961,7 +5961,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "生活里什么时候要统计？",
             "steps": [
@@ -5974,7 +5974,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "为什么要统计一个月的天气？",
@@ -5984,7 +5984,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "为什么要统计一个月的天气？",
@@ -6003,7 +6003,7 @@
         },
         {
           "kind": "example",
-          "title": "Contoh berjawab",
+          "title": "例题",
           "ex": {
             "q": "统计图里苹果 5 个、香蕉 3 个。一共有几个？",
             "steps": [
@@ -6017,7 +6017,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Cuba sendiri",
+          "title": "自己试试",
           "qs": [
             {
               "q": "统计图里苹果 6 个、香蕉 4 个、橙 2 个。一共有几个？",
@@ -6027,7 +6027,7 @@
         },
         {
           "kind": "quiz",
-          "title": "Jawapan",
+          "title": "答案",
           "qs": [
             {
               "q": "统计图里苹果 6 个、香蕉 4 个、橙 2 个。一共有几个？",
