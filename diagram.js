@@ -171,15 +171,45 @@
     }
     return out;
   }
+  function oneLineSize(t, maxW, base, min, weight, top){
+    var size = base;
+    while (size > min && measure(t, size, weight) > maxW) size -= 1;
+    var cap = top || base;
+    while (size < cap && measure(t, size + 2, weight) <= maxW) size += 2;
+    return size;
+  }
+  /* A formula is one line. The chip sizes to its text and the font shrinks to fit;
+     if it still cannot fit, the chip takes a full-width row of its own. */
   function formula(items){
-    var n = Math.min(items.length,5) || 1, out = '', y = H/2, step = Math.min(200, (W-140)/n), x0 = (W - n*step)/2;
-    var bw = step - 36, bh = 104;
-    for (var i=0;i<n;i++){
-      var bx = x0 + i*step + 18, f = fit(items[i], bw - 24, bh - 20, {base: 28, min: 12, maxLines: 3});
-      out += '<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55)+'s" dur="0.5s" fill="freeze"/>'
-        + '<rect x="'+bx+'" y="'+(y-bh/2)+'" width="'+bw+'" height="'+bh+'" rx="14" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)" stroke-width="2"/>'
-        + textBlock(f.lines, bx + bw/2, y, f.size, 'middle', '#fff', f.weight) + '</g>';
-      if (i<n-1) out += '<text x="'+(bx+bw+18)+'" y="'+(y+12)+'" font-size="34" text-anchor="middle" fill="rgba(255,255,255,.7)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="'+(i*0.55+0.4)+'s" dur="0.3s" fill="freeze"/>=</text>';
+    var n = Math.min(items.length,5) || 1, out = "", weight = 700, base = 28, min = 15;
+    var list = items.slice(0,n).map(function(x){ return String(x==null?"":x); });
+    var padX = 20, maxChipW = W - 140;
+    var tw = list.map(function(t){ return measure(t, base, weight); });
+    var step = Math.min(230, maxChipW / n), inner = step - 20;
+    var fitsRow = tw.every(function(w){ return w + 2*padX <= inner && w + 2*padX <= maxChipW; });
+    var i, x, y, bw, size;
+    if (fitsRow){
+      var widths = tw.map(function(w){ return Math.max(96, w + 2*padX); });
+      var total = widths.reduce(function(a,b){ return a+b; },0) + (n-1)*34;
+      x = (W - total)/2; y = H/2;
+      for (i=0;i<n;i++){
+        bw = widths[i]; size = oneLineSize(list[i], bw - 2*padX, base, min, weight, (n===1?46:base));
+        out += "<g opacity=\"0\"><animate attributeName=\"opacity\" from=\"0\" to=\"1\" begin=\""+(i*0.55)+"s\" dur=\"0.5s\" fill=\"freeze\"/>"
+          + "<rect x=\""+x+"\" y=\""+(y-52)+"\" width=\""+bw+"\" height=\"104\" rx=\"14\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.4)\" stroke-width=\"2\"/>"
+          + textBlock([list[i]], x + bw/2, y, size, "middle", "#fff", weight) + "</g>";
+        if (i<n-1) out += "<text x=\""+(x+bw+17)+"\" y=\""+(y+12)+"\" font-size=\"34\" text-anchor=\"middle\" fill=\"rgba(255,255,255,.7)\">=</text>";
+        x += bw + 34;
+      }
+      return out;
+    }
+    var rowW = W - 140, rowH = Math.min(92, (H - 120) / n - 14), gap = 14;
+    var totalH = n*rowH + (n-1)*gap, y0 = H/2 - totalH/2 + rowH/2, cx = W/2;
+    for (i=0;i<n;i++){
+      size = oneLineSize(list[i], rowW - 2*padX, base, 14, weight, (n===1?46:36));
+      var yy = y0 + i*(rowH+gap);
+      out += "<g opacity=\"0\"><animate attributeName=\"opacity\" from=\"0\" to=\"1\" begin=\""+(i*0.45)+"s\" dur=\"0.5s\" fill=\"freeze\"/>"
+        + "<rect x=\""+(cx-rowW/2)+"\" y=\""+(yy-rowH/2)+"\" width=\""+rowW+"\" height=\""+rowH+"\" rx=\"14\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.4)\" stroke-width=\"2\"/>"
+        + textBlock([list[i]], cx, yy, size, "middle", "#fff", weight) + "</g>";
     }
     return out;
   }
