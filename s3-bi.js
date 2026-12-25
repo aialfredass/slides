@@ -553,7 +553,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -1176,7 +1176,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -1799,7 +1799,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -2422,7 +2422,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -3045,7 +3045,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -3668,7 +3668,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -4291,7 +4291,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -4914,7 +4914,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -5537,7 +5537,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",
@@ -6160,7 +6160,7 @@
         },
         {
           kind:"idea",
-          title:"Check yourself",
+          title:"Check your understanding",
           line:"Tick what you can do.",
           d:{
             type:"parts",

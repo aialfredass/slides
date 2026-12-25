@@ -16,7 +16,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema persahabatan",
       "Mendengar dan bertutur",
@@ -721,7 +721,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "sahabat",
@@ -751,7 +751,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata nama khas.",
       "steps": [
@@ -765,7 +765,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata nama khas?",
@@ -798,7 +798,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kejiranan",
       "Mendengar dan bertutur",
@@ -1501,7 +1501,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "jiran",
@@ -1531,7 +1531,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat tanya dengan kata tanya siapa.",
       "steps": [
@@ -1545,7 +1545,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud sepakat?",
@@ -1578,7 +1578,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kemanusiaan",
       "Mendengar dan bertutur",
@@ -2283,7 +2283,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "misi",
@@ -2313,7 +2313,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tukar ayat pasif kepada ayat aktif.",
       "steps": [
@@ -2327,7 +2327,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata kerja aktif?",
@@ -2360,7 +2360,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kesihatan",
       "Mendengar dan bertutur",
@@ -3064,7 +3064,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "seimbang",
@@ -3094,7 +3094,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata adjektif dan kata penguat.",
       "steps": [
@@ -3108,7 +3108,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata adjektif?",
@@ -3141,7 +3141,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kebersihan",
       "Mendengar dan bertutur",
@@ -3845,7 +3845,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "penjodoh bilangan",
@@ -3875,7 +3875,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Pilih penjodoh bilangan yang betul.",
       "steps": [
@@ -3889,7 +3889,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah penjodoh bilangan bagi penyapu?",
@@ -3922,7 +3922,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema amalan sihat",
       "Mendengar dan bertutur",
@@ -4626,7 +4626,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "amalan",
@@ -4656,7 +4656,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata sendi nama di.",
       "steps": [
@@ -4670,7 +4670,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud amalan?",
@@ -4703,7 +4703,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema keselamatan",
       "Mendengar dan bertutur",
@@ -5408,7 +5408,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "waspada",
@@ -5438,7 +5438,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Gabungkan dua ayat dengan kata hubung kerana.",
       "steps": [
@@ -5452,7 +5452,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata hubung?",
@@ -5485,7 +5485,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema sekolah selamat",
       "Mendengar dan bertutur",
@@ -6187,7 +6187,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "kecemasan",
@@ -6217,7 +6217,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat perintah dengan kata jangan.",
       "steps": [
@@ -6231,7 +6231,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata perintah?",
@@ -6264,7 +6264,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema perubahan diri",
       "Mendengar dan bertutur",
@@ -6971,7 +6971,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "azam",
@@ -7001,7 +7001,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata seru wah.",
       "steps": [
@@ -7015,7 +7015,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata seru?",
@@ -7048,7 +7048,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema budaya",
       "Mendengar dan bertutur",
@@ -7753,7 +7753,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "budaya",
@@ -7783,7 +7783,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata bilangan tiga.",
       "steps": [
@@ -7797,7 +7797,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud budaya?",
@@ -7830,7 +7830,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kesenian",
       "Mendengar dan bertutur",
@@ -8532,7 +8532,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "seni",
@@ -8562,7 +8562,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tukar kata dasar menjadi kata berakhiran an.",
       "steps": [
@@ -8576,7 +8576,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah akhiran?",
@@ -8609,7 +8609,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema keindahan",
       "Mendengar dan bertutur",
@@ -9315,7 +9315,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "menawan",
@@ -9345,7 +9345,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata ganda warna-warni.",
       "steps": [
@@ -9359,7 +9359,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata ganda?",
@@ -9392,7 +9392,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema alam sekitar",
       "Mendengar dan bertutur",
@@ -10093,7 +10093,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "prihatin",
@@ -10123,7 +10123,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat majmuk dengan kata hubung kerana.",
       "steps": [
@@ -10137,7 +10137,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata majmuk?",
@@ -10170,7 +10170,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema mesra alam",
       "Mendengar dan bertutur",
@@ -10879,7 +10879,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "mesra alam",
@@ -10909,7 +10909,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tukar kata dasar kepada kata berapitan pen an.",
       "steps": [
@@ -10923,7 +10923,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud mesra alam?",
@@ -10956,7 +10956,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema penyelamatan alam",
       "Mendengar dan bertutur",
@@ -11661,7 +11661,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "kempen",
@@ -11691,7 +11691,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat seruan dengan kata marilah.",
       "steps": [
@@ -11705,7 +11705,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kata tanya?",
@@ -11738,7 +11738,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema tanah air",
       "Mendengar dan bertutur",
@@ -12441,7 +12441,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "merdeka",
@@ -12471,7 +12471,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata nama khas Malaysia.",
       "steps": [
@@ -12485,7 +12485,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud merdeka?",
@@ -12518,7 +12518,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema keunikan negara",
       "Mendengar dan bertutur",
@@ -13223,7 +13223,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "simpulan bahasa",
@@ -13253,7 +13253,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan simpulan bahasa buah tangan.",
       "steps": [
@@ -13267,7 +13267,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah simpulan bahasa?",
@@ -13300,7 +13300,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kejayaan negara",
       "Mendengar dan bertutur",
@@ -14002,7 +14002,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "tokoh",
@@ -14032,7 +14032,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat dengan kata hubung walaupun.",
       "steps": [
@@ -14046,7 +14046,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud tokoh?",
@@ -14079,7 +14079,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema sains",
       "Mendengar dan bertutur",
@@ -14785,7 +14785,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "akronim",
@@ -14815,7 +14815,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tulis ayat dengan akronim MARA.",
       "steps": [
@@ -14829,7 +14829,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah akronim?",
@@ -14862,7 +14862,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema teknologi",
       "Mendengar dan bertutur",
@@ -15564,7 +15564,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "canggih",
@@ -15594,7 +15594,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tukar kata dasar beli kepada kata kerja berawalan meN.",
       "steps": [
@@ -15608,7 +15608,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud canggih?",
@@ -15641,7 +15641,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema inovasi",
       "Mendengar dan bertutur",
@@ -16345,7 +16345,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "inovasi",
@@ -16375,7 +16375,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tulis ayat proses membina model.",
       "steps": [
@@ -16389,7 +16389,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud inovasi?",
@@ -16422,7 +16422,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema berjimat",
       "Mendengar dan bertutur",
@@ -17124,7 +17124,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "berhemat",
@@ -17154,7 +17154,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Kira baki wang saku.",
       "steps": [
@@ -17168,7 +17168,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud berhemat?",
@@ -17201,7 +17201,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema kejayaan diri",
       "Mendengar dan bertutur",
@@ -17904,7 +17904,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "usahawan",
@@ -17934,7 +17934,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bina ayat tujuan dengan supaya.",
       "steps": [
@@ -17948,7 +17948,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud usahawan?",
@@ -17981,7 +17981,7 @@
     },
     {
      "kind": "index",
-     "title": "Isi Pelajaran",
+     "title": "Kandungan bab ini",
      "items": [
       "Tema pengurusan wang",
       "Mendengar dan bertutur",
@@ -18691,7 +18691,7 @@
     },
     {
      "kind": "terms",
-     "title": "Kosa Kata",
+     "title": "Istilah penting",
      "terms": [
       [
        "kewangan",
@@ -18721,7 +18721,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Kira jumlah perbelanjaan seminggu.",
       "steps": [
@@ -18735,7 +18735,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji Kefahaman",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud kewangan?",

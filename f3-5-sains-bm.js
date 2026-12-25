@@ -19,7 +19,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Rangsangan dan gerak balas",
       "Organ deria",
@@ -866,7 +866,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Terangkan gerak balas pokok yang tumbuh ke arah cahaya.",
       "steps": [
@@ -879,7 +879,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah rangsangan?",
@@ -909,7 +909,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud respirasi",
       "Respirasi aerobik",
@@ -1849,7 +1849,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Apakah hasil respirasi anaerobik dalam otot manusia?",
       "steps": [
@@ -1862,7 +1862,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah respirasi aerobik?",
@@ -1892,7 +1892,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Sistem pengangkutan",
       "Jantung",
@@ -2744,7 +2744,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah dinding arteri lebih tebal daripada dinding vena?",
       "steps": [
@@ -2757,7 +2757,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Berapa ruang dalam jantung manusia?",
@@ -2787,7 +2787,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Kereaktifan logam",
       "Siri kereaktifan",
@@ -3598,7 +3598,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Susun tiga logam ini mengikut kereaktifan: zink, besi, tembaga.",
       "steps": [
@@ -3611,7 +3611,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah siri kereaktifan logam?",
@@ -3641,7 +3641,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Tindak balas dan haba",
       "Eksotermik",
@@ -4482,7 +4482,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Satu tindak balas menaikkan suhu campuran. Apakah jenis tindak balas itu?",
       "steps": [
@@ -4495,7 +4495,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah tindak balas eksotermik?",
@@ -4525,7 +4525,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Arus elektrik",
       "Litar siri dan selari",
@@ -5342,7 +5342,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Satu lampu 60 W digunakan selama 5 jam. Kira tenaga dalam kWj.",
       "steps": [
@@ -5356,7 +5356,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah formula kuasa elektrik?",
@@ -5386,7 +5386,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Bentuk tenaga",
       "Tenaga kinetik",
@@ -6153,7 +6153,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Seorang murid berjisim 50 kg menaiki tangga setinggi 3 m. Kira tenaga keupayaan graviti.",
       "steps": [
@@ -6166,7 +6166,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah formula tenaga kinetik?",
@@ -6196,7 +6196,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Keradioaktifan",
       "Tiga jenis sinaran",
@@ -7003,7 +7003,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Satu isotop mempunyai setengah hayat 5 tahun. Berapakah aktiviti yang tinggal selepas 15 tahun?",
       "steps": [
@@ -7016,7 +7016,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah keradioaktifan?",
@@ -7046,7 +7046,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Cuaca angkasa",
       "Aktiviti matahari",
@@ -7910,7 +7910,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah aurora terbentuk di kawasan kutub?",
       "steps": [
@@ -7924,7 +7924,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah angin suria?",
@@ -7954,7 +7954,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Penerokaan angkasa",
       "Roket dan pelancaran",
@@ -8800,7 +8800,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah angkasawan terasa tanpa berat di orbit?",
       "steps": [
@@ -8813,7 +8813,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah fungsi roket?",

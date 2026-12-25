@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Celebrations",
       "Dates and months",
@@ -788,7 +788,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Write the ordinal number for 3.",
@@ -817,7 +817,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Free-time activities",
       "Present simple",
@@ -1590,7 +1590,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Complete: He ___ (not like) computer games.",
@@ -1619,7 +1619,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Book genres",
       "Past simple",
@@ -2389,7 +2389,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Complete: He ___ (not / watch) the film last night.",
@@ -2418,7 +2418,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Weather words",
       "Natural disasters",
@@ -3192,7 +3192,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Complete: They ___ (eat) dinner when the storm began.",
@@ -3221,7 +3221,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Landscape words",
       "Animals",
@@ -3990,7 +3990,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Write the comparative of hot.",
@@ -4019,7 +4019,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Science classroom",
       "Safety rules",
@@ -4792,7 +4792,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Complete: If it rains, we ___ (stay) inside.",

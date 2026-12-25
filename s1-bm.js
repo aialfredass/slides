@@ -611,7 +611,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Siapa ahli keluarga kita?",
@@ -1235,7 +1235,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah kata kerja?",
@@ -1859,7 +1859,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah tiga kata sendi nama?",
@@ -2483,7 +2483,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah maksud jiran?",
@@ -3107,7 +3107,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Siapa kawan Wei Han?",
@@ -3731,7 +3731,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga alat permainan.",
@@ -4355,7 +4355,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga kata adjektif.",
@@ -4979,7 +4979,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga makanan sihat.",
@@ -5641,7 +5641,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga cara menjaga kebersihan diri.",
@@ -6265,7 +6265,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Di mana kita patut melintas?",
@@ -6889,7 +6889,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut dua bahaya di rumah.",
@@ -7513,7 +7513,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga sifat teladan.",
@@ -8175,7 +8175,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga perayaan di Malaysia.",
@@ -8799,7 +8799,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga alat muzik tradisional.",
@@ -9423,7 +9423,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah bunga kebangsaan Malaysia?",
@@ -10047,7 +10047,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah kartun?",
@@ -10671,7 +10671,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah nama bendera Malaysia?",
@@ -11295,7 +11295,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah ibu kota Malaysia?",
@@ -11919,7 +11919,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga barang plastik.",
@@ -12543,7 +12543,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga alat di rumah.",
@@ -13167,7 +13167,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Apakah kraf?",
@@ -13791,7 +13791,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga tempat di alam.",
@@ -14415,7 +14415,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga aktiviti luar.",
@@ -15039,7 +15039,7 @@
         },
         {
           kind: "quiz",
-          title: "Uji Kefahaman",
+          title: "Uji faham",
           qs: [
             {
               q: "Sebut tiga punca pencemaran.",

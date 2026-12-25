@@ -601,7 +601,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan keluarga.",
             steps:["Fikir maksud keluarga", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -1224,7 +1224,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan akrab.",
             steps:["Fikir maksud akrab", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -1847,7 +1847,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan prihatin.",
             steps:["Fikir maksud prihatin", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -2470,7 +2470,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan seimbang.",
             steps:["Fikir maksud seimbang", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -3093,7 +3093,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan bersih.",
             steps:["Fikir maksud bersih", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -3716,7 +3716,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan cergas.",
             steps:["Fikir maksud cergas", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -4339,7 +4339,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan selamat.",
             steps:["Fikir maksud selamat", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -4962,7 +4962,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan peraturan.",
             steps:["Fikir maksud peraturan", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -5585,7 +5585,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan jalan raya.",
             steps:["Fikir maksud jalan raya", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -6208,7 +6208,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan karib.",
             steps:["Fikir maksud karib", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -6831,7 +6831,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan masyarakat.",
             steps:["Fikir maksud masyarakat", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -7454,7 +7454,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan kejayaan.",
             steps:["Fikir maksud kejayaan", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -8077,7 +8077,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan tetamu.",
             steps:["Fikir maksud tetamu", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -8700,7 +8700,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan kesenian.",
             steps:["Fikir maksud kesenian", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -9323,7 +9323,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan warisan.",
             steps:["Fikir maksud warisan", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -9946,7 +9946,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan alam.",
             steps:["Fikir maksud alam", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -10569,7 +10569,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan indah.",
             steps:["Fikir maksud indah", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -11192,7 +11192,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan bumi.",
             steps:["Fikir maksud bumi", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -11815,7 +11815,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan bertani.",
             steps:["Fikir maksud bertani", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -12438,7 +12438,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan ternakan.",
             steps:["Fikir maksud ternakan", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -13061,7 +13061,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan rezeki.",
             steps:["Fikir maksud rezeki", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -13684,7 +13684,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan taat.",
             steps:["Fikir maksud taat", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -14307,7 +14307,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan disiplin.",
             steps:["Fikir maksud disiplin", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],
@@ -14930,7 +14930,7 @@
         },
         {
           kind:"example",
-          title:"Contoh",
+          title:"Contoh berjawab",
           ex:{
             q:"Bina satu ayat menggunakan perkataan tanggungjawab.",
             steps:["Fikir maksud tanggungjawab", "Pilih subjek", "Bina ayat lengkap", "Semak ejaan dan tanda baca"],

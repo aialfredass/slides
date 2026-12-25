@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Pendaraban berulang",
       "Asas dan indeks",
@@ -831,7 +831,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Permudahkan (2³ × 2⁴) ÷ 2⁵.",
       "steps": [
@@ -846,7 +846,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah asas dalam 2³?",
@@ -875,7 +875,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Nombor besar dan kecil",
       "Bentuk A × 10ⁿ",
@@ -1631,7 +1631,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Tulis 0.00046 dalam bentuk piawai.",
       "steps": [
@@ -1644,7 +1644,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah syarat A dalam A × 10ⁿ?",
@@ -1673,7 +1673,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Wang dan masa",
       "Faedah mudah",
@@ -2488,7 +2488,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "RM5 000 disimpan 3 tahun pada faedah mudah 4% setahun. Cari faedah.",
       "steps": [
@@ -2501,7 +2501,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah prinsipal?",
@@ -2530,7 +2530,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Lukisan berskala",
       "Skala dan skala penyata",
@@ -3304,7 +3304,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Skala 1 : 200. Panjang lukisan 7 cm. Cari panjang sebenar dalam m.",
       "steps": [
@@ -3318,7 +3318,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud skala 1 : 200?",
@@ -3347,7 +3347,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Segi tiga bersudut tegak",
       "Sisi bertentangan dan bersebelahan",
@@ -4138,7 +4138,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Segi tiga bersudut tegak: sisi bertentangan 3 cm, hipotenus 5 cm. Cari sin θ.",
       "steps": [
@@ -4151,7 +4151,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah hipotenus?",
@@ -4180,7 +4180,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Bahagian bulatan",
       "Sudut pusat dan lilitan",
@@ -4952,7 +4952,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Sudut pada lilitan 35°. Cari sudut pada pusat.",
       "steps": [
@@ -4965,7 +4965,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah sudut dalam separuh bulatan?",
@@ -4994,7 +4994,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Pandangan tiga arah",
       "Pelan",
@@ -5750,7 +5750,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Kubus bersisi 4 cm. Apakah bentuk dan ukuran pelannya?",
       "steps": [
@@ -5762,7 +5762,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah pelan?",
@@ -5791,7 +5791,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud lokus",
       "Lokus jarak tetap dari titik",
@@ -6541,7 +6541,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Titik P sentiasa 3 cm dari titik O. Apakah lokus P?",
       "steps": [
@@ -6554,7 +6554,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah lokus?",
@@ -6583,7 +6583,7 @@
     },
     {
      "kind": "index",
-     "title": "Dalam bab ini",
+     "title": "Kandungan bab ini",
      "items": [
       "Garis lurus",
       "Kecerunan",
@@ -7380,7 +7380,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari kecerunan garis melalui (1, 2) dan (4, 11).",
       "steps": [
@@ -7393,7 +7393,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud m dalam y = mx + c?",

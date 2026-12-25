@@ -857,7 +857,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari sebutan seterusnya bagi jujukan 4, 9, 14, 19.",
       "steps": [
@@ -871,7 +871,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah beza sepunya bagi jujukan 7, 11, 15, 19?",
@@ -1739,7 +1739,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Faktorkan x² + 7x + 12.",
       "steps": [
@@ -1753,7 +1753,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Kembangkan (x + 5)(x + 2).",
@@ -2586,7 +2586,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Diberi v = u + at, jadikan t perkara rumus.",
       "steps": [
@@ -2599,7 +2599,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Jadikan r perkara rumus bagi A = πr².",
@@ -3398,7 +3398,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari hasil tambah sudut pedalaman bagi heksagon.",
       "steps": [
@@ -3412,7 +3412,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Berapakah hasil tambah sudut pedalaman pentagon?",
@@ -4325,7 +4325,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Sebuah bulatan mempunyai diameter 14 cm. Cari lilitan dan luasnya. Guna π = 22/7.",
       "steps": [
@@ -4341,7 +4341,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah hubungan antara jejari dan diameter?",
@@ -5189,7 +5189,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Sebuah silinder mempunyai jejari 7 cm dan tinggi 10 cm. Cari isi padunya. Guna π = 22/7.",
       "steps": [
@@ -5202,7 +5202,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah rumus isi padu kuboid?",
@@ -5996,7 +5996,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari jarak antara titik A(2, 3) dan B(6, 6).",
       "steps": [
@@ -6010,7 +6010,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah koordinat asalan?",
@@ -6822,7 +6822,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Lukis jadual nilai bagi y = 2x + 1 untuk x = 0, 1, 2 dan cari pintasan-y.",
       "steps": [
@@ -6840,7 +6840,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah bentuk graf bagi fungsi linear?",
@@ -7661,7 +7661,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Sebuah kereta bergerak 120 km dalam masa 2 jam. Cari laju purata dalam km/j dan m/s.",
       "steps": [
@@ -7675,7 +7675,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah rumus laju?",
@@ -8488,7 +8488,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari kecerunan garis yang melalui titik (2, 3) dan (6, 11).",
       "steps": [
@@ -8501,7 +8501,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kecerunan garis mendatar?",
@@ -9278,7 +9278,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Titik A(3, 4) diputarkan 90 darjah lawan arah jam pada asalan. Cari imejnya.",
       "steps": [
@@ -9291,7 +9291,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud isometri?",
@@ -10082,7 +10082,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Cari min, median dan mod bagi data 3, 7, 7, 9, 14.",
       "steps": [
@@ -10096,7 +10096,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud median?",
@@ -10886,7 +10886,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Sebuah beg mengandungi 5 bola merah dan 3 bola biru. Cari kebarangkalian mencabut bola biru.",
       "steps": [
@@ -10899,7 +10899,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah ruang sampel bagi sebiji dadu?",

@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Integer",
       "Operasi integer",
@@ -1001,7 +1001,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Faktor",
       "Nombor perdana",
@@ -1865,7 +1865,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Kuasa dua",
       "Kuasa dua sempurna",
@@ -2893,7 +2893,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Nisbah",
       "Nisbah termudah",
@@ -3748,7 +3748,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Pemboleh ubah",
       "Pekali dan pemalar",
@@ -4583,7 +4583,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Persamaan satu pemboleh ubah",
       "Menyelesaikan persamaan",
@@ -5477,7 +5477,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Simbol ketaksamaan",
       "Maksud ketaksamaan",
@@ -6428,7 +6428,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Jenis sudut",
       "Mengukur sudut",
@@ -7238,7 +7238,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud poligon",
       "Jenis segi tiga",
@@ -8053,7 +8053,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud perimeter",
       "Perimeter segi empat",
@@ -8903,7 +8903,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud set",
       "Cara menulis set",
@@ -9706,7 +9706,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Proses pengendalian data",
       "Jenis data",
@@ -10525,7 +10525,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Teorem Pythagoras",
       "Hipotenus",

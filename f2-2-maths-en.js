@@ -799,7 +799,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "pattern",
@@ -1667,7 +1667,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "expansion",
@@ -2499,7 +2499,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "formula",
@@ -3308,7 +3308,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "polygon",
@@ -4223,7 +4223,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "radius",
@@ -5082,7 +5082,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "volume",
@@ -5874,7 +5874,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "coordinate",
@@ -6689,7 +6689,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "function",
@@ -7507,7 +7507,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "speed",
@@ -8328,7 +8328,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "gradient",
@@ -9114,7 +9114,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "translation",
@@ -9904,7 +9904,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "mean",
@@ -10701,7 +10701,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "probability",

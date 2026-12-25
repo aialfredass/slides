@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "What this unit covers",
+     "title": "What this chapter covers",
      "items": [
       "Money words",
       "Jobs and pay",
@@ -749,7 +749,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "budget",
@@ -818,7 +818,7 @@
     },
     {
      "kind": "index",
-     "title": "What this unit covers",
+     "title": "What this chapter covers",
      "items": [
       "Transport words",
       "Verbs of movement",
@@ -1543,7 +1543,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "journey",
@@ -1612,7 +1612,7 @@
     },
     {
      "kind": "index",
-     "title": "What this unit covers",
+     "title": "What this chapter covers",
      "items": [
       "Luck words",
       "Superstitions",
@@ -2338,7 +2338,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "luck",
@@ -2407,7 +2407,7 @@
     },
     {
      "kind": "index",
-     "title": "What this unit covers",
+     "title": "What this chapter covers",
      "items": [
       "Health words",
       "Body parts",
@@ -3134,7 +3134,7 @@
     },
     {
      "kind": "terms",
-     "title": "Key terms",
+     "title": "Key words",
      "terms": [
       [
        "symptom",

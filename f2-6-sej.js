@@ -873,7 +873,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah Srivijaya menjadi pusat perdagangan yang masyhur?",
       "steps": [
@@ -887,7 +887,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Kerajaan agraria bergantung pada kegiatan apa?",
@@ -1678,7 +1678,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah kedudukan raja dalam kerajaan Alam Melayu?",
       "steps": [
@@ -1692,7 +1692,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud entrepot?",
@@ -2481,7 +2481,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Huraikan pengaruh India dalam sosiobudaya masyarakat Alam Melayu.",
       "steps": [
@@ -2495,7 +2495,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah lapisan tertinggi dalam masyarakat Alam Melayu?",
@@ -3283,7 +3283,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah Islam tersebar di Alam Melayu sebelum Melaka?",
       "steps": [
@@ -3297,7 +3297,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah kepercayaan terawal masyarakat Alam Melayu?",
@@ -4085,7 +4085,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah Melaka menjadi pusat perdagangan yang terkenal?",
       "steps": [
@@ -4099,7 +4099,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Siapakah pengasas Kesultanan Melayu Melaka?",
@@ -4886,7 +4886,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah Johor Riau menjadi pusat perdagangan yang penting?",
       "steps": [
@@ -4900,7 +4900,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Siapakah yang menjaga keselamatan perairan Johor?",
@@ -5782,7 +5782,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah bijih timah penting kepada negeri Perak dan Selangor?",
       "steps": [
@@ -5796,7 +5796,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Siapakah pengasas Kesultanan Perak?",
@@ -6584,7 +6584,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Apakah keistimewaan Adat Perpatih di Negeri Sembilan?",
       "steps": [
@@ -6598,7 +6598,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud bunga emas dalam hubungan Kedah dengan Siam?",
@@ -7386,7 +7386,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah warisan kerajaan lama masih mempengaruhi kehidupan hari ini?",
       "steps": [
@@ -7400,7 +7400,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Negeri manakah yang masih mengamalkan Adat Perpatih?",
@@ -8236,7 +8236,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bandingkan pentadbiran Sarawak dan Sabah sebelum 1946.",
       "steps": [
@@ -8250,7 +8250,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Siapakah yang menjadi Rajah Sarawak pada tahun 1841?",

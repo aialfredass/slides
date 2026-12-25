@@ -2,7 +2,7 @@
  chapters:[
   {t:"All About Feelings", slides:[
    {kind:"opener", chap:"Unit 1", title:"All About Feelings", line:"Words help us say how we feel inside."},
-   {kind:"index", title:"In this unit", items:["Naming our feelings","Feeling words and prepositions","Reading a diary entry","Present simple tense","Writing a diary","Caring for others"]},
+   {kind:"index", title:"What this chapter covers", items:["Naming our feelings","Feeling words and prepositions","Reading a diary entry","Present simple tense","Writing a diary","Caring for others"]},
    {kind:"idea", title:"Why feelings matter", line:"When we name a feeling, it is easier to talk about it.", d:{type:"parts", items:["happy","sad","angry","scared"]}},
    {kind:"example", title:"Worked example", ex:{q:"Why is it easier to talk about a feeling after you name it?", steps:["A feeling with no name is a blur", "Naming it gives you a word", "You can then say what you feel"], a:"Naming a feeling gives you a word for it, so you can talk about it."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Ravi feels strange but cannot say why. What should he do first?", a:""}]},
@@ -73,7 +73,7 @@
   ]},
   {t:"Making Decisions", slides:[
    {kind:"opener", chap:"Unit 2", title:"Making Decisions", line:"Think, choose, and explain why."},
-   {kind:"index", title:"In this unit", items:["Everyday choices","Modals for advice","Giving reasons","Reading a problem page","Making a group decision","Writing a short letter of advice"]},
+   {kind:"index", title:"What this chapter covers", items:["Everyday choices","Modals for advice","Giving reasons","Reading a problem page","Making a group decision","Writing a short letter of advice"]},
    {kind:"idea", title:"Everyday choices", line:"We make small and big decisions every day.", d:{type:"parts", items:["what to wear","what to eat","which club to join"]}},
    {kind:"example", title:"Worked example", ex:{q:"Name one small and one big decision you made this week.", steps:["Small decisions are quick and easy", "Big decisions take more thought", "Both are decisions"], a:"Small: what to eat at recess. Big: which club to join."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Which is the bigger decision: choosing a snack or choosing a secondary school?", a:""}]},
@@ -144,7 +144,7 @@
   ]},
   {t:"Fables", slides:[
    {kind:"opener", chap:"Unit 3", title:"Fables", line:"Short stories with animals and a lesson."},
-   {kind:"index", title:"In this unit", items:["What is a fable","Animal characters","Past simple tense","Story order","The moral","Retelling a fable"]},
+   {kind:"index", title:"What this chapter covers", items:["What is a fable","Animal characters","Past simple tense","Story order","The moral","Retelling a fable"]},
    {kind:"idea", title:"What is a fable", line:"A fable is a short story that teaches a lesson.", d:{type:"parts", items:["short story","animal characters","a moral"]}},
    {kind:"example", title:"Worked example", ex:{q:"What three things make a story a fable?", steps:["It is short", "The characters are often animals", "It teaches a moral"], a:"A short story, animal characters and a moral."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Which of these is a fable: a news report, a story about a clever crow with a lesson, or a poem about rain?", a:""}]},
@@ -215,7 +215,7 @@
   ]},
   {t:"Learning To Learn", slides:[
    {kind:"opener", chap:"Unit 4", title:"Learning To Learn", line:"Learn how to learn, and every subject gets easier."},
-   {kind:"index", title:"In this unit", items:["How we learn","Study habits","Adverbs of manner","Giving instructions","Making a study plan","Asking good questions"]},
+   {kind:"index", title:"What this chapter covers", items:["How we learn","Study habits","Adverbs of manner","Giving instructions","Making a study plan","Asking good questions"]},
    {kind:"idea", title:"How we learn", line:"We learn by seeing, hearing and doing.", d:{type:"parts", items:["seeing","hearing","doing","talking"]}},
    {kind:"example", title:"Worked example", ex:{q:"How do we learn? Give one example of each way.", steps:["We learn by seeing, for example a diagram", "We learn by hearing, for example a teacher talking", "We also learn by doing and talking"], a:"By seeing, hearing, doing and talking."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Which way of learning suits learning to swim?", a:""}]},
@@ -286,7 +286,7 @@
   ]},
   {t:"Travel", slides:[
    {kind:"opener", chap:"Unit 5", title:"Travel", line:"Plan a trip, pack a bag, and write home."},
-   {kind:"index", title:"In this unit", items:["Travel words","Prepositions of place","Plans with going to","Reading a timetable","Writing a postcard","Travelling safely"]},
+   {kind:"index", title:"What this chapter covers", items:["Travel words","Prepositions of place","Plans with going to","Reading a timetable","Writing a postcard","Travelling safely"]},
    {kind:"idea", title:"Travel words", line:"Learn the words you need on a journey.", d:{type:"parts", items:["ticket","luggage","platform","passport"]}},
    {kind:"example", title:"Worked example", ex:{q:"What four travel words do you need at a station?", steps:["You need a ticket to travel", "You carry luggage", "You wait on a platform", "You show your passport at borders"], a:"Ticket, luggage, platform and passport."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Which travel word do you need before you can enter another country?", a:""}]},
@@ -357,7 +357,7 @@
   ]},
   {t:"Hello! 999?", slides:[
    {kind:"opener", chap:"Unit 6", title:"Hello! 999?", line:"In an emergency, clear words save lives."},
-   {kind:"index", title:"In this unit", items:["What is an emergency","Who to call","Giving clear information","Imperatives","Reported speech","Writing a short report"]},
+   {kind:"index", title:"What this chapter covers", items:["What is an emergency","Who to call","Giving clear information","Imperatives","Reported speech","Writing a short report"]},
    {kind:"idea", title:"What is an emergency", line:"An emergency is a sudden dangerous situation.", d:{type:"parts", items:["fire","accident","flood","illness"]}},
    {kind:"example", title:"Worked example", ex:{q:"What is an emergency? Give three examples.", steps:["It happens suddenly", "It is dangerous", "Examples are fire, an accident and a flood"], a:"A sudden dangerous situation, such as a fire, an accident or a flood."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Is a broken window an emergency? Why?", a:""}]},
@@ -428,7 +428,7 @@
   ]},
   {t:"Myths And Legends", slides:[
    {kind:"opener", chap:"Unit 7", title:"Myths And Legends", line:"Old stories explain the world and teach courage."},
-   {kind:"index", title:"In this unit", items:["Myths and legends","Story settings","Past continuous","Sequencing a story","Describing heroes","Retelling a legend"]},
+   {kind:"index", title:"What this chapter covers", items:["Myths and legends","Story settings","Past continuous","Sequencing a story","Describing heroes","Retelling a legend"]},
    {kind:"idea", title:"What is a myth", line:"A myth explains nature or beliefs in an old way.", d:{type:"parts", items:["gods","nature","creation"]}},
    {kind:"example", title:"Worked example", ex:{q:"What does a myth explain? Give two examples.", steps:["Myths explain nature", "They also explain beliefs", "They often tell about gods and creation"], a:"A myth explains nature and beliefs, often through gods and creation stories."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"What does a myth about the moon usually explain?", a:""}]},
@@ -495,7 +495,7 @@
   ]},
   {t:"You Can Be An Entrepreneur", slides:[
    {kind:"opener", chap:"Unit 8", title:"You Can Be An Entrepreneur", line:"Find a need, make a plan, start small."},
-   {kind:"index", title:"In this unit", items:["What is an entrepreneur","Business words","Future with will","Money and profit","Writing a simple plan","Being responsible"]},
+   {kind:"index", title:"What this chapter covers", items:["What is an entrepreneur","Business words","Future with will","Money and profit","Writing a simple plan","Being responsible"]},
    {kind:"idea", title:"What is an entrepreneur", line:"An entrepreneur starts a business to solve a need.", d:{type:"flow", items:["see a need","make a plan","sell a product"]}},
    {kind:"example", title:"Worked example", ex:{q:"What three steps does an entrepreneur take?", steps:["See a need people have", "Make a plan", "Sell a product that fills the need"], a:"See a need, make a plan, sell a product."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"What need does a school canteen seller fill?", a:""}]},
@@ -566,7 +566,7 @@
   ]},
   {t:"Malaysians Speak", slides:[
    {kind:"opener", chap:"Unit 9", title:"Malaysians Speak", line:"Many languages, one clear voice."},
-   {kind:"index", title:"In this unit", items:["Languages in Malaysia","Standard English","Formal and informal English","Reported speech","Greetings in many languages","Speaking politely"]},
+   {kind:"index", title:"What this chapter covers", items:["Languages in Malaysia","Standard English","Formal and informal English","Reported speech","Greetings in many languages","Speaking politely"]},
    {kind:"idea", title:"Languages in Malaysia", line:"Malaysians speak Malay, Chinese, Tamil and English.", d:{type:"parts", items:["Bahasa Melayu","Chinese","Tamil","English"]}},
    {kind:"example", title:"Worked example", ex:{q:"Which four languages do Malaysians commonly speak?", steps:["Bahasa Melayu is the national language", "Chinese and Tamil are spoken by many", "English is widely used"], a:"Bahasa Melayu, Chinese, Tamil and English."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Which language is used in Malaysian courts and schools?", a:""}]},
@@ -637,7 +637,7 @@
   ]},
   {t:"In The News", slides:[
    {kind:"opener", chap:"Unit 10", title:"In The News", line:"Who, what, where, when and why."},
-   {kind:"index", title:"In this unit", items:["What is news","Parts of a report","Headlines","Passive voice","Fact and opinion","Writing a news report"]},
+   {kind:"index", title:"What this chapter covers", items:["What is news","Parts of a report","Headlines","Passive voice","Fact and opinion","Writing a news report"]},
    {kind:"idea", title:"What is news", line:"News tells people about something new and important.", d:{type:"parts", items:["new","important","true","for everyone"]}},
    {kind:"example", title:"Worked example", ex:{q:"What four things make something news?", steps:["It is new", "It is important", "It is true", "It matters to many people"], a:"New, important, true and interesting to everyone."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Is a new road opening in your town news? Why?", a:""}]},
@@ -708,7 +708,7 @@
   ]},
   {t:"Treasures Of Malaysia", slides:[
    {kind:"opener", chap:"Unit 11", title:"Treasures Of Malaysia", line:"Places and crafts worth keeping."},
-   {kind:"index", title:"In this unit", items:["Natural treasures","Historical places","Comparatives","Superlatives","Writing a brochure","Caring for heritage"]},
+   {kind:"index", title:"What this chapter covers", items:["Natural treasures","Historical places","Comparatives","Superlatives","Writing a brochure","Caring for heritage"]},
    {kind:"idea", title:"Natural treasures", line:"Malaysia has forests, caves and islands.", d:{type:"parts", items:["rainforest","caves","islands","reefs"]}},
    {kind:"example", title:"Worked example", ex:{q:"Name four natural treasures of Malaysia.", steps:["Rainforests", "Caves", "Islands", "Coral reefs"], a:"Rainforests, caves, islands and reefs."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Name two islands in Malaysia worth visiting.", a:""}]},
@@ -783,7 +783,7 @@
   ]},
   {t:"Thinking Outside The Box", slides:[
    {kind:"opener", chap:"Unit 12", title:"Thinking Outside The Box", line:"New ideas come from asking 'what if'."},
-   {kind:"index", title:"In this unit", items:["Creative thinking","Brainstorming","Asking what if","First conditional","Solving problems","Presenting an idea"]},
+   {kind:"index", title:"What this chapter covers", items:["Creative thinking","Brainstorming","Asking what if","First conditional","Solving problems","Presenting an idea"]},
    {kind:"idea", title:"What is creative thinking", line:"Creative thinking finds new ways to solve problems.", d:{type:"parts", items:["new idea","new use","new way"]}},
    {kind:"example", title:"Worked example", ex:{q:"What three things does creative thinking produce?", steps:["A new idea", "A new use for something old", "A new way to solve a problem"], a:"A new idea, a new use, or a new way."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Give a new use for an old plastic bottle.", a:""}]},
@@ -858,7 +858,7 @@
   ]},
   {t:"For A Better Tomorrow", slides:[
    {kind:"opener", chap:"Unit 13", title:"For A Better Tomorrow", line:"Small actions today shape the world tomorrow."},
-   {kind:"index", title:"In this unit", items:["Our shared future","Caring for the environment","Modals for duty","Future forms","Persuasive writing","A class project"]},
+   {kind:"index", title:"What this chapter covers", items:["Our shared future","Caring for the environment","Modals for duty","Future forms","Persuasive writing","A class project"]},
    {kind:"idea", title:"Our shared future", line:"The choices we make now affect everyone later.", d:{type:"flow", items:["today's choice","tomorrow's result","everyone"]}},
    {kind:"example", title:"Worked example", ex:{q:"Why do today's choices matter tomorrow?", steps:["A choice today has a result later", "The result affects other people too", "So we should choose carefully"], a:"Because every choice today creates a result that affects everyone later."}},
    {kind:"quiz", title:"Try it yourself", qs:[{q:"Give one choice you made today and the result it will have later.", a:""}]},

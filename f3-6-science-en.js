@@ -19,7 +19,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Stimuli and responses",
       "Sense organs",
@@ -843,7 +843,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "stimulus",
@@ -869,7 +869,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Explain the response of a plant that grows towards light.",
       "steps": [
@@ -882,7 +882,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is a stimulus?",
@@ -912,7 +912,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "What respiration is",
       "Aerobic respiration",
@@ -1826,7 +1826,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "respiration",
@@ -1852,7 +1852,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "What is produced by anaerobic respiration in human muscles?",
       "steps": [
@@ -1865,7 +1865,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is aerobic respiration?",
@@ -1895,7 +1895,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "The transport system",
       "The heart",
@@ -2709,7 +2709,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "artery",
@@ -2735,7 +2735,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Why are artery walls thicker than vein walls?",
       "steps": [
@@ -2748,7 +2748,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "How many chambers does the human heart have?",
@@ -2778,7 +2778,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Metal reactivity",
       "The reactivity series",
@@ -3549,7 +3549,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "reactivity",
@@ -3575,7 +3575,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Order these three metals by reactivity: zinc, iron, copper.",
       "steps": [
@@ -3588,7 +3588,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the reactivity series?",
@@ -3618,7 +3618,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Reactions and heat",
       "Exothermic reactions",
@@ -4428,7 +4428,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "exothermic",
@@ -4454,7 +4454,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "A reaction raises the temperature of the mixture. What type of reaction is it?",
       "steps": [
@@ -4467,7 +4467,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is an exothermic reaction?",
@@ -4497,7 +4497,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Electric current",
       "Series and parallel circuits",
@@ -5294,7 +5294,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "current",
@@ -5320,7 +5320,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "A 60 W lamp is used for 5 hours. Find the energy in kWh.",
       "steps": [
@@ -5334,7 +5334,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the formula for electrical power?",
@@ -5364,7 +5364,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Forms of energy",
       "Kinetic energy",
@@ -6111,7 +6111,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "kinetic energy",
@@ -6137,7 +6137,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "A student of mass 50 kg climbs stairs 3 m high. Find the gravitational potential energy.",
       "steps": [
@@ -6150,7 +6150,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the formula for kinetic energy?",
@@ -6180,7 +6180,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Radioactivity",
       "Three types of radiation",
@@ -6966,7 +6966,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "radioactivity",
@@ -6992,7 +6992,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "An isotope has a half-life of 5 years. What fraction of the activity remains after 15 years?",
       "steps": [
@@ -7005,7 +7005,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is radioactivity?",
@@ -7035,7 +7035,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Space weather",
       "Solar activity",
@@ -7861,7 +7861,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "space weather",
@@ -7887,7 +7887,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Why do auroras form near the poles?",
       "steps": [
@@ -7901,7 +7901,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the solar wind?",
@@ -7931,7 +7931,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Space exploration",
       "Rockets and launches",
@@ -8754,7 +8754,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "orbit",
@@ -8780,7 +8780,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Why do astronauts feel weightless in orbit?",
       "steps": [
@@ -8793,7 +8793,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What does a rocket do?",

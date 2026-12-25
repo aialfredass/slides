@@ -16,7 +16,7 @@
     },
     {
      kind: "index",
-     title: "In this unit",
+     title: "What this chapter covers",
      items: [
       "Hobbies",
       "Things we do",
@@ -837,7 +837,7 @@
     },
     {
      kind: "index",
-     title: "In this unit",
+     title: "What this chapter covers",
      items: [
       "Rooms in a house",
       "Furniture",
@@ -1656,7 +1656,7 @@
     },
     {
      kind: "index",
-     title: "In this unit",
+     title: "What this chapter covers",
      items: [
       "Clothes",
       "Colours",
@@ -2476,7 +2476,7 @@
     },
     {
      kind: "index",
-     title: "In this unit",
+     title: "What this chapter covers",
      items: [
       "Body parts",
       "It has got",
@@ -3294,7 +3294,7 @@
     },
     {
      kind: "index",
-     title: "In this unit",
+     title: "What this chapter covers",
      items: [
       "At the beach",
       "What we do there",

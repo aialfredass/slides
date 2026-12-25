@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Repeated multiplication",
       "Base and index",
@@ -806,7 +806,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "base",
@@ -832,7 +832,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Simplify (2³ × 2⁴) ÷ 2⁵.",
       "steps": [
@@ -847,7 +847,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the base in 2³?",
@@ -876,7 +876,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Very large and small numbers",
       "The form A × 10ⁿ",
@@ -1603,7 +1603,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "standard form",
@@ -1629,7 +1629,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Write 0.00046 in standard form.",
       "steps": [
@@ -1642,7 +1642,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What must A be in A × 10ⁿ?",
@@ -1671,7 +1671,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Money and time",
       "Simple interest",
@@ -2460,7 +2460,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "principal",
@@ -2486,7 +2486,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "RM5 000 is saved for 3 years at 4% simple interest a year. Find the interest.",
       "steps": [
@@ -2499,7 +2499,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the principal?",
@@ -2528,7 +2528,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Scale drawings",
       "Scale and statement scale",
@@ -3275,7 +3275,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "scale",
@@ -3301,7 +3301,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Scale 1 : 200. A drawing length is 7 cm. Find the real length in m.",
       "steps": [
@@ -3315,7 +3315,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What does a scale of 1 : 200 mean?",
@@ -3344,7 +3344,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Right-angled triangles",
       "Opposite and adjacent sides",
@@ -4104,7 +4104,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "hypotenuse",
@@ -4130,7 +4130,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "A right-angled triangle has an opposite side of 3 cm and a hypotenuse of 5 cm. Find sin θ.",
       "steps": [
@@ -4143,7 +4143,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the hypotenuse?",
@@ -4172,7 +4172,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Parts of a circle",
       "Centre and circumference angles",
@@ -4903,7 +4903,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "circumference",
@@ -4929,7 +4929,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "The angle at the circumference is 35°. Find the angle at the centre.",
       "steps": [
@@ -4941,7 +4941,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the angle in a semicircle?",
@@ -4970,7 +4970,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Three views",
       "Plan",
@@ -5702,7 +5702,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "plan",
@@ -5728,7 +5728,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "A cube has sides of 4 cm. What is the shape and size of its plan?",
       "steps": [
@@ -5740,7 +5740,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is a plan?",
@@ -5769,7 +5769,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "What a locus is",
       "Fixed distance from a point",
@@ -6486,7 +6486,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "locus",
@@ -6512,7 +6512,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Point P is always 3 cm from point O. What is the locus of P?",
       "steps": [
@@ -6525,7 +6525,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is a locus?",
@@ -6554,7 +6554,7 @@
     },
     {
      "kind": "index",
-     "title": "In this chapter",
+     "title": "What this chapter covers",
      "items": [
       "Straight lines",
       "Gradient",
@@ -7322,7 +7322,7 @@
     },
     {
      "kind": "terms",
-     "title": "Istilah penting",
+     "title": "Key words",
      "terms": [
       [
        "gradient",
@@ -7348,7 +7348,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh berperingkat",
+     "title": "Worked example",
      "ex": {
       "q": "Find the gradient of the line through (1, 2) and (4, 11).",
       "steps": [
@@ -7361,7 +7361,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Uji diri",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What does m mean in y = mx + c?",

@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Integers",
       "Operations with integers",
@@ -972,7 +972,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Calculate −5 − (−9).",
@@ -1001,7 +1001,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Factors",
       "Prime numbers",
@@ -1824,7 +1824,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "List the prime factors of 30.",
@@ -1853,7 +1853,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Squares",
       "Perfect squares",
@@ -2852,7 +2852,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "List the first five perfect squares.",
@@ -2881,7 +2881,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Ratios",
       "Simplest form",
@@ -3706,7 +3706,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Simplify the ratio 18:24.",
@@ -3735,7 +3735,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Variables",
       "Coefficients and constants",
@@ -4541,7 +4541,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Simplify 7a + 3a − 2a.",
@@ -4570,7 +4570,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "One variable equations",
       "Solving equations",
@@ -5432,7 +5432,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Solve x + 7 = 12.",
@@ -5464,7 +5464,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Inequality symbols",
       "What an inequality means",
@@ -6389,7 +6389,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Solve x + 5 > 9.",
@@ -6418,7 +6418,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Types of angles",
       "Measuring angles",
@@ -7199,7 +7199,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the complement of 35°?",
@@ -7228,7 +7228,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "What a polygon is",
       "Types of triangles",
@@ -8010,7 +8010,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the interior angle sum of a triangle?",
@@ -8039,7 +8039,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "What perimeter is",
       "Perimeter of quadrilaterals",
@@ -8859,7 +8859,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Find the area of a 6 cm by 4 cm rectangle.",
@@ -8888,7 +8888,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "What a set is",
       "Writing a set",
@@ -9662,7 +9662,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "How many subsets does a set with 3 elements have?",
@@ -9691,7 +9691,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "The data process",
       "Types of data",
@@ -10479,7 +10479,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Find the mean of 4, 6, 8 and 10.",
@@ -10508,7 +10508,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "The theorem",
       "The hypotenuse",
@@ -11335,7 +11335,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Find the hypotenuse when the two sides are 3 cm and 4 cm.",

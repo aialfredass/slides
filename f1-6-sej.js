@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud sejarah",
       "Pandangan sejarawan",
@@ -819,7 +819,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Dunia kita",
       "Zaman air batu",
@@ -1760,7 +1760,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud zaman prasejarah",
       "Lokasi di dunia",
@@ -2707,7 +2707,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Maksud tamadun",
       "Konsep tamadun",
@@ -3601,7 +3601,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Empat lokasi tamadun",
       "Mesopotamia",
@@ -4398,7 +4398,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Lokasi Yunani",
       "Negara kota",
@@ -5199,7 +5199,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Lokasi India",
       "Tamadun Lembah Indus",
@@ -6006,7 +6006,7 @@
     },
     {
      "kind": "index",
-     "title": "Apa yang kita belajar",
+     "title": "Kandungan bab ini",
      "items": [
       "Masyarakat Arab sebelum Islam",
       "Mekah pusat perdagangan",

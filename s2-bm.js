@@ -791,7 +791,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Kenal pasti kata nama am dalam ayat: Murid membaca buku di kantin.",
       steps: [
@@ -804,7 +804,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata nama am?",
@@ -1605,7 +1605,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Kenal pasti kata nama khas dalam ayat: Aminah belajar di Melaka.",
       steps: [
@@ -1618,7 +1618,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Bagaimana kata nama khas ditulis?",
@@ -2419,7 +2419,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Gantikan nama dalam ayat: Siti membaca buku.",
       steps: [
@@ -2432,7 +2432,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata ganti nama diri bagi diri sendiri?",
@@ -3232,7 +3232,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Pilih penjodoh bilangan yang betul: se____ penyapu.",
       steps: [
@@ -3245,7 +3245,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah penjodoh bilangan bagi rumah?",
@@ -4046,7 +4046,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Pilih kata ganti nama tunjuk yang betul: ____ rumah Ali.",
       steps: [
@@ -4059,7 +4059,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Bila kita menggunakan ini?",
@@ -4856,7 +4856,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Gabungkan dua ayat dengan kata hubung dan: Siti makan nasi. Siti makan ikan.",
       steps: [
@@ -4869,7 +4869,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Sebut tiga kata hubung.",
@@ -5665,7 +5665,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Bina satu ayat dengan kata adjektif rajin.",
       steps: [
@@ -5678,7 +5678,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Beri tiga kata adjektif.",
@@ -6477,7 +6477,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Bina ayat dengan kata sendi nama di.",
       steps: [
@@ -6490,7 +6490,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Sebut tiga kata sendi nama.",
@@ -7289,7 +7289,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Bina ayat dengan kata arah di hadapan.",
       steps: [
@@ -7302,7 +7302,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Sebut tiga kata arah.",
@@ -8101,7 +8101,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Bina ayat tanya menggunakan perkataan siapa.",
       steps: [
@@ -8114,7 +8114,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah tanda bagi ayat tanya?",
@@ -8912,7 +8912,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Kenal pasti kata kerja dan objek: Cikgu Wong membuka pintu.",
       steps: [
@@ -8925,7 +8925,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata kerja aktif transitif?",
@@ -9724,7 +9724,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Tukar ayat ini kepada ayat pasif: Ibu membasuh pinggan.",
       steps: [
@@ -9737,7 +9737,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah awalan bagi kata kerja pasif?",
@@ -10535,7 +10535,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Tambah awalan pada kata dasar tulis dan bina ayat.",
       steps: [
@@ -10548,7 +10548,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah imbuhan awalan?",
@@ -11349,7 +11349,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Bina ayat perintah untuk melarang bermain api.",
       steps: [
@@ -11362,7 +11362,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah tanda bagi ayat perintah?",
@@ -12160,7 +12160,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Pilih kata seru untuk perasaan gembira: ____, cantiknya!",
       steps: [
@@ -12173,7 +12173,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata seru?",
@@ -12977,7 +12977,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Apakah kata dasar bagi perkataan memasak?",
       steps: [
@@ -12990,7 +12990,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata dasar?",
@@ -13794,7 +13794,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Cari kata tunggal dalam ayat: Buku ini tebal.",
       steps: [
@@ -13807,7 +13807,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata tunggal?",
@@ -14605,7 +14605,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Apakah kata majmuk bagi gabungan kapal dan terbang?",
       steps: [
@@ -14618,7 +14618,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata majmuk?",
@@ -15419,7 +15419,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Apakah kata ganda separa bagi bola?",
       steps: [
@@ -15432,7 +15432,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah kata ganda separa?",
@@ -16235,7 +16235,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Apakah pola ayat bagi: Baju itu cantik.",
       steps: [
@@ -16248,7 +16248,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Sebut dua pola ayat.",
@@ -17050,7 +17050,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Kenal pasti subjek dan predikat: Aminah guru.",
       steps: [
@@ -17063,7 +17063,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah ayat dasar?",
@@ -17866,7 +17866,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Adakah ayat ini ayat tunggal: Baju itu cantik.",
       steps: [
@@ -17879,7 +17879,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah ayat tunggal?",
@@ -18680,7 +18680,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Gabungkan dua ayat ini: Ali membaca. Aina menulis.",
       steps: [
@@ -18693,7 +18693,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah ayat majmuk?",
@@ -19496,7 +19496,7 @@
     },
     {
      kind: "example",
-     title: "Contoh",
+     title: "Contoh berjawab",
      ex: {
       q: "Tulis satu ayat tanya tentang sekolah.",
       steps: [
@@ -19509,7 +19509,7 @@
     },
     {
      kind: "quiz",
-     title: "Uji Kefahaman",
+     title: "Uji faham",
      qs: [
       {
        q: "Apakah tanda bagi ayat tanya?",

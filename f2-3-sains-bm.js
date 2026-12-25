@@ -763,7 +763,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Kelaskan haiwan berikut: katak, ikan, burung dan kucing.",
       "steps": [
@@ -777,7 +777,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud biodiversiti?",
@@ -1599,7 +1599,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Terangkan apa yang berlaku jika semua ular dalam rantai makanan rumput, belalang, burung dan ular hilang.",
       "steps": [
@@ -1613,7 +1613,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud pengeluar dalam ekosistem?",
@@ -2479,7 +2479,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Seorang murid selalu letih dan mudah jatuh sakit. Cadangkan penambahbaikan dietnya.",
       "steps": [
@@ -2493,7 +2493,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah fungsi utama protein?",
@@ -3365,7 +3365,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah demam denggi boleh dicegah di kawasan kediaman?",
       "steps": [
@@ -3379,7 +3379,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah vektor bagi demam denggi?",
@@ -4158,7 +4158,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimana kamu memisahkan campuran pasir dan air?",
       "steps": [
@@ -4172,7 +4172,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud larutan tepu?",
@@ -4947,7 +4947,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Seorang petani mendapati tanahnya berasid. Bagaimana ia boleh dineutralkan?",
       "steps": [
@@ -4961,7 +4961,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah warna litmus dalam larutan asid?",
@@ -5746,7 +5746,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah mentol dalam litar bersiri semuanya padam apabila satu mentol rosak?",
       "steps": [
@@ -5760,7 +5760,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah perbezaan litar bersiri dan litar selari?",
@@ -6580,7 +6580,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah kasut salji dibuat lebar?",
       "steps": [
@@ -6594,7 +6594,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah unit bagi daya?",
@@ -7413,7 +7413,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah pemegang kuali diperbuat daripada plastik?",
       "steps": [
@@ -7427,7 +7427,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah tiga cara pemindahan haba?",
@@ -8195,7 +8195,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah kita mendengar guruh selepas melihat kilat?",
       "steps": [
@@ -8209,7 +8209,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Mengapakah bunyi tidak boleh didengar di angkasa lepas?",
@@ -8982,7 +8982,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah bintang biru lebih panas daripada bintang merah?",
       "steps": [
@@ -8996,7 +8996,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud tahun cahaya?",
@@ -9767,7 +9767,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah planet kekal mengorbit matahari dan tidak terlepas ke angkasa?",
       "steps": [
@@ -9781,7 +9781,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Berapakah bilangan planet dalam sistem suria?",
@@ -10554,7 +10554,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Terangkan perbezaan antara meteoroid, meteor dan meteorit.",
       "steps": [
@@ -10568,7 +10568,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah yang menyebabkan meteor bercahaya?",

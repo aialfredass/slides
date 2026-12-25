@@ -857,7 +857,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimana kamu menyelesaikan masalah beg sekolah yang terlalu berat?",
       "steps": [
@@ -871,7 +871,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud masalah inventif?",
@@ -1760,7 +1760,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah sistem akuaponik berfungsi?",
       "steps": [
@@ -1774,7 +1774,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah fungsi gear dalam reka bentuk mekanikal?",

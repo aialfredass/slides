@@ -785,7 +785,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Jarak antara dua tempat pada peta ialah 6 cm. Skala peta 1:25 000. Berapakah jarak sebenar dalam km?",
       "steps": [
@@ -798,7 +798,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud skala 1:50 000?",
@@ -1690,7 +1690,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah kamu menentukan sama ada cerun itu curam atau landai?",
       "steps": [
@@ -1704,7 +1704,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah yang ditunjukkan oleh garisan kontur?",
@@ -2497,7 +2497,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah negara di khatulistiwa tidak mengalami empat musim?",
       "steps": [
@@ -2511,7 +2511,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Berapa lamakah bumi berputar pada paksinya?",
@@ -3396,7 +3396,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Mengapakah pantai timur Semenanjung Malaysia menerima hujan lebat pada hujung tahun?",
       "steps": [
@@ -3410,7 +3410,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah jenis iklim Malaysia?",
@@ -4247,7 +4247,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Apakah kepentingan pengangkutan kepada petani di kawasan luar bandar?",
       "steps": [
@@ -4261,7 +4261,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Sebutkan dua pelabuhan utama Malaysia.",
@@ -5146,7 +5146,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah telekomunikasi membantu murid di kawasan luar bandar?",
       "steps": [
@@ -5160,7 +5160,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud telekomunikasi?",
@@ -5997,7 +5997,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah iklim monsun mempengaruhi kegiatan pertanian di Asia?",
       "steps": [
@@ -6011,7 +6011,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Mengapakah kawasan tundra tidak mempunyai pokok besar?",
@@ -6800,7 +6800,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Apakah kesan kemajuan pengangkutan kepada ekonomi negara Asia?",
       "steps": [
@@ -6814,7 +6814,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Negara manakah yang memulakan kereta api laju pada 1964?",
@@ -7603,7 +7603,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Bagaimanakah pembalakan menyumbang kepada pemanasan global?",
       "steps": [
@@ -7617,7 +7617,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud kesan rumah hijau?",
@@ -8502,7 +8502,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Apakah manfaat teknologi hijau kepada sesebuah keluarga?",
       "steps": [
@@ -8516,7 +8516,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah maksud tenaga boleh baharu?",
@@ -9593,7 +9593,7 @@
     },
     {
      "kind": "example",
-     "title": "Contoh soalan berjawab",
+     "title": "Contoh berjawab",
      "ex": {
       "q": "Anda ingin mengkaji masalah sampah di taman perumahan. Tulis tajuk dan dua objektif kajian.",
       "steps": [
@@ -9607,7 +9607,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Semak faham",
+     "title": "Uji faham",
      "qs": [
       {
        "q": "Apakah langkah pertama dalam kerja lapangan?",

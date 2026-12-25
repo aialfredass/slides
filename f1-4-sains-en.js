@@ -18,7 +18,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Science in daily life",
       "Physical quantities and units",
@@ -929,7 +929,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the SI unit of mass?",
@@ -958,7 +958,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "What a cell is",
       "Parts of a cell",
@@ -1852,7 +1852,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What does the nucleus do?",
@@ -1881,7 +1881,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Stimuli",
       "Responses",
@@ -2645,7 +2645,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is homeostasis?",
@@ -2674,7 +2674,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Sexual and asexual reproduction",
       "Male reproductive organs",
@@ -3444,7 +3444,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is ovulation?",
@@ -3473,7 +3473,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "What matter is",
       "Three states of matter",
@@ -4242,7 +4242,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is condensation?",
@@ -4271,7 +4271,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Atoms",
       "Structure of an atom",
@@ -5044,7 +5044,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is the difference between an element and a compound?",
@@ -5073,7 +5073,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Composition of air",
       "Percentages of gases",
@@ -5833,7 +5833,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Which gas is most abundant in air?",
@@ -5862,7 +5862,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Properties of light",
       "Reflection",
@@ -6672,7 +6672,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "What is refraction?",
@@ -6701,7 +6701,7 @@
     },
     {
      "kind": "index",
-     "title": "What we will learn",
+     "title": "What this chapter covers",
      "items": [
       "Structure of Earth",
       "Earth systems",
@@ -7470,7 +7470,7 @@
     },
     {
      "kind": "quiz",
-     "title": "Check yourself",
+     "title": "Check your understanding",
      "qs": [
       {
        "q": "Name the four layers of Earth.",

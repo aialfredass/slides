@@ -512,7 +512,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["biodiversity","the variety of living things in an area"],["vertebrate","an animal with a backbone"],["invertebrate","an animal without a backbone"],["chlorophyll","the green pigment used in photosynthesis"],["microorganism","a living thing too small to see without a microscope"]]},
+{kind:"terms",title:"Key words",terms:[["biodiversity","the variety of living things in an area"],["vertebrate","an animal with a backbone"],["invertebrate","an animal without a backbone"],["chlorophyll","the green pigment used in photosynthesis"],["microorganism","a living thing too small to see without a microscope"]]},
 {kind:"example",title:"Worked example",ex:{q:"Classify these animals: frog, fish, bird and cat.",steps:["A frog is an amphibian because it lives in water and on land.","A fish has gills and scales.","A bird has feathers and lays eggs.","A cat is a mammal because it has fur and feeds its young with milk."],a:"The frog is an amphibian, the fish a fish, the bird a bird and the cat a mammal, and all four are vertebrates."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What does biodiversity mean?",a:"The variety of living things in an area."},{q:"What are the main features of mammals?",a:"They have fur, give birth and feed their young with milk."},{q:"Why is a fungus not classified as a plant?",a:"Because it has no chlorophyll and cannot make its own food."}]}
 ]},
@@ -1063,7 +1063,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["ecosystem","the relationship between organisms and their surroundings"],["producer","an organism that makes its own food"],["decomposer","an organism that breaks down dead material"],["symbiosis","a close relationship between two different organisms"],["food web","several food chains linked together"]]},
+{kind:"terms",title:"Key words",terms:[["ecosystem","the relationship between organisms and their surroundings"],["producer","an organism that makes its own food"],["decomposer","an organism that breaks down dead material"],["symbiosis","a close relationship between two different organisms"],["food web","several food chains linked together"]]},
 {kind:"example",title:"Worked example",ex:{q:"Explain what happens if all the snakes in the food chain grass, grasshopper, bird and snake disappear.",steps:["Grasshoppers are no longer eaten by snakes, so their number grows.","More grasshoppers eat more grass, so the grass decreases.","Birds lose food and their numbers fall.","The balance of the ecosystem is disturbed."],a:"Grasshoppers increase, grass decreases and birds decrease, so the balance of the ecosystem is disturbed."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is a producer in an ecosystem?",a:"An organism that makes its own food by photosynthesis, such as a green plant."},{q:"What is the difference between mutualism and parasitism?",a:"Mutualism benefits both organisms while parasitism harms one of them."},{q:"Why does energy decrease at each level of a food pyramid?",a:"Because some energy is lost as heat and used for life processes."}]}
 ]},
@@ -1648,7 +1648,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["nutrition","the process of taking in and using food"],["macronutrient","a nutrient needed in large amounts"],["micronutrient","a vitamin or mineral needed in small amounts"],["fibre","plant material that helps the intestines move food"],["digestion","the process of breaking food into simpler forms"]]},
+{kind:"terms",title:"Key words",terms:[["nutrition","the process of taking in and using food"],["macronutrient","a nutrient needed in large amounts"],["micronutrient","a vitamin or mineral needed in small amounts"],["fibre","plant material that helps the intestines move food"],["digestion","the process of breaking food into simpler forms"]]},
 {kind:"example",title:"Worked example",ex:{q:"A student is always tired and falls ill easily. Suggest improvements to his diet.",steps:["Identify the problem: low energy and weak immunity.","Add complex carbohydrates such as brown rice and oats.","Add protein such as fish, eggs and beans.","Add fruit and vegetables for vitamin C."],a:"He should eat complex carbohydrates, enough protein, and fruit and vegetables to improve his energy and resistance to illness."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is the main function of protein?",a:"To build and repair body tissues."},{q:"Which vitamin is found in citrus fruit?",a:"Vitamin C."},{q:"Why is fibre important in the diet?",a:"It helps the intestines move food and prevents constipation."}]}
 ]},
@@ -2233,7 +2233,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["pathogen","an organism that causes disease"],["vector","an animal that spreads disease such as a mosquito"],["immunisation","protection from disease through a vaccine"],["antibody","a substance the body makes to fight pathogens"],["epidemic","a disease that spreads quickly in an area"]]},
+{kind:"terms",title:"Key words",terms:[["pathogen","an organism that causes disease"],["vector","an animal that spreads disease such as a mosquito"],["immunisation","protection from disease through a vaccine"],["antibody","a substance the body makes to fight pathogens"],["epidemic","a disease that spreads quickly in an area"]]},
 {kind:"example",title:"Worked example",ex:{q:"How can dengue fever be prevented in a housing area?",steps:["Identify the cause: Aedes mosquitoes breed in stagnant water.","Remove standing water from containers and drains.","Use mosquito repellent or nets.","Get treatment quickly if a fever lasts."],a:"By removing stagnant water, protecting against mosquito bites and getting early treatment."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is the vector for dengue fever?",a:"The Aedes mosquito."},{q:"What does a vaccine do?",a:"It makes the body build antibodies to fight a disease."},{q:"Give two ways to prevent non-infectious disease.",a:"Eat a balanced diet and exercise regularly."}]}
 ]},
@@ -2750,7 +2750,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["solution","a uniform mixture of solvent and solute"],["suspension","a mixture of large particles that do not dissolve"],["saturated solution","a solution that cannot dissolve more solute"],["distillation","separation by boiling and condensation"],["hard water","water containing many dissolved minerals"]]},
+{kind:"terms",title:"Key words",terms:[["solution","a uniform mixture of solvent and solute"],["suspension","a mixture of large particles that do not dissolve"],["saturated solution","a solution that cannot dissolve more solute"],["distillation","separation by boiling and condensation"],["hard water","water containing many dissolved minerals"]]},
 {kind:"example",title:"Worked example",ex:{q:"How would you separate a mixture of sand and water?",steps:["Choose filtration because sand does not dissolve.","Pour the mixture through filter paper.","The sand stays on the filter paper.","The liquid that passes through is the filtrate."],a:"By filtration, the sand stays on the filter paper and the water passes through as the filtrate."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is a saturated solution?",a:"A solution that cannot dissolve any more solute at that temperature."},{q:"Which method gives pure water from salt water?",a:"Distillation."},{q:"Name two factors that speed up dissolving.",a:"Higher temperature and stirring."}]}
 ]},
@@ -3267,7 +3267,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["acid","a substance with a pH below 7"],["alkali","a substance with a pH above 7"],["pH","a measure of how acidic or alkaline a solution is"],["neutralisation","the reaction of an acid with an alkali forming salt and water"],["indicator","a substance that changes colour with pH"]]},
+{kind:"terms",title:"Key words",terms:[["acid","a substance with a pH below 7"],["alkali","a substance with a pH above 7"],["pH","a measure of how acidic or alkaline a solution is"],["neutralisation","the reaction of an acid with an alkali forming salt and water"],["indicator","a substance that changes colour with pH"]]},
 {kind:"example",title:"Worked example",ex:{q:"A farmer finds that the soil is acidic. How can it be neutralised?",steps:["Identify the problem: the soil pH is low because it is acidic.","Use an alkaline material such as agricultural lime.","Mix the lime into the soil.","Test the pH again after a few days."],a:"The acidic soil is neutralised by adding agricultural lime, then the pH is tested again."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What colour does litmus turn in an acid?",a:"Blue litmus turns red."},{q:"What are the products when an acid reacts with an alkali?",a:"Salt and water."},{q:"What does pH 7 mean?",a:"The solution is neutral, like pure water."}]}
 ]},
@@ -3784,7 +3784,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["current","the rate of flow of electric charge"],["voltage","the potential difference between two points"],["resistance","the opposition to the flow of current"],["electromagnet","a magnet produced by current in a coil"],["fuse","a component that breaks a circuit when current is too high"]]},
+{kind:"terms",title:"Key words",terms:[["current","the rate of flow of electric charge"],["voltage","the potential difference between two points"],["resistance","the opposition to the flow of current"],["electromagnet","a magnet produced by current in a coil"],["fuse","a component that breaks a circuit when current is too high"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why do all the bulbs in a series circuit go out when one bulb breaks?",steps:["A series circuit has only one path for the current.","The current must pass through every component in turn.","When one bulb breaks, the path is broken.","Current cannot reach the other bulbs."],a:"Because a series circuit has only one path, and the broken bulb breaks that path."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is the difference between a series and a parallel circuit?",a:"A series circuit has one path for current, a parallel circuit has more than one."},{q:"What is the function of a fuse?",a:"It breaks the circuit when the current is too high to prevent fire."},{q:"Which materials are good conductors?",a:"Copper and aluminium."}]}
 ]},
@@ -4335,7 +4335,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["force","a push or pull acting on an object"],["friction","a force that opposes motion between two surfaces"],["pressure","force acting on a unit of area"],["weight","the gravitational force acting on a mass"],["dynamometer","an instrument for measuring force"]]},
+{kind:"terms",title:"Key words",terms:[["force","a push or pull acting on an object"],["friction","a force that opposes motion between two surfaces"],["pressure","force acting on a unit of area"],["weight","the gravitational force acting on a mass"],["dynamometer","an instrument for measuring force"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why are snow shoes made wide?",steps:["Snow shoes need to reduce pressure on the snow.","Pressure equals force divided by area.","A larger base area reduces the pressure.","The person does not sink into the snow."],a:"Because a large base area reduces the pressure on the snow, so the person does not sink."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What is the unit of force?",a:"The newton."},{q:"What is the formula for pressure?",a:"Pressure equals force divided by area."},{q:"What is the difference between mass and weight?",a:"Mass is the amount of matter and stays the same, weight is a gravitational force that changes with place."}]}
 ]},
@@ -4886,7 +4886,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["conduction","heat transfer through solids in contact"],["convection","heat transfer by circulation in liquids or gases"],["radiation","heat transfer without a medium"],["latent heat","heat used to change state"],["thermal equilibrium","the state when two objects reach the same temperature"]]},
+{kind:"terms",title:"Key words",terms:[["conduction","heat transfer through solids in contact"],["convection","heat transfer by circulation in liquids or gases"],["radiation","heat transfer without a medium"],["latent heat","heat used to change state"],["thermal equilibrium","the state when two objects reach the same temperature"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why are pot handles made of plastic?",steps:["A metal pot conducts heat quickly.","Plastic is an insulator and conducts heat poorly.","Heat reaches the hand slowly.","The hand stays safe from burns."],a:"Because plastic is a heat insulator, so heat reaches the hand slowly and does not burn it."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What are the three ways heat transfers?",a:"Conduction, convection and radiation."},{q:"Why do railway tracks have small gaps?",a:"So the rails can expand when hot without bending."},{q:"What is thermal equilibrium?",a:"The state when two objects in contact reach the same temperature."}]}
 ]},
@@ -5403,7 +5403,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["vibration","repeated movement that produces sound"],["amplitude","the height of a wave, which sets loudness"],["frequency","the number of vibrations in one second"],["echo","sound heard again after reflection"],["ultrasound","sound with a frequency above human hearing"]]},
+{kind:"terms",title:"Key words",terms:[["vibration","repeated movement that produces sound"],["amplitude","the height of a wave, which sets loudness"],["frequency","the number of vibrations in one second"],["echo","sound heard again after reflection"],["ultrasound","sound with a frequency above human hearing"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why do we hear thunder after seeing lightning?",steps:["Lightning and thunder happen at the same time.","Light travels far faster than sound.","Light reaches the eye first.","The sound of thunder arrives later."],a:"Because light travels much faster than sound, so the lightning is seen first and the thunder is heard later."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"Why can sound not be heard in space?",a:"Space is almost a vacuum and sound needs a medium."},{q:"What determines the pitch of a sound?",a:"The frequency of the sound wave."},{q:"What is ultrasound used for in medicine?",a:"To view internal organs and monitor unborn babies."}]}
 ]},
@@ -5920,7 +5920,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["star","a body of hot gas that gives out its own light"],["galaxy","a group of stars, gas and dust held by gravity"],["light year","the distance light travels in one year"],["nebula","a cloud of gas and dust where stars form"],["Big Bang","the theory of how the universe began"]]},
+{kind:"terms",title:"Key words",terms:[["star","a body of hot gas that gives out its own light"],["galaxy","a group of stars, gas and dust held by gravity"],["light year","the distance light travels in one year"],["nebula","a cloud of gas and dust where stars form"],["Big Bang","the theory of how the universe began"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why are blue stars hotter than red stars?",steps:["A star's colour depends on its temperature.","Blue stars have the highest surface temperature.","Red stars have a lower surface temperature.","So colour shows a star's temperature."],a:"Because colour shows temperature, and blue stars are the hottest while red stars are the coolest."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What does light year mean?",a:"The distance light travels in one year, not a unit of time."},{q:"What is the name of our galaxy?",a:"The Milky Way."},{q:"Which colour of star is the coolest?",a:"Red."}]}
 ]},
@@ -6437,7 +6437,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["orbit","the path of a planet around the Sun"],["natural satellite","an object such as a moon that orbits a planet"],["asteroid belt","the rocky region between Mars and Jupiter"],["gravity","the force of attraction between objects with mass"],["rover","a vehicle that moves on the surface of a planet"]]},
+{kind:"terms",title:"Key words",terms:[["orbit","the path of a planet around the Sun"],["natural satellite","an object such as a moon that orbits a planet"],["asteroid belt","the rocky region between Mars and Jupiter"],["gravity","the force of attraction between objects with mass"],["rover","a vehicle that moves on the surface of a planet"]]},
 {kind:"example",title:"Worked example",ex:{q:"Why do the planets stay in orbit instead of flying off into space?",steps:["The Sun has a very large mass.","A large mass produces a strong gravitational pull.","Gravity pulls the planets towards the Sun.","The planets move fast, so they orbit instead of falling in."],a:"Because the Sun's strong gravity pulls on the planets while they move quickly, so they orbit and do not fly away."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"How many planets are in the solar system?",a:"Eight planets."},{q:"Which planet is closest to the Sun?",a:"Mercury."},{q:"What are communication satellites used for?",a:"Sending telephone, television and internet signals between distant places."}]}
 ]},
@@ -6954,7 +6954,7 @@
       }
      ]
     },
-{kind:"terms",title:"Key terms",terms:[["meteoroid","a small piece of rock moving in space"],["meteor","the light of a meteoroid burning in the atmosphere"],["meteorite","a meteoroid that reaches Earth's surface"],["asteroid","a large rock that orbits the Sun"],["comet","a body of ice and dust that orbits the Sun"]]},
+{kind:"terms",title:"Key words",terms:[["meteoroid","a small piece of rock moving in space"],["meteor","the light of a meteoroid burning in the atmosphere"],["meteorite","a meteoroid that reaches Earth's surface"],["asteroid","a large rock that orbits the Sun"],["comet","a body of ice and dust that orbits the Sun"]]},
 {kind:"example",title:"Worked example",ex:{q:"Explain the difference between a meteoroid, a meteor and a meteorite.",steps:["A meteoroid is a piece of rock moving in space.","A meteor is the light when that rock burns in the atmosphere.","A meteorite is the part that does not burn up and lands on Earth.","They are related but at different stages."],a:"A meteoroid is rock in space, a meteor is the light as it burns in the atmosphere, and a meteorite is what lands on Earth."}},
 {kind:"quiz",title:"Check your understanding",qs:[{q:"What makes a meteor glow?",a:"A meteoroid burning because of friction with the air in the atmosphere."},{q:"How long is the orbit of Halley's Comet?",a:"About 76 years."},{q:"What is the difference between an asteroid and a comet?",a:"An asteroid is rock and metal, a comet contains ice and dust."}]}
 ]}
