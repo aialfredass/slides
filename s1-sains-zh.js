@@ -54,7 +54,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用眼睛看一个苹果，你能看出什么？",
             steps: [
@@ -100,7 +100,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用耳朵听，你能听出什么？",
             steps: [
@@ -147,7 +147,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用鼻子闻东西，要怎样做才对？",
             steps: [
@@ -194,7 +194,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "老师给你一片柠檬，要尝之前先做什么？",
             steps: [
@@ -240,7 +240,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用手摸一块石头和一块棉花，有什么不同？",
             steps: [
@@ -286,7 +286,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "要认识一朵花，可以用哪几个感官？",
             steps: [
@@ -333,7 +333,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "把看到的东西说给大家听，要怎样说？",
             steps: [
@@ -380,7 +380,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "要画一只小虫，先画什么？",
             steps: [
@@ -427,7 +427,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用文字记录观察，要写什么？",
             steps: [
@@ -473,7 +473,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "做一个房子模型，要怎样做？",
             steps: [
@@ -519,7 +519,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "使用放大镜要怎样做？",
             steps: [
@@ -565,7 +565,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "科学材料可以随便玩吗？",
             steps: [
@@ -611,7 +611,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "画一片叶子标本，要注意什么？",
             steps: [
@@ -657,7 +657,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用完的科学用具要怎样处理？",
             steps: [
@@ -703,7 +703,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "收好用具要注意什么？",
             steps: [
@@ -749,7 +749,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样才算看得仔细？",
             steps: [
@@ -884,7 +884,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "进入科学室要怎样走？",
             steps: [
@@ -930,7 +930,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "进科学室前要先做什么？",
             steps: [
@@ -977,7 +977,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "为什么不能在科学室跑？",
             steps: [
@@ -1023,7 +1023,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "可以在科学室吃东西吗？",
             steps: [
@@ -1068,7 +1068,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "拿玻璃杯要怎样拿？",
             steps: [
@@ -1114,7 +1114,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "老师说话时，你要怎样做？",
             steps: [
@@ -1160,7 +1160,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "桌子上的水倒了，要怎么做？",
             steps: [
@@ -1206,7 +1206,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "离开科学室前要做什么？",
             steps: [
@@ -1253,7 +1253,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "守规则有什么好处？",
             steps: [
@@ -1301,7 +1301,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "科学室里哪些事会让人受伤？",
             steps: [
@@ -1349,7 +1349,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "玻璃杯打破了，要怎么做？",
             steps: [
@@ -1396,7 +1396,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "科学室里有哪些东西？",
             steps: [
@@ -1444,7 +1444,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "做完实验要做什么？",
             steps: [
@@ -1492,7 +1492,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "和同学一起做实验，要怎样合作？",
             steps: [
@@ -1540,7 +1540,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "守规则会带来什么？",
             steps: [
@@ -1679,7 +1679,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "小狗和石头，哪一个是生物？",
             steps: [
@@ -1726,7 +1726,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物会呼吸吗？请举两个例子。",
             steps: [
@@ -1773,7 +1773,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "没有水和食物，生物会怎样？",
             steps: [
@@ -1819,7 +1819,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物会自己动吗？请举三个例子。",
             steps: [
@@ -1866,7 +1866,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "小鸡长大后会变成什么？",
             steps: [
@@ -1914,7 +1914,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物会生小宝宝吗？请举两个例子。",
             steps: [
@@ -1960,7 +1960,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "汽车会动，它是生物吗？为什么？",
             steps: [
@@ -2007,7 +2007,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样分辨生物和非生物？",
             steps: [
@@ -2056,7 +2056,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "把蚂蚁、猫和牛从小到大排。",
             steps: [
@@ -2103,7 +2103,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物吃什么？请举三个例子。",
             steps: [
@@ -2149,7 +2149,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物为什么需要水？",
             steps: [
@@ -2195,7 +2195,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物需要空气吗？请举两个例子。",
             steps: [
@@ -2241,7 +2241,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生物需要什么样的地方住？",
             steps: [
@@ -2289,7 +2289,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "植物长大需要哪几样东西？",
             steps: [
@@ -2337,7 +2337,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "养小动物要怎样照顾它？",
             steps: [
@@ -2385,7 +2385,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "把一堆东西分成生物和非生物，要怎样分？",
             steps: [
@@ -2525,7 +2525,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "我们有哪五种感官？",
             steps: [
@@ -2573,7 +2573,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "眼睛能让我们知道什么？",
             steps: [
@@ -2619,7 +2619,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "耳朵能让我们知道什么？",
             steps: [
@@ -2665,7 +2665,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用鼻子闻东西要怎样做？",
             steps: [
@@ -2712,7 +2712,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "舌头能尝出哪几种味道？",
             steps: [
@@ -2760,7 +2760,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "手能感觉什么？",
             steps: [
@@ -2807,7 +2807,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用感官说出一个橙子的样子。",
             steps: [
@@ -2853,7 +2853,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "按特征把东西分组，要怎样做？",
             steps: [
@@ -2899,7 +2899,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "闭上眼睛，只用耳朵，你能知道什么？",
             steps: [
@@ -2945,7 +2945,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "为什么用几个感官一起辨认更准确？",
             steps: [
@@ -2993,7 +2993,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "眼睛看不见的人怎样做事？",
             steps: [
@@ -3040,7 +3040,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "哪些工具能帮助感官？",
             steps: [
@@ -3087,7 +3087,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样保护眼睛？",
             steps: [
@@ -3133,7 +3133,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样保护耳朵？",
             steps: [
@@ -3179,7 +3179,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样保护皮肤？",
             steps: [
@@ -3226,7 +3226,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "观察后要怎样记录？",
             steps: [
@@ -3364,7 +3364,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物身体有哪几个部分？",
             steps: [
@@ -3412,7 +3412,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "有些动物还有哪些身体部位？",
             steps: [
@@ -3459,7 +3459,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物的头有什么用？",
             steps: [
@@ -3505,7 +3505,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物的脚有什么用？",
             steps: [
@@ -3551,7 +3551,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "鸟的翅膀有什么用？",
             steps: [
@@ -3597,7 +3597,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "鱼的鳍有什么用？",
             steps: [
@@ -3644,7 +3644,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "什么部位做什么事？请配对。",
             steps: [
@@ -3692,7 +3692,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "鸟和蝴蝶有什么相同的部位？",
             steps: [
@@ -3738,7 +3738,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物吃哪些东西？",
             steps: [
@@ -3786,7 +3786,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物住在哪里？",
             steps: [
@@ -3834,7 +3834,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "动物有哪几种移动方法？",
             steps: [
@@ -3883,7 +3883,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "把蚂蚁、猫、羊和大象从小到大排。",
             steps: [
@@ -3931,7 +3931,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "养一只小狗要怎样照顾它？",
             steps: [
@@ -3979,7 +3979,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "小猫长大后会变成什么？",
             steps: [
@@ -4025,7 +4025,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "我们要怎样保护动物？",
             steps: [
@@ -4162,7 +4162,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "一棵植物有哪四个部位？",
             steps: [
@@ -4209,7 +4209,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "根有什么用？",
             steps: [
@@ -4255,7 +4255,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "茎有什么用？",
             steps: [
@@ -4301,7 +4301,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "叶有什么用？",
             steps: [
@@ -4347,7 +4347,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "花有什么用？",
             steps: [
@@ -4394,7 +4394,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "会开花的植物和不开花的植物有什么不同？",
             steps: [
@@ -4441,7 +4441,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "木本植物和草本植物有什么不同？",
             steps: [
@@ -4488,7 +4488,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "网状脉和平行脉有什么不同？",
             steps: [
@@ -4535,7 +4535,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "直根和须根有什么不同？",
             steps: [
@@ -4582,7 +4582,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "植物长大需要哪几样东西？",
             steps: [
@@ -4631,7 +4631,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "一棵树从小到大要经过哪些阶段？",
             steps: [
@@ -4680,7 +4680,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "不同的植物有什么相同和不同？",
             steps: [
@@ -4727,7 +4727,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样照顾一盆花？",
             steps: [
@@ -4775,7 +4775,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "植物对我们有什么用处？",
             steps: [
@@ -4823,7 +4823,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "观察一棵植物要有怎样的顺序？",
             steps: [
@@ -4959,7 +4959,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "生活里哪些地方用磁铁？",
             steps: [
@@ -5007,7 +5007,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁有哪几种形状？",
             steps: [
@@ -5055,7 +5055,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁能吸什么？",
             steps: [
@@ -5103,7 +5103,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "要试磁铁能吸什么，要怎样做？",
             steps: [
@@ -5150,7 +5150,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "试过的东西要怎样分组？",
             steps: [
@@ -5195,7 +5195,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "每块磁铁有几个磁极？叫什么？",
             steps: [
@@ -5241,7 +5241,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样让两块磁铁吸在一起？",
             steps: [
@@ -5287,7 +5287,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "什么时候磁铁会推开？",
             steps: [
@@ -5333,7 +5333,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁哪里吸力最强？",
             steps: [
@@ -5380,7 +5380,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "隔着纸，磁铁还能吸吗？",
             steps: [
@@ -5428,7 +5428,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁能隔着水吸东西吗？",
             steps: [
@@ -5474,7 +5474,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁要怎样收好？",
             steps: [
@@ -5520,7 +5520,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "所有金属都会被磁铁吸吗？",
             steps: [
@@ -5566,7 +5566,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用磁铁可以怎样玩游戏？",
             steps: [
@@ -5613,7 +5613,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "磁铁怎样帮我们做事？",
             steps: [
@@ -5750,7 +5750,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "什么是吸水？",
             steps: [
@@ -5797,7 +5797,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "要试哪样东西会吸水，要怎样做？",
             steps: [
@@ -5845,7 +5845,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "哪些材料会吸水？",
             steps: [
@@ -5893,7 +5893,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "哪些材料不会吸水？",
             steps: [
@@ -5940,7 +5940,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "试过的材料要怎样分成两组？",
             steps: [
@@ -5986,7 +5986,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样知道哪样材料吸得多？",
             steps: [
@@ -6033,7 +6033,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "会吸水的材料有什么用？",
             steps: [
@@ -6081,7 +6081,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "不会吸水的材料有什么用？",
             steps: [
@@ -6129,7 +6129,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用布做小拖把，要怎样做？",
             steps: [
@@ -6177,7 +6177,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "绳子要怎样绑才不会散？",
             steps: [
@@ -6224,7 +6224,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "选材料要看什么？",
             steps: [
@@ -6271,7 +6271,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "湿布要怎样处理？",
             steps: [
@@ -6318,7 +6318,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "不同的纸吸水一样吗？",
             steps: [
@@ -6364,7 +6364,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样保护书本不被水弄湿？",
             steps: [
@@ -6410,7 +6410,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "地上有水，要怎样做？",
             steps: [
@@ -6546,7 +6546,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "地球上有哪两种地方？",
             steps: [
@@ -6592,7 +6592,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "地球上有哪几种地形？",
             steps: [
@@ -6640,7 +6640,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "还有哪几种和水有关的地形？",
             steps: [
@@ -6687,7 +6687,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "看图认地形，要怎样做？",
             steps: [
@@ -6734,7 +6734,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用泥土做地形模型，要怎样做？",
             steps: [
@@ -6781,7 +6781,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "泥土有哪三种？",
             steps: [
@@ -6828,7 +6828,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "园土里有什么？",
             steps: [
@@ -6874,7 +6874,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "黏土有什么特点？",
             steps: [
@@ -6920,7 +6920,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "沙有什么特点？",
             steps: [
@@ -6967,7 +6967,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "三种泥土有什么不同？",
             steps: [
@@ -7014,7 +7014,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "泥土有什么用处？",
             steps: [
@@ -7062,7 +7062,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "泥土里住着什么小生物？",
             steps: [
@@ -7109,7 +7109,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样保护泥土？",
             steps: [
@@ -7156,7 +7156,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "水从哪里来，又到哪里去？",
             steps: [
@@ -7203,7 +7203,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样珍惜水？",
             steps: [
@@ -7340,7 +7340,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "身边有哪些建筑？",
             steps: [
@@ -7388,7 +7388,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "建筑用哪四种基本形状？",
             steps: [
@@ -7436,7 +7436,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "有哪几种立体的形状？",
             steps: [
@@ -7484,7 +7484,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "看一栋房子用了哪些形状，要怎样看？",
             steps: [
@@ -7532,7 +7532,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "为什么不同的地方用不同的形状？",
             steps: [
@@ -7580,7 +7580,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "为什么三角形最稳固？",
             steps: [
@@ -7627,7 +7627,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "什么形状会滚动？",
             steps: [
@@ -7673,7 +7673,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "圆柱能做什么？",
             steps: [
@@ -7719,7 +7719,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "用积木搭模型，要怎样做？",
             steps: [
@@ -7765,7 +7765,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样搭才稳？",
             steps: [
@@ -7811,7 +7811,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "为什么底座要大？",
             steps: [
@@ -7857,7 +7857,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "搭高的时候要注意什么？",
             steps: [
@@ -7903,7 +7903,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "桥有哪几个部分？",
             steps: [
@@ -7949,7 +7949,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "怎样说自己的模型？",
             steps: [
@@ -7995,7 +7995,7 @@
         },
         {
           kind: "example",
-          title: "例题解答",
+          title: "例题",
           ex: {
             q: "模型倒了，要怎样做？",
             steps: [

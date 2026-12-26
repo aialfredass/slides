@@ -1,7 +1,7 @@
 {id:"bm",group:"bm",groupName:"Bahasa Melayu",name:"Bahasa Melayu",lang:"BM",colour:"#7a3b2e",note:"KSSM Tingkatan 2 - 18 tema",chapters:[
 {t:"Tema 1: Kesihatan dan Kebersihan",slides:[
 {kind:"opener",chap:"Tema 1 - Kesihatan dan Kebersihan",title:"Kesihatan dan Kebersihan",line:"Unit 1 Anda Sihat Anda Ceria dan Unit 2 Kebersihan Lambang Keperibadian mengajar kita menjaga diri dan persekitaran."},
-{kind:"index",title:"Kandungan tema ini",items:["Kesihatan diri","Kebersihan diri","Penyakit berjangkit","Mendengar dan bertutur","Kemahiran membaca","Kemahiran menulis","Kata nama dan kata adjektif","Penjodoh bilangan"]},
+{kind:"index",title:"Kandungan bab ini",items:["Kesihatan diri","Kebersihan diri","Penyakit berjangkit","Mendengar dan bertutur","Kemahiran membaca","Kemahiran menulis","Kata nama dan kata adjektif","Penjodoh bilangan"]},
 {kind:"idea",title:"Anda sihat anda ceria",line:"Kesihatan yang baik membolehkan kita belajar, bermain dan berfikir dengan ceria.",d:{type:"parts",items:["Tidur cukup","Makan seimbang","Bersenam","Rehat yang cukup"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Nyatakan empat amalan yang menjadikan kita sihat.", steps:["Tidur cukup", "Makan seimbang", "Bersenam", "Rehat yang cukup"], a:"Empat amalan itu ialah tidur cukup, makan seimbang, bersenam dan rehat yang cukup."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah tidur yang cukup penting untuk murid?", a:""}]},
@@ -68,7 +68,7 @@
 ]},
 {t:"Tema 2: Menimba Ilmu",slides:[
 {kind:"opener",chap:"Tema 2 - Menimba Ilmu",title:"Menimba Ilmu",line:"Unit 3 Indahnya Menuntut Ilmu dan Unit 4 Ilmu Penyuluh Hidup mengajar adab belajar dan cara menggunakan ilmu."},
-{kind:"index",title:"Kandungan tema ini",items:["Indahnya menuntut ilmu","Ilmu penyuluh hidup","Adab menuntut ilmu","Sumber ilmu","Membaca berkesan","Kata kerja","Imbuhan meN-","Peribahasa ilmu"]},
+{kind:"index",title:"Kandungan bab ini",items:["Indahnya menuntut ilmu","Ilmu penyuluh hidup","Adab menuntut ilmu","Sumber ilmu","Membaca berkesan","Kata kerja","Imbuhan meN-","Peribahasa ilmu"]},
 {kind:"idea",title:"Indahnya menuntut ilmu",line:"Menuntut ilmu membuka jalan kepada kejayaan dan meninggikan darjat seseorang.",d:{type:"parts",items:["Ikhlas","Usaha","Disiplin","Doa"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Nyatakan empat syarat untuk berjaya menuntut ilmu.", steps:["Ikhlas", "Usaha", "Disiplin", "Doa"], a:"Syaratnya ialah ikhlas, usaha, disiplin dan doa."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah disiplin penting dalam menuntut ilmu?", a:""}]},
@@ -135,7 +135,7 @@
 ]},
 {t:"Tema 3: Kerjaya ke Mercu Impian",slides:[
 {kind:"opener",chap:"Tema 3 - Kerjaya ke Mercu Impian",title:"Kerjaya ke Mercu Impian",line:"Unit 5 Cita-cita Setinggi Bintang dan Unit 6 Budi Disemai, Bakti Dituai membincangkan cita-cita dan bakti dalam kerjaya."},
-{kind:"index",title:"Kandungan tema ini",items:["Cita-cita","Budi dan bakti","Jenis kerjaya","Kemahiran kerjaya","Memilih kerjaya","Temu duga","Surat permohonan","Kata ganti nama"]},
+{kind:"index",title:"Kandungan bab ini",items:["Cita-cita","Budi dan bakti","Jenis kerjaya","Kemahiran kerjaya","Memilih kerjaya","Temu duga","Surat permohonan","Kata ganti nama"]},
 {kind:"idea",title:"Cita-cita setinggi bintang",line:"Cita-cita ialah impian kerjaya yang ingin dicapai dengan usaha.",d:{type:"parts",items:["Minat","Kemahiran","Pendidikan","Usaha"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah empat asas cita-cita?", steps:["Minat", "Kemahiran", "Pendidikan", "Usaha"], a:"Asasnya ialah minat, kemahiran, pendidikan dan usaha."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah minat penting dalam memilih cita-cita?", a:""}]},
@@ -202,7 +202,7 @@
 ]},
 {t:"Tema 4: Integriti Amalan Kita",slides:[
 {kind:"opener",chap:"Tema 4 - Integriti Amalan Kita",title:"Integriti Amalan Kita",line:"Unit 7 Remaja Berintegriti dan Unit 8 Integrasi Teras Kehidupan mengajar nilai jujur dan perpaduan."},
-{kind:"index",title:"Kandungan tema ini",items:["Maksud integriti","Remaja berintegriti","Integrasi kaum","Integriti di sekolah","Integriti dalam talian","Kata nafi","Kata penguat","Ayat perintah"]},
+{kind:"index",title:"Kandungan bab ini",items:["Maksud integriti","Remaja berintegriti","Integrasi kaum","Integriti di sekolah","Integriti dalam talian","Kata nafi","Kata penguat","Ayat perintah"]},
 {kind:"idea",title:"Maksud integriti",line:"Integriti bermaksud jujur, amanah dan konsisten antara kata dengan perbuatan.",d:{type:"parts",items:["Jujur","Amanah","Bertanggungjawab","Konsisten"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah maksud integriti?", steps:["Jujur", "Amanah", "Bertanggungjawab", "Konsisten antara kata dengan perbuatan"], a:"Integriti bermaksud jujur, amanah dan konsisten antara kata dengan perbuatan."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah konsisten penting dalam integriti?", a:""}]},
@@ -269,7 +269,7 @@
 ]},
 {t:"Tema 5: Bahasa dan Sastera",slides:[
 {kind:"opener",chap:"Tema 5 - Bahasa dan Sastera",title:"Bahasa dan Sastera",line:"Unit 9 Bahasaku di Persada Dunia dan Unit 10 Indah Sastera, Cantik Bahasa mengangkat bahasa dan karya sastera Melayu."},
-{kind:"index",title:"Kandungan tema ini",items:["Bahasa Melayu di dunia","Peranan bahasa Melayu","Memartabatkan bahasa","Sastera lama","Sastera moden","Pantun dan syair","Menulis cerpen","Kata pinjaman"]},
+{kind:"index",title:"Kandungan bab ini",items:["Bahasa Melayu di dunia","Peranan bahasa Melayu","Memartabatkan bahasa","Sastera lama","Sastera moden","Pantun dan syair","Menulis cerpen","Kata pinjaman"]},
 {kind:"idea",title:"Bahasa Melayu di dunia",line:"Bahasa Melayu dituturkan di beberapa negara dan menjadi bahasa serumpun.",d:{type:"parts",items:["Malaysia","Indonesia","Brunei","Singapura"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Di negara mana Bahasa Melayu dituturkan?", steps:["Malaysia", "Indonesia", "Brunei", "Singapura"], a:"Bahasa Melayu dituturkan di Malaysia, Indonesia, Brunei dan Singapura."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah Bahasa Melayu disebut bahasa serumpun?", a:""}]},
@@ -336,7 +336,7 @@
 ]},
 {t:"Tema 6: Teladani Sejarah Hargai Warisan",slides:[
 {kind:"opener",chap:"Tema 6 - Teladani Sejarah Hargai Warisan",title:"Teladani Sejarah Hargai Warisan",line:"Unit 11 Sejarah Kita dan Unit 12 Pusaka Tanah Air mengajar kita mengenang jasa dan menjaga warisan."},
-{kind:"index",title:"Kandungan tema ini",items:["Sejarah kita","Pusaka tanah air","Kepentingan sejarah","Tokoh tempatan","Bangunan warisan","Temu bual","Kata nama khas","Penanda wacana"]},
+{kind:"index",title:"Kandungan bab ini",items:["Sejarah kita","Pusaka tanah air","Kepentingan sejarah","Tokoh tempatan","Bangunan warisan","Temu bual","Kata nama khas","Penanda wacana"]},
 {kind:"idea",title:"Sejarah kita",line:"Sejarah merekod peristiwa, tokoh, tempat dan tarikh penting sesuatu bangsa.",d:{type:"parts",items:["Peristiwa","Tokoh","Tempat","Tarikh"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah yang direkod oleh sejarah?", steps:["Peristiwa", "Tokoh", "Tempat", "Tarikh"], a:"Sejarah merekod peristiwa, tokoh, tempat dan tarikh penting sesuatu bangsa."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah tarikh penting dalam sejarah?", a:""}]},
@@ -403,7 +403,7 @@
 ]},
 {t:"Tema 7: Indah Seni Gah Budaya",slides:[
 {kind:"opener",chap:"Tema 7 - Indah Seni Gah Budaya",title:"Indah Seni Gah Budaya",line:"Unit 13 Warna-warni Budaya dan Unit 14 Segalanya Bermula di Sini memperkenalkan seni dan budaya Malaysia."},
-{kind:"index",title:"Kandungan tema ini",items:["Warna-warni budaya","Pakaian tradisional","Makanan tradisional","Tarian dan muzik","Seni ukir","Adat dan pantang larang","Kata adjektif","Bahasa kiasan"]},
+{kind:"index",title:"Kandungan bab ini",items:["Warna-warni budaya","Pakaian tradisional","Makanan tradisional","Tarian dan muzik","Seni ukir","Adat dan pantang larang","Kata adjektif","Bahasa kiasan"]},
 {kind:"idea",title:"Warna-warni budaya",line:"Budaya Malaysia kelihatan dalam pakaian, makanan, tarian dan muzik.",d:{type:"parts",items:["Pakaian","Makanan","Tarian","Muzik"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah empat unsur budaya Malaysia?", steps:["Pakaian", "Makanan", "Tarian", "Muzik"], a:"Budaya Malaysia kelihatan dalam pakaian, makanan, tarian dan muzik."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah budaya Malaysia berwarna-warni?", a:""}]},
@@ -470,7 +470,7 @@
 ]},
 {t:"Tema 8: Utamakan Keselamatan",slides:[
 {kind:"opener",chap:"Tema 8 - Utamakan Keselamatan",title:"Utamakan Keselamatan",line:"Unit 15 Keselamatan Diri dan Unit 16 Anda Prihatin, Anda Selamat mengajar kita menjaga diri dan orang lain."},
-{kind:"index",title:"Kandungan tema ini",items:["Keselamatan diri","Bahaya di rumah","Keselamatan jalan raya","Keselamatan dalam talian","Tindakan kecemasan","Memberi amaran","Kata perintah","Ayat aktif"]},
+{kind:"index",title:"Kandungan bab ini",items:["Keselamatan diri","Bahaya di rumah","Keselamatan jalan raya","Keselamatan dalam talian","Tindakan kecemasan","Memberi amaran","Kata perintah","Ayat aktif"]},
 {kind:"idea",title:"Keselamatan diri",line:"Keselamatan perlu dijaga di rumah, di sekolah, di jalan raya dan dalam talian.",d:{type:"parts",items:["Di rumah","Di sekolah","Di jalan raya","Dalam talian"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Di mana keselamatan perlu dijaga?", steps:["Di rumah", "Di sekolah", "Di jalan raya", "Dalam talian"], a:"Keselamatan perlu dijaga di rumah, di sekolah, di jalan raya dan dalam talian."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah keselamatan dalam talian juga penting?", a:""}]},
@@ -537,7 +537,7 @@
 ]},
 {t:"Tema 9: Sukan dan Rekreasi",slides:[
 {kind:"opener",chap:"Tema 9 - Sukan dan Rekreasi",title:"Sukan dan Rekreasi",line:"Unit 17 Sukan Milik Semua dan Unit 18 Seronoknya Beriadah menunjukkan faedah sukan dan riadah."},
-{kind:"index",title:"Kandungan tema ini",items:["Sukan milik semua","Faedah bersukan","Jenis sukan","Riadah","Sukan dan perpaduan","Etika sukan","Kata kerja transitif","Ayat pasif"]},
+{kind:"index",title:"Kandungan bab ini",items:["Sukan milik semua","Faedah bersukan","Jenis sukan","Riadah","Sukan dan perpaduan","Etika sukan","Kata kerja transitif","Ayat pasif"]},
 {kind:"idea",title:"Sukan milik semua",line:"Sukan boleh disertai oleh semua peringkat umur.",d:{type:"parts",items:["Kanak-kanak","Remaja","Dewasa","Warga emas"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Siapakah yang boleh menyertai sukan?", steps:["Kanak-kanak", "Remaja", "Dewasa", "Warga emas"], a:"Sukan boleh disertai oleh kanak-kanak, remaja, dewasa dan warga emas."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah warga emas juga digalakkan bersukan?", a:""}]},
@@ -604,7 +604,7 @@
 ]},
 {t:"Tema 10: Selamat Datang ke Malaysia",slides:[
 {kind:"opener",chap:"Tema 10 - Selamat Datang ke Malaysia",title:"Selamat Datang ke Malaysia",line:"Unit 19 Kenali Malaysia dan Unit 20 Cintai Malaysia mengajak kita mengenal dan menghargai negara sendiri."},
-{kind:"index",title:"Kandungan tema ini",items:["Kenali Malaysia","Negeri dan ibu negeri","Keistimewaan Malaysia","Tempat menarik","Perayaan utama","Kata nama am dan khas","Imbuhan peN-","Karangan deskriptif"]},
+{kind:"index",title:"Kandungan bab ini",items:["Kenali Malaysia","Negeri dan ibu negeri","Keistimewaan Malaysia","Tempat menarik","Perayaan utama","Kata nama am dan khas","Imbuhan peN-","Karangan deskriptif"]},
 {kind:"idea",title:"Kenali Malaysia",line:"Malaysia mempunyai 13 negeri, tiga wilayah persekutuan dan pelbagai kaum.",d:{type:"parts",items:["13 negeri","3 wilayah persekutuan","Iklim khatulistiwa","Pelbagai kaum"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah yang dimiliki Malaysia dari segi pentadbiran?", steps:["13 negeri", "3 wilayah persekutuan", "Iklim khatulistiwa", "Pelbagai kaum"], a:"Malaysia mempunyai 13 negeri, tiga wilayah persekutuan, iklim khatulistiwa dan pelbagai kaum."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Apakah maksud wilayah persekutuan?", a:""}]},
@@ -671,7 +671,7 @@
 ]},
 {t:"Tema 11: Perpaduan",slides:[
 {kind:"opener",chap:"Tema 11 - Perpaduan",title:"Perpaduan",line:"Unit 21 Indahnya Ukhuwah dan Unit 22 Teras Keharmonian menegaskan kepentingan perpaduan kaum."},
-{kind:"index",title:"Kandungan tema ini",items:["Indahnya ukhuwah","Teras keharmonian","Kepelbagaian kaum","Amalan perpaduan","Cabaran perpaduan","Kata ganda","Kata akronim","Peribahasa perpaduan"]},
+{kind:"index",title:"Kandungan bab ini",items:["Indahnya ukhuwah","Teras keharmonian","Kepelbagaian kaum","Amalan perpaduan","Cabaran perpaduan","Kata ganda","Kata akronim","Peribahasa perpaduan"]},
 {kind:"idea",title:"Indahnya ukhuwah",line:"Ukhuwah ialah ikatan persaudaraan yang mengeratkan anggota masyarakat.",d:{type:"parts",items:["Saling membantu","Saling menghormati","Saling mempercayai","Saling menyayangi"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah maksud ukhuwah?", steps:["Ikatan persaudaraan", "Saling membantu", "Saling menghormati"], a:"Ukhuwah ialah ikatan persaudaraan yang mengeratkan anggota masyarakat."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Bagaimanakah ukhuwah dapat diperkukuh di sekolah?", a:""}]},
@@ -738,7 +738,7 @@
 ]},
 {t:"Tema 12: Negaraku Jati Diriku",slides:[
 {kind:"opener",chap:"Tema 12 - Negaraku Jati Diriku",title:"Negaraku Jati Diriku",line:"Unit 23 Semarak Negara dan Unit 24 Hayati Rukun Negara membina jati diri sebagai warganegara."},
-{kind:"index",title:"Kandungan tema ini",items:["Semarak negara","Jati diri","Bendera Malaysia","Lagu Negaraku","Rukun Negara","Sumbangan rakyat","Kata sendi nama","Syair dan pantun"]},
+{kind:"index",title:"Kandungan bab ini",items:["Semarak negara","Jati diri","Bendera Malaysia","Lagu Negaraku","Rukun Negara","Sumbangan rakyat","Kata sendi nama","Syair dan pantun"]},
 {kind:"idea",title:"Semarak negara",line:"Negara disemarakkan oleh lambang, bahasa dan nilai bersama.",d:{type:"parts",items:["Bendera","Lagu kebangsaan","Rukun Negara","Bahasa Melayu"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah empat unsur yang menyemarakkan negara?", steps:["Bendera", "Lagu kebangsaan", "Rukun Negara", "Bahasa Melayu"], a:"Negara disemarakkan oleh bendera, lagu kebangsaan, Rukun Negara dan Bahasa Melayu."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah lambang negara penting?", a:""}]},
@@ -805,7 +805,7 @@
 ]},
 {t:"Tema 13: Ekonomi, Keusahawanan dan Pengurusan Kewangan",slides:[
 {kind:"opener",chap:"Tema 13 - Ekonomi, Keusahawanan dan Kewangan",title:"Ekonomi, Keusahawanan dan Pengurusan Kewangan",line:"Unit 25 Ekonomi dan Perniagaan serta Unit 26 Bijak Wang mengajar urus niaga dan urus wang."},
-{kind:"index",title:"Kandungan tema ini",items:["Ekonomi dan perniagaan","Bijak wang","Jenis perniagaan kecil","Ciri usahawan","Memulakan perniagaan","Belanjawan keluarga","Surat rasmi","Kata majmuk"]},
+{kind:"index",title:"Kandungan bab ini",items:["Ekonomi dan perniagaan","Bijak wang","Jenis perniagaan kecil","Ciri usahawan","Memulakan perniagaan","Belanjawan keluarga","Surat rasmi","Kata majmuk"]},
 {kind:"idea",title:"Ekonomi dan perniagaan",line:"Ekonomi melibatkan pengeluar, pengguna dan pasaran.",d:{type:"parts",items:["Pengeluar","Pengguna","Pasaran","Keuntungan"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah pihak yang terlibat dalam ekonomi?", steps:["Pengeluar", "Pengguna", "Pasaran", "Keuntungan"], a:"Ekonomi melibatkan pengeluar, pengguna, pasaran dan keuntungan."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah pengguna penting kepada pengeluar?", a:""}]},
@@ -872,7 +872,7 @@
 ]},
 {t:"Tema 14: Berbudi kepada Alam",slides:[
 {kind:"opener",chap:"Tema 14 - Berbudi kepada Alam",title:"Berbudi kepada Alam",line:"Unit 27 Suburnya Bumiku dan Unit 28 Di Tanah dan di Air mengajar kita berbuat baik kepada alam."},
-{kind:"index",title:"Kandungan tema ini",items:["Suburnya bumiku","Di tanah dan di air","Kepentingan alam","Pencemaran tanah","Pencemaran air","Cara menjaga alam","Kata terbitan","Karangan fakta"]},
+{kind:"index",title:"Kandungan bab ini",items:["Suburnya bumiku","Di tanah dan di air","Kepentingan alam","Pencemaran tanah","Pencemaran air","Cara menjaga alam","Kata terbitan","Karangan fakta"]},
 {kind:"idea",title:"Suburnya bumiku",line:"Bumi yang subur menyediakan tanah, air, udara dan hutan kepada manusia.",d:{type:"parts",items:["Tanah subur","Air bersih","Udara segar","Hutan hijau"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah yang disediakan bumi kepada manusia?", steps:["Tanah subur", "Air bersih", "Udara segar", "Hutan hijau"], a:"Bumi menyediakan tanah subur, air bersih, udara segar dan hutan hijau."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah tanah subur penting?", a:""}]},
@@ -939,7 +939,7 @@
 ]},
 {t:"Tema 15: Sains, Teknologi dan Inovasi",slides:[
 {kind:"opener",chap:"Tema 15 - Sains, Teknologi dan Inovasi",title:"Sains, Teknologi dan Inovasi",line:"Unit 29 Hebatnya Teknologi dan Unit 30 Dunia Kreativiti menunjukkan kuasa idea dan teknologi."},
-{kind:"index",title:"Kandungan tema ini",items:["Hebatnya teknologi","Dunia kreativiti","Teknologi dalam pendidikan","Teknologi dalam pertanian","Inovasi harian","Langkah mencipta","Kata teknikal","Ringkasan"]},
+{kind:"index",title:"Kandungan bab ini",items:["Hebatnya teknologi","Dunia kreativiti","Teknologi dalam pendidikan","Teknologi dalam pertanian","Inovasi harian","Langkah mencipta","Kata teknikal","Ringkasan"]},
 {kind:"idea",title:"Hebatnya teknologi",line:"Teknologi memudahkan kerja manusia setiap hari.",d:{type:"parts",items:["Komputer","Telefon pintar","Dron","Robot"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Sebutkan empat contoh teknologi harian.", steps:["Komputer", "Telefon pintar", "Dron", "Robot"], a:"Teknologi harian termasuk komputer, telefon pintar, dron dan robot."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah teknologi memudahkan kerja manusia?", a:""}]},
@@ -1006,7 +1006,7 @@
 ]},
 {t:"Tema 16: Pelestarian Alam",slides:[
 {kind:"opener",chap:"Tema 16 - Pelestarian Alam",title:"Pelestarian Alam",line:"Unit 31 Dunia Hanya Pinjaman dan Unit 32 Buana Menguntum Senyum mengingatkan kita supaya memelihara alam."},
-{kind:"index",title:"Kandungan tema ini",items:["Dunia hanya pinjaman","Buana menguntum senyum","Kesan pembangunan tanpa kawalan","Perubahan iklim","Tenaga boleh baharu","Amalan 3R","Kata hubung","Menulis ceramah"]},
+{kind:"index",title:"Kandungan bab ini",items:["Dunia hanya pinjaman","Buana menguntum senyum","Kesan pembangunan tanpa kawalan","Perubahan iklim","Tenaga boleh baharu","Amalan 3R","Kata hubung","Menulis ceramah"]},
 {kind:"idea",title:"Dunia hanya pinjaman",line:"Alam ini bukan milik kita sepenuhnya, tetapi pinjaman daripada generasi akan datang.",d:{type:"parts",items:["Udara","Air","Tanah","Hutan"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah maksud alam ini pinjaman?", steps:["Bukan milik kita sepenuhnya", "Pinjaman generasi akan datang", "Perlu dijaga"], a:"Alam ini bukan milik kita sepenuhnya, tetapi pinjaman daripada generasi akan datang."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah alam dianggap pinjaman?", a:""}]},
@@ -1073,7 +1073,7 @@
 ]},
 {t:"Tema 17: Era Baharu Industri",slides:[
 {kind:"opener",chap:"Tema 17 - Era Baharu Industri",title:"Era Baharu Industri",line:"Unit 33 Industri Berdaya Saing dan Unit 34 Industri Berdaya Maju membincangkan industri moden dan kemahirannya."},
-{kind:"index",title:"Kandungan tema ini",items:["Era baharu industri","Industri berdaya saing","Industri berdaya maju","Revolusi industri","Kemahiran pekerja","Industri kecil sederhana","Esei pendek","Istilah industri"]},
+{kind:"index",title:"Kandungan bab ini",items:["Era baharu industri","Industri berdaya saing","Industri berdaya maju","Revolusi industri","Kemahiran pekerja","Industri kecil sederhana","Esei pendek","Istilah industri"]},
 {kind:"idea",title:"Era baharu industri",line:"Industri hari ini bergantung pada automasi, digital dan data.",d:{type:"parts",items:["Automasi","Digital","Robotik","Data"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah empat unsur industri hari ini?", steps:["Automasi", "Digital", "Robotik", "Data"], a:"Industri hari ini bergantung pada automasi, digital, robotik dan data."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah data penting dalam industri moden?", a:""}]},
@@ -1140,7 +1140,7 @@
 ]},
 {t:"Tema 18: Pentadbiran dan Politik",slides:[
 {kind:"opener",chap:"Tema 18 - Pentadbiran dan Politik",title:"Pentadbiran dan Politik",line:"Unit 35 Patriot Bangsa dan Unit 36 Pemimpin Berjasa, Negara Berjaya membincangkan tanggungjawab rakyat dan pemimpin."},
-{kind:"index",title:"Kandungan tema ini",items:["Patriot bangsa","Pemimpin berjasa","Sistem pentadbiran","Demokrasi berparlimen","Peranan rakyat","Ciri pemimpin baik","Pidato patriotik","Etika perbincangan"]},
+{kind:"index",title:"Kandungan bab ini",items:["Patriot bangsa","Pemimpin berjasa","Sistem pentadbiran","Demokrasi berparlimen","Peranan rakyat","Ciri pemimpin baik","Pidato patriotik","Etika perbincangan"]},
 {kind:"idea",title:"Patriot bangsa",line:"Patriotisme ditunjukkan melalui cinta negara dan tindakan yang bertanggungjawab.",d:{type:"parts",items:["Cinta akan negara","Hormat lambang negara","Patuh undang-undang","Sumbang tenaga"]}},
 {kind:"example", title:"Contoh berjawab", ex:{q:"Apakah empat cara menunjukkan patriotisme?", steps:["Cinta akan negara", "Hormat lambang negara", "Patuh undang-undang", "Sumbang tenaga"], a:"Patriotisme ditunjukkan melalui cinta negara, hormat lambang, patuh undang-undang dan sumbangan tenaga."}},
 {kind:"quiz", title:"Cuba sendiri", qs:[{q:"Mengapakah mematuhi undang-undang dianggap patriotik?", a:""}]},

@@ -2,7 +2,7 @@
  chapters:[
   {t:"Keluarga Bahagia Hidup Ceria", slides:[
    {kind:"opener", chap:"Unit 1", title:"Keluarga Bahagia Hidup Ceria", line:"Rumah yang penuh kasih sayang melahirkan anak yang ceria."},
-   {kind:"index", title:"Kandungan unit ini", items:["Tema kekeluargaan","Kosa kata","Memahami petikan","Kata nama am dan khas","Penjodoh bilangan","Menulis karangan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Tema kekeluargaan","Kosa kata","Memahami petikan","Kata nama am dan khas","Penjodoh bilangan","Menulis karangan"]},
    {kind:"idea", title:"Keluarga bahagia", line:"Keluarga bahagia saling menyayangi dan menghormati.", d:{type:"parts", items:["kasih sayang","hormat-menghormati","tanggungjawab","kerjasama"]}},
     {
      kind: "example",
@@ -518,13 +518,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["harmoni","hidup damai tanpa pergaduhan"],["prihatin","ambil berat akan keadaan orang lain"],["tersirat","maksud yang tidak ditulis"],["muafakat","persetujuan bersama"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat tentang keluarga bahagia menggunakan kata nama khas.", steps:["Pilih nama orang: Aisyah","Bina ayat pertama: Aisyah menyayangi keluarganya.","Pilih tempat: Taman Seri Indah","Bina ayat kedua: Keluarga Aisyah tinggal di Taman Seri Indah."], a:"Aisyah menyayangi keluarganya. Keluarga Aisyah tinggal di Taman Seri Indah."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah perbezaan kata nama am dan kata nama khas?",a:"Kata nama am merujuk secara umum, kata nama khas merujuk nama tertentu."},{q:"Berikan penjodoh bilangan untuk keluarga dan rumah.",a:"Sebuah keluarga dan sebuah rumah."},{q:"Apakah maksud tersirat?",a:"Maksud yang tidak ditulis tetapi boleh difahami."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["harmoni","hidup damai tanpa pergaduhan"],["prihatin","ambil berat akan keadaan orang lain"],["tersirat","maksud yang tidak ditulis"],["muafakat","persetujuan bersama"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat tentang keluarga bahagia menggunakan kata nama khas.", steps:["Pilih nama orang: Aisyah","Bina ayat pertama: Aisyah menyayangi keluarganya.","Pilih tempat: Taman Seri Indah","Bina ayat kedua: Keluarga Aisyah tinggal di Taman Seri Indah."], a:"Aisyah menyayangi keluarganya. Keluarga Aisyah tinggal di Taman Seri Indah."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah perbezaan kata nama am dan kata nama khas?",a:"Kata nama am merujuk secara umum, kata nama khas merujuk nama tertentu."},{q:"Berikan penjodoh bilangan untuk keluarga dan rumah.",a:"Sebuah keluarga dan sebuah rumah."},{q:"Apakah maksud tersirat?",a:"Maksud yang tidak ditulis tetapi boleh difahami."}]}
   ]},
   {t:"Keluarga Gembira Menjamin Kejayaan", slides:[
    {kind:"opener", chap:"Unit 2", title:"Keluarga Gembira Menjamin Kejayaan", line:"Dorongan keluarga membuka jalan kejayaan."},
-   {kind:"index", title:"Kandungan unit ini", items:["Sokongan keluarga","Kosa kata kejayaan","Kata kerja transitif","Membaca rencana","Menulis karangan fakta","Cita-cita"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Sokongan keluarga","Kosa kata kejayaan","Kata kerja transitif","Membaca rencana","Menulis karangan fakta","Cita-cita"]},
    {kind:"idea", title:"Sokongan keluarga", line:"Keluarga yang menyokong membantu anak berjaya.", d:{type:"parts", items:["dorongan","nasihat","doa","contoh"]}},
     {
      kind: "example",
@@ -1039,13 +1039,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["tekun","berterusan tanpa berputus asa"],["cemerlang","sangat baik"],["dorongan","galakan daripada orang lain"],["huraian","penjelasan lanjut"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Bina dua ayat transitif tentang keluarga yang menyokong.", steps:["Pilih subjek: Kakak","Pilih kata kerja transitif: menyiapkan","Tambah objek: kerja sekolah","Bina ayat kedua dengan kata kerja lain"], a:"Kakak menyiapkan kerja sekolah dengan tekun. Ibu menemani kakak belajar."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah kata kerja transitif?",a:"Kata kerja yang memerlukan objek."},{q:"Namakan empat bahagian karangan fakta.",a:"Pendahuluan, isi, isi kedua dan kesimpulan."},{q:"Apakah maksud peribahasa usaha tangga kejayaan?",a:"Kejayaan dicapai melalui usaha yang berterusan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["tekun","berterusan tanpa berputus asa"],["cemerlang","sangat baik"],["dorongan","galakan daripada orang lain"],["huraian","penjelasan lanjut"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Bina dua ayat transitif tentang keluarga yang menyokong.", steps:["Pilih subjek: Kakak","Pilih kata kerja transitif: menyiapkan","Tambah objek: kerja sekolah","Bina ayat kedua dengan kata kerja lain"], a:"Kakak menyiapkan kerja sekolah dengan tekun. Ibu menemani kakak belajar."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah kata kerja transitif?",a:"Kata kerja yang memerlukan objek."},{q:"Namakan empat bahagian karangan fakta.",a:"Pendahuluan, isi, isi kedua dan kesimpulan."},{q:"Apakah maksud peribahasa usaha tangga kejayaan?",a:"Kejayaan dicapai melalui usaha yang berterusan."}]}
   ]},
   {t:"Keluarga Angkat Kami Sepakat", slides:[
    {kind:"opener", chap:"Unit 3", title:"Keluarga Angkat Kami Sepakat", line:"Keluarga angkat mengajar erti kepedulian."},
-   {kind:"index", title:"Kandungan unit ini", items:["Program keluarga angkat","Kosa kata kerjasama","Kata ganti nama","Membaca laporan","Menulis laporan","Muafakat"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Program keluarga angkat","Kosa kata kerjasama","Kata ganti nama","Membaca laporan","Menulis laporan","Muafakat"]},
    {kind:"idea", title:"Keluarga angkat", line:"Keluarga angkat ialah keluarga yang menjaga kita sementara.", d:{type:"parts", items:["keluarga asal","keluarga angkat","kerjasama","kepedulian"]}},
     {
      kind: "example",
@@ -1595,13 +1595,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["sepakat","bersetuju bersama"],["toleransi","sikap bertolak ansur"],["gotong-royong","kerja bersama tanpa upah"],["laporan","tulisan tentang peristiwa"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat tentang gotong-royong menggunakan kata ganti nama diri.", steps:["Gunakan kami untuk kumpulan","Bina ayat pertama: Kami bergotong-royong membersihkan rumah.","Gunakan mereka untuk keluarga angkat","Bina ayat kedua: Mereka menyediakan makanan."], a:"Kami bergotong-royong membersihkan rumah. Mereka menyediakan makanan untuk kami."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud keluarga angkat?",a:"Keluarga yang menjaga kita untuk satu tempoh program."},{q:"Berikan tiga kata ganti nama diri.",a:"Saya, awak dan mereka."},{q:"Apakah maksud muafakat?",a:"Persetujuan bersama dalam sesuatu perkara."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["sepakat","bersetuju bersama"],["toleransi","sikap bertolak ansur"],["gotong-royong","kerja bersama tanpa upah"],["laporan","tulisan tentang peristiwa"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat tentang gotong-royong menggunakan kata ganti nama diri.", steps:["Gunakan kami untuk kumpulan","Bina ayat pertama: Kami bergotong-royong membersihkan rumah.","Gunakan mereka untuk keluarga angkat","Bina ayat kedua: Mereka menyediakan makanan."], a:"Kami bergotong-royong membersihkan rumah. Mereka menyediakan makanan untuk kami."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud keluarga angkat?",a:"Keluarga yang menjaga kita untuk satu tempoh program."},{q:"Berikan tiga kata ganti nama diri.",a:"Saya, awak dan mereka."},{q:"Apakah maksud muafakat?",a:"Persetujuan bersama dalam sesuatu perkara."}]}
   ]},
   {t:"Pelihara Kesihatan Diri", slides:[
    {kind:"opener", chap:"Unit 4", title:"Pelihara Kesihatan Diri", line:"Badan sihat bermula dengan pilihan harian."},
-   {kind:"index", title:"Kandungan unit ini", items:["Penjagaan kesihatan","Pemakanan seimbang","Kata adjektif","Membaca rencana kesihatan","Menulis karangan fakta","Senaman"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Penjagaan kesihatan","Pemakanan seimbang","Kata adjektif","Membaca rencana kesihatan","Menulis karangan fakta","Senaman"]},
    {kind:"idea", title:"Kesihatan diri", line:"Kesihatan perlu dijaga setiap hari.", d:{type:"parts", items:["makanan","senaman","tidur","kebersihan"]}},
     {
      kind: "example",
@@ -2150,13 +2150,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["obesiti","berat badan berlebihan"],["nutrisi","zat makanan yang diperlukan badan"],["imunisasi","perlindungan daripada penyakit"],["stamina","kekuatan untuk melakukan aktiviti"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Bina dua ayat menggunakan kata adjektif tentang pemakanan sihat.", steps:["Pilih kata adjektif: segar","Bina ayat pertama: Sayur segar baik untuk kesihatan.","Pilih kata adjektif kedua: seimbang","Bina ayat kedua: Pemakanan seimbang menjadikan badan cergas."], a:"Sayur segar baik untuk kesihatan. Pemakanan seimbang menjadikan badan cergas."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Namakan empat kelas makanan.",a:"Karbohidrat, protein, vitamin dan air."},{q:"Apakah perbezaan fakta dan pendapat?",a:"Fakta boleh disahkan, pendapat ialah pandangan."},{q:"Berapa lama kanak-kanak perlu tidur?",a:"Lapan hingga sepuluh jam sehari."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["obesiti","berat badan berlebihan"],["nutrisi","zat makanan yang diperlukan badan"],["imunisasi","perlindungan daripada penyakit"],["stamina","kekuatan untuk melakukan aktiviti"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Bina dua ayat menggunakan kata adjektif tentang pemakanan sihat.", steps:["Pilih kata adjektif: segar","Bina ayat pertama: Sayur segar baik untuk kesihatan.","Pilih kata adjektif kedua: seimbang","Bina ayat kedua: Pemakanan seimbang menjadikan badan cergas."], a:"Sayur segar baik untuk kesihatan. Pemakanan seimbang menjadikan badan cergas."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Namakan empat kelas makanan.",a:"Karbohidrat, protein, vitamin dan air."},{q:"Apakah perbezaan fakta dan pendapat?",a:"Fakta boleh disahkan, pendapat ialah pandangan."},{q:"Berapa lama kanak-kanak perlu tidur?",a:"Lapan hingga sepuluh jam sehari."}]}
   ]},
   {t:"Kebersihan Jadikan Amalan", slides:[
    {kind:"opener", chap:"Unit 5", title:"Kebersihan Jadikan Amalan", line:"Kebersihan dijaga, penyakit dijauhi."},
-   {kind:"index", title:"Kandungan unit ini", items:["Kebersihan diri","Kebersihan persekitaran","Kata perintah","Membaca prosedur","Menulis cara-cara","Amalan harian"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Kebersihan diri","Kebersihan persekitaran","Kata perintah","Membaca prosedur","Menulis cara-cara","Amalan harian"]},
    {kind:"idea", title:"Kebersihan diri", line:"Kebersihan diri menghalang penyakit.", d:{type:"parts", items:["mandi","gosok gigi","cuci tangan","potong kuku"]}},
     {
      kind: "example",
@@ -2707,13 +2707,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["higenik","bersih dan sihat"],["sanitasi","cara menjaga kebersihan"],["kuman","benda halus yang menyebabkan penyakit"],["prosedur","langkah-langkah melakukan sesuatu"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis tiga langkah mencuci tangan dengan betul.", steps:["Basahkan tangan dengan air.","Gosok dengan sabun selama dua puluh saat.","Bilas dan keringkan."], a:"Basahkan tangan, gosok dengan sabun, kemudian bilas dan keringkan."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah kata perintah?",a:"Kata yang menyuruh atau melarang."},{q:"Berikan tiga penanda urutan.",a:"Pertama, kedua dan akhir sekali."},{q:"Mengapa kebersihan penting?",a:"Untuk menghalang penyakit dan menjaga kesihatan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["higenik","bersih dan sihat"],["sanitasi","cara menjaga kebersihan"],["kuman","benda halus yang menyebabkan penyakit"],["prosedur","langkah-langkah melakukan sesuatu"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis tiga langkah mencuci tangan dengan betul.", steps:["Basahkan tangan dengan air.","Gosok dengan sabun selama dua puluh saat.","Bilas dan keringkan."], a:"Basahkan tangan, gosok dengan sabun, kemudian bilas dan keringkan."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah kata perintah?",a:"Kata yang menyuruh atau melarang."},{q:"Berikan tiga penanda urutan.",a:"Pertama, kedua dan akhir sekali."},{q:"Mengapa kebersihan penting?",a:"Untuk menghalang penyakit dan menjaga kesihatan."}]}
   ]},
   {t:"Minda Sihat Emosi Terjaga", slides:[
    {kind:"opener", chap:"Unit 6", title:"Minda Sihat Emosi Terjaga", line:"Hati yang tenang melahirkan fikiran yang jernih."},
-   {kind:"index", title:"Kandungan unit ini", items:["Kesihatan minda","Mengurus emosi","Kata hubung","Membaca cerita","Menulis pengalaman","Meminta bantuan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Kesihatan minda","Mengurus emosi","Kata hubung","Membaca cerita","Menulis pengalaman","Meminta bantuan"]},
    {kind:"idea", title:"Kesihatan minda", line:"Minda sihat bermaksud fikiran tenang dan positif.", d:{type:"parts", items:["tenang","positif","yakin","fokus"]}},
     {
      kind: "example",
@@ -3263,13 +3263,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["tekanan","perasaan tertekan kerana masalah"],["tenteram","tenang dan aman"],["empati","memahami perasaan orang lain"],["kaunselor","orang yang membantu masalah peribadi"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata hubung tentang mengurus emosi.", steps:["Pilih kata hubung: kerana","Bina ayat pertama: Saya bertenang kerana saya mahu berfikir.","Pilih kata hubung: supaya","Bina ayat kedua: Saya bercakap dengan ibu supaya hati saya tenang."], a:"Saya bertenang kerana saya mahu berfikir. Saya bercakap dengan ibu supaya hati saya tenang."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah empat langkah mengurus emosi?",a:"Kenal emosi, bernafas, fikir sebab dan cari jalan penyelesaian."},{q:"Berikan tiga kata hubung.",a:"Kerana, tetapi dan supaya."},{q:"Mengapa meminta bantuan penting?",a:"Kerana bantuan membantu kita menyelesaikan masalah dengan lebih baik."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["tekanan","perasaan tertekan kerana masalah"],["tenteram","tenang dan aman"],["empati","memahami perasaan orang lain"],["kaunselor","orang yang membantu masalah peribadi"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata hubung tentang mengurus emosi.", steps:["Pilih kata hubung: kerana","Bina ayat pertama: Saya bertenang kerana saya mahu berfikir.","Pilih kata hubung: supaya","Bina ayat kedua: Saya bercakap dengan ibu supaya hati saya tenang."], a:"Saya bertenang kerana saya mahu berfikir. Saya bercakap dengan ibu supaya hati saya tenang."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah empat langkah mengurus emosi?",a:"Kenal emosi, bernafas, fikir sebab dan cari jalan penyelesaian."},{q:"Berikan tiga kata hubung.",a:"Kerana, tetapi dan supaya."},{q:"Mengapa meminta bantuan penting?",a:"Kerana bantuan membantu kita menyelesaikan masalah dengan lebih baik."}]}
   ]},
   {t:"Jaga Diri Selalu", slides:[
    {kind:"opener", chap:"Unit 7", title:"Jaga Diri Selalu", line:"Berhati-hati di mana-mana, selamat di mana jua."},
-   {kind:"index", title:"Kandungan unit ini", items:["Keselamatan diri","Kata sendi nama","Membaca berita","Menulis berita","Orang yang boleh dihubungi","Tindakan kecemasan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Keselamatan diri","Kata sendi nama","Membaca berita","Menulis berita","Orang yang boleh dihubungi","Tindakan kecemasan"]},
    {kind:"idea", title:"Keselamatan diri", line:"Keselamatan diri bermula dengan kesedaran.", d:{type:"parts", items:["rumah","sekolah","jalan raya","tempat awam"]}},
     {
      kind: "example",
@@ -3818,13 +3818,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["kata sendi","kata yang menunjukkan tempat, masa atau arah"],["pasif","ayat yang menekankan perbuatan"],["jejantas","jambatan untuk pejalan kaki"],["kecemasan","keadaan bahaya yang mendesak"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tukar ayat aktif ini kepada ayat pasif: Penunggang motosikal itu memakai topi keledar.", steps:["Kenal pasti objek: topi keledar","Letakkan objek di hadapan","Gunakan kata kerja pasif: dipakai","Nyatakan pelaku dengan oleh"], a:"Topi keledar dipakai oleh penunggang motosikal itu."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Berikan empat kata sendi nama.",a:"Di, ke, dari dan pada."},{q:"Apakah nombor kecemasan di Malaysia?",a:"999."},{q:"Apakah perbezaan ayat aktif dan ayat pasif?",a:"Ayat aktif menekankan pelaku, ayat pasif menekankan perbuatan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["kata sendi","kata yang menunjukkan tempat, masa atau arah"],["pasif","ayat yang menekankan perbuatan"],["jejantas","jambatan untuk pejalan kaki"],["kecemasan","keadaan bahaya yang mendesak"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tukar ayat aktif ini kepada ayat pasif: Penunggang motosikal itu memakai topi keledar.", steps:["Kenal pasti objek: topi keledar","Letakkan objek di hadapan","Gunakan kata kerja pasif: dipakai","Nyatakan pelaku dengan oleh"], a:"Topi keledar dipakai oleh penunggang motosikal itu."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Berikan empat kata sendi nama.",a:"Di, ke, dari dan pada."},{q:"Apakah nombor kecemasan di Malaysia?",a:"999."},{q:"Apakah perbezaan ayat aktif dan ayat pasif?",a:"Ayat aktif menekankan pelaku, ayat pasif menekankan perbuatan."}]}
   ]},
   {t:"Keselamatan Tanggungjawab Kita", slides:[
    {kind:"opener", chap:"Unit 8", title:"Keselamatan Tanggungjawab Kita", line:"Selamat di jalan raya bermula dengan sikap kita."},
-   {kind:"index", title:"Kandungan unit ini", items:["Keselamatan jalan raya","Peraturan dan tanda","Imbuhan ter-","Membaca notis","Menulis surat rasmi","Kempen keselamatan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Keselamatan jalan raya","Peraturan dan tanda","Imbuhan ter-","Membaca notis","Menulis surat rasmi","Kempen keselamatan"]},
    {kind:"idea", title:"Keselamatan jalan raya", line:"Kemalangan boleh dielakkan dengan mematuhi peraturan.", d:{type:"parts", items:["pejalan kaki","penunggang","pemandu","bas sekolah"]}},
     {
      kind: "example",
@@ -4372,13 +4372,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["imbuhan","huruf yang ditambah pada kata dasar"],["notis","makluman rasmi yang ringkas"],["rasmi","berkaitan urusan kerajaan atau organisasi"],["amaran","peringatan tentang bahaya"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan imbuhan ter- tentang kemalangan.", steps:["Pilih kata dasar: jatuh","Bina ayat pertama: Budak itu terjatuh di tepi jalan.","Pilih kata dasar: pandang","Bina ayat kedua: Dia terpandang bas yang datang."], a:"Budak itu terjatuh di tepi jalan. Dia terpandang bas yang datang."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah dua maksud imbuhan ter-?",a:"Sudah berlaku atau tidak sengaja, dan paling."},{q:"Namakan tiga bahagian surat rasmi.",a:"Alamat, tarikh dan isi surat."},{q:"Mengapa peraturan jalan raya penting?",a:"Untuk melindungi semua pengguna jalan raya."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["imbuhan","huruf yang ditambah pada kata dasar"],["notis","makluman rasmi yang ringkas"],["rasmi","berkaitan urusan kerajaan atau organisasi"],["amaran","peringatan tentang bahaya"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan imbuhan ter- tentang kemalangan.", steps:["Pilih kata dasar: jatuh","Bina ayat pertama: Budak itu terjatuh di tepi jalan.","Pilih kata dasar: pandang","Bina ayat kedua: Dia terpandang bas yang datang."], a:"Budak itu terjatuh di tepi jalan. Dia terpandang bas yang datang."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah dua maksud imbuhan ter-?",a:"Sudah berlaku atau tidak sengaja, dan paling."},{q:"Namakan tiga bahagian surat rasmi.",a:"Alamat, tarikh dan isi surat."},{q:"Mengapa peraturan jalan raya penting?",a:"Untuk melindungi semua pengguna jalan raya."}]}
   ]},
   {t:"Cakna di Mana-mana", slides:[
    {kind:"opener", chap:"Unit 9", title:"Cakna di Mana-mana", line:"Prihatin terhadap orang di sekeliling kita."},
-   {kind:"index", title:"Kandungan unit ini", items:["Sikap prihatin","Membantu jiran","Kata akronim","Membaca iklan","Menulis surat kiriman tidak rasmi","Kempen komuniti"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Sikap prihatin","Membantu jiran","Kata akronim","Membaca iklan","Menulis surat kiriman tidak rasmi","Kempen komuniti"]},
    {kind:"idea", title:"Apa itu cakna", line:"Cakna bermaksud ambil berat dan peduli.", d:{type:"parts", items:["melihat","mendengar","membantu","menghulur"]}},
     {
      kind: "example",
@@ -4929,13 +4929,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["cakna","ambil berat akan keadaan orang lain"],["akronim","singkatan daripada huruf awal"],["ikhlas","tulus tanpa mengharap balasan"],["komuniti","penduduk dalam satu kawasan"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat tentang membantu jiran menggunakan kata akronim.", steps:["Pilih akronim: DBKL","Bina ayat pertama: Kami mengadu kepada DBKL tentang lampu jalan.","Pilih akronim: MARA","Bina ayat kedua: Abang memohon bantuan MARA untuk belajar."], a:"Kami mengadu kepada DBKL tentang lampu jalan. Abang memohon bantuan MARA untuk belajar."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud cakna?",a:"Ambil berat dan peduli akan keadaan orang lain."},{q:"Apakah akronim?",a:"Singkatan yang dibentuk daripada huruf awal beberapa perkataan."},{q:"Berikan dua cara membantu jiran yang sakit.",a:"Menghantar makanan dan menemani mereka."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["cakna","ambil berat akan keadaan orang lain"],["akronim","singkatan daripada huruf awal"],["ikhlas","tulus tanpa mengharap balasan"],["komuniti","penduduk dalam satu kawasan"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat tentang membantu jiran menggunakan kata akronim.", steps:["Pilih akronim: DBKL","Bina ayat pertama: Kami mengadu kepada DBKL tentang lampu jalan.","Pilih akronim: MARA","Bina ayat kedua: Abang memohon bantuan MARA untuk belajar."], a:"Kami mengadu kepada DBKL tentang lampu jalan. Abang memohon bantuan MARA untuk belajar."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud cakna?",a:"Ambil berat dan peduli akan keadaan orang lain."},{q:"Apakah akronim?",a:"Singkatan yang dibentuk daripada huruf awal beberapa perkataan."},{q:"Berikan dua cara membantu jiran yang sakit.",a:"Menghantar makanan dan menemani mereka."}]}
   ]},
   {t:"Bersatu Hati Hidup Harmoni", slides:[
    {kind:"opener", chap:"Unit 10", title:"Bersatu Hati Hidup Harmoni", line:"Bersatu kita kuat, bercerai kita lemah."},
-   {kind:"index", title:"Kandungan unit ini", items:["Perpaduan kaum","Kata majmuk","Membaca pantun","Menulis karangan peribahasa","Toleransi","Aktiviti perpaduan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Perpaduan kaum","Kata majmuk","Membaca pantun","Menulis karangan peribahasa","Toleransi","Aktiviti perpaduan"]},
    {kind:"idea", title:"Perpaduan kaum", line:"Perpaduan menjadikan negara aman.", d:{type:"parts", items:["saling hormat","bertolak ansur","bekerjasama","bersefahaman"]}},
     {
      kind: "example",
@@ -5484,13 +5484,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["toleransi","sikap bertolak ansur"],["pembayang","bahagian awal pantun"],["prasangka","sangkaan buruk tanpa bukti"],["harmoni","hidup aman dan damai"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata majmuk tentang perpaduan.", steps:["Pilih kata majmuk: gotong-royong","Bina ayat pertama: Gotong-royong mengeratkan hubungan jiran.","Pilih kata majmuk: salah faham","Bina ayat kedua: Salah faham dapat diselesaikan melalui perbincangan."], a:"Gotong-royong mengeratkan hubungan jiran. Salah faham dapat diselesaikan melalui perbincangan."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah kata majmuk?",a:"Kata yang terbentuk daripada gabungan dua kata atau lebih."},{q:"Namakan empat bahagian pantun.",a:"Pembayang, maksud, rima dan nasihat."},{q:"Bagaimana perpaduan dapat dikekalkan?",a:"Dengan toleransi, hormat-menghormati dan kerjasama."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["toleransi","sikap bertolak ansur"],["pembayang","bahagian awal pantun"],["prasangka","sangkaan buruk tanpa bukti"],["harmoni","hidup aman dan damai"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata majmuk tentang perpaduan.", steps:["Pilih kata majmuk: gotong-royong","Bina ayat pertama: Gotong-royong mengeratkan hubungan jiran.","Pilih kata majmuk: salah faham","Bina ayat kedua: Salah faham dapat diselesaikan melalui perbincangan."], a:"Gotong-royong mengeratkan hubungan jiran. Salah faham dapat diselesaikan melalui perbincangan."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah kata majmuk?",a:"Kata yang terbentuk daripada gabungan dua kata atau lebih."},{q:"Namakan empat bahagian pantun.",a:"Pembayang, maksud, rima dan nasihat."},{q:"Bagaimana perpaduan dapat dikekalkan?",a:"Dengan toleransi, hormat-menghormati dan kerjasama."}]}
   ]},
   {t:"Masyarakat Sepakat", slides:[
    {kind:"opener", chap:"Unit 11", title:"Masyarakat Sepakat", line:"Masyarakat majmuk yang sepakat hidup tenang."},
-   {kind:"index", title:"Kandungan unit ini", items:["Masyarakat majmuk","Penjodoh bilangan","Membaca dialog","Menulis dialog","Bekerjasama","Kepimpinan komuniti"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Masyarakat majmuk","Penjodoh bilangan","Membaca dialog","Menulis dialog","Bekerjasama","Kepimpinan komuniti"]},
    {kind:"idea", title:"Masyarakat majmuk", line:"Malaysia mempunyai masyarakat majmuk yang berbilang kaum.", d:{type:"parts", items:["Melayu","Cina","India","bumiputera Sabah dan Sarawak"]}},
     {
      kind: "example",
@@ -6038,13 +6038,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["majmuk","terdiri daripada pelbagai kaum"],["penjodoh bilangan","kata yang menerangkan bilangan"],["mesyuarat","perbincangan untuk membuat keputusan"],["sepakat","bersetuju bersama"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan penjodoh bilangan yang betul.", steps:["Pilih kata nama: rumah","Bina ayat pertama: Kami tinggal di sebuah rumah.","Pilih kata nama: pokok","Bina ayat kedua: Sebatang pokok tumbang di tepi jalan."], a:"Kami tinggal di sebuah rumah. Sebatang pokok tumbang di tepi jalan."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Berikan penjodoh bilangan untuk guru dan kertas.",a:"Seorang guru dan sehelai kertas."},{q:"Apakah dua bahagian dialog?",a:"Penutur dan isi perbualan."},{q:"Bagaimana konflik diselesaikan?",a:"Melalui perbincangan dan sikap bertolak ansur."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["majmuk","terdiri daripada pelbagai kaum"],["penjodoh bilangan","kata yang menerangkan bilangan"],["mesyuarat","perbincangan untuk membuat keputusan"],["sepakat","bersetuju bersama"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan penjodoh bilangan yang betul.", steps:["Pilih kata nama: rumah","Bina ayat pertama: Kami tinggal di sebuah rumah.","Pilih kata nama: pokok","Bina ayat kedua: Sebatang pokok tumbang di tepi jalan."], a:"Kami tinggal di sebuah rumah. Sebatang pokok tumbang di tepi jalan."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Berikan penjodoh bilangan untuk guru dan kertas.",a:"Seorang guru dan sehelai kertas."},{q:"Apakah dua bahagian dialog?",a:"Penutur dan isi perbualan."},{q:"Bagaimana konflik diselesaikan?",a:"Melalui perbincangan dan sikap bertolak ansur."}]}
   ]},
   {t:"Seia Sekata Sehati Sejiwa", slides:[
    {kind:"opener", chap:"Unit 12", title:"Seia Sekata Sehati Sejiwa", line:"Satu suara, satu hati, satu matlamat."},
-   {kind:"index", title:"Kandungan unit ini", items:["Muafakat","Ayat aktif dan pasif","Membaca puisi","Menulis puisi","Peranan pemimpin","Satu Malaysia"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Muafakat","Ayat aktif dan pasif","Membaca puisi","Menulis puisi","Peranan pemimpin","Satu Malaysia"]},
    {kind:"idea", title:"Apa itu seia sekata", line:"Seia sekata bermaksud bersetuju dengan satu suara.", d:{type:"parts", items:["setuju","bekerjasama","percaya","bersatu"]}},
     {
      kind: "example",
@@ -6595,13 +6595,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["muafakat","persetujuan bersama"],["kiasan","bahasa yang tidak bermaksud lurus"],["intonasi","tinggi rendah suara"],["wawasan","pandangan jauh ke hadapan"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tukar ayat ini kepada ayat pasif: Penduduk mengadakan majlis rumah terbuka.", steps:["Cari objek: majlis rumah terbuka","Letakkan di hadapan","Tukar kata kerja: diadakan","Tambah oleh penduduk"], a:"Majlis rumah terbuka diadakan oleh penduduk."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud seia sekata?",a:"Bersetuju dengan satu suara atau pendapat."},{q:"Tukar kepada ayat aktif: Buku itu ditulis oleh Aminah.",a:"Aminah menulis buku itu."},{q:"Namakan tiga ciri pemimpin yang baik.",a:"Adil, amanah dan prihatin."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["muafakat","persetujuan bersama"],["kiasan","bahasa yang tidak bermaksud lurus"],["intonasi","tinggi rendah suara"],["wawasan","pandangan jauh ke hadapan"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tukar ayat ini kepada ayat pasif: Penduduk mengadakan majlis rumah terbuka.", steps:["Cari objek: majlis rumah terbuka","Letakkan di hadapan","Tukar kata kerja: diadakan","Tambah oleh penduduk"], a:"Majlis rumah terbuka diadakan oleh penduduk."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud seia sekata?",a:"Bersetuju dengan satu suara atau pendapat."},{q:"Tukar kepada ayat aktif: Buku itu ditulis oleh Aminah.",a:"Aminah menulis buku itu."},{q:"Namakan tiga ciri pemimpin yang baik.",a:"Adil, amanah dan prihatin."}]}
   ]},
   {t:"Aku Berintegriti", slides:[
    {kind:"opener", chap:"Unit 13", title:"Aku Berintegriti", line:"Jujur walau tiada sesiapa melihat."},
-   {kind:"index", title:"Kandungan unit ini", items:["Maksud integriti","Contoh amalan","Kata pemeri","Membaca rencana","Menulis karangan pendapat","Amanah"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Maksud integriti","Contoh amalan","Kata pemeri","Membaca rencana","Menulis karangan pendapat","Amanah"]},
    {kind:"idea", title:"Apa itu integriti", line:"Integriti bermaksud jujur dan berpegang pada nilai baik.", d:{type:"parts", items:["jujur","amanah","bertanggungjawab","konsisten"]}},
     {
      kind: "example",
@@ -7151,13 +7151,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["integriti","sikap jujur dan berpegang pada nilai"],["amanah","boleh dipercayai"],["kata pemeri","kata yang menghubungkan subjek dengan predikat"],["hujah","alasan untuk menyokong pendapat"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata pemeri.", steps:["Gunakan ialah dengan kata nama","Bina ayat pertama: Aiman ialah murid yang jujur.","Gunakan adalah dengan frasa adjektif","Bina ayat kedua: Kejujuran adalah penting dalam hidup."], a:"Aiman ialah murid yang jujur. Kejujuran adalah penting dalam hidup."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud integriti?",a:"Sikap jujur dan berpegang pada nilai yang baik."},{q:"Bila kita menggunakan ialah dan adalah?",a:"Ialah untuk kata nama, adalah untuk frasa adjektif atau keterangan."},{q:"Berikan dua contoh amalan integriti di sekolah.",a:"Tidak meniru dan memulangkan barang yang dijumpai."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["integriti","sikap jujur dan berpegang pada nilai"],["amanah","boleh dipercayai"],["kata pemeri","kata yang menghubungkan subjek dengan predikat"],["hujah","alasan untuk menyokong pendapat"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata pemeri.", steps:["Gunakan ialah dengan kata nama","Bina ayat pertama: Aiman ialah murid yang jujur.","Gunakan adalah dengan frasa adjektif","Bina ayat kedua: Kejujuran adalah penting dalam hidup."], a:"Aiman ialah murid yang jujur. Kejujuran adalah penting dalam hidup."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud integriti?",a:"Sikap jujur dan berpegang pada nilai yang baik."},{q:"Bila kita menggunakan ialah dan adalah?",a:"Ialah untuk kata nama, adalah untuk frasa adjektif atau keterangan."},{q:"Berikan dua contoh amalan integriti di sekolah.",a:"Tidak meniru dan memulangkan barang yang dijumpai."}]}
   ]},
   {t:"Sekolah Berintegriti Murid Cemerlang", slides:[
    {kind:"opener", chap:"Unit 14", title:"Sekolah Berintegriti Murid Cemerlang", line:"Peraturan dijaga, nama sekolah dijulang."},
-   {kind:"index", title:"Kandungan unit ini", items:["Peraturan sekolah","Imbuhan peN-","Membaca peraturan","Menulis peraturan kelas","Kepimpinan murid","Disiplin"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Peraturan sekolah","Imbuhan peN-","Membaca peraturan","Menulis peraturan kelas","Kepimpinan murid","Disiplin"]},
    {kind:"idea", title:"Peraturan sekolah", line:"Peraturan menjaga keselamatan dan ketenteraman.", d:{type:"parts", items:["kehadiran","pakaian","kebersihan","kelakuan"]}},
     {
      kind: "example",
@@ -7707,13 +7707,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["disiplin","kawalan diri terhadap peraturan"],["pengawas","murid yang menjaga disiplin"],["imbuhan","huruf yang ditambah pada kata dasar"],["beradab","bersopan santun"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata nama berimbuhan peN-.", steps:["Pilih kata dasar: baca","Bina ayat pertama: Pembaca buku itu ramai.","Pilih kata dasar: jaga","Bina ayat kedua: Penjaga sekolah membantu murid."], a:"Pembaca buku itu ramai. Penjaga sekolah membantu murid."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah fungsi imbuhan peN-?",a:"Membentuk kata nama daripada kata kerja."},{q:"Namakan tiga peraturan sekolah.",a:"Hadir awal, berpakaian kemas dan menjaga kebersihan."},{q:"Mengapa peraturan penting?",a:"Untuk keselamatan dan ketenteraman semua murid."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["disiplin","kawalan diri terhadap peraturan"],["pengawas","murid yang menjaga disiplin"],["imbuhan","huruf yang ditambah pada kata dasar"],["beradab","bersopan santun"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata nama berimbuhan peN-.", steps:["Pilih kata dasar: baca","Bina ayat pertama: Pembaca buku itu ramai.","Pilih kata dasar: jaga","Bina ayat kedua: Penjaga sekolah membantu murid."], a:"Pembaca buku itu ramai. Penjaga sekolah membantu murid."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah fungsi imbuhan peN-?",a:"Membentuk kata nama daripada kata kerja."},{q:"Namakan tiga peraturan sekolah.",a:"Hadir awal, berpakaian kemas dan menjaga kebersihan."},{q:"Mengapa peraturan penting?",a:"Untuk keselamatan dan ketenteraman semua murid."}]}
   ]},
   {t:"Rakyat Berintegriti", slides:[
    {kind:"opener", chap:"Unit 15", title:"Rakyat Berintegriti", line:"Negara maju bermula dengan rakyat yang jujur."},
-   {kind:"index", title:"Kandungan unit ini", items:["Integriti dalam masyarakat","Kata ganda","Membaca berita","Menulis surat aduan","Rasuah","Tanggungjawab bersama"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Integriti dalam masyarakat","Kata ganda","Membaca berita","Menulis surat aduan","Rasuah","Tanggungjawab bersama"]},
    {kind:"idea", title:"Integriti dalam masyarakat", line:"Masyarakat jujur membina negara yang kuat.", d:{type:"parts", items:["jujur","adil","bertanggungjawab","patuh undang-undang"]}},
     {
      kind: "example",
@@ -8262,13 +8262,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["rasuah","pemberian haram untuk layanan istimewa"],["kata ganda","kata yang diulang"],["aduan","laporan tentang masalah"],["integriti","sikap jujur dan berprinsip"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata ganda berimbuhan.", steps:["Pilih kata ganda: tolong-menolong","Bina ayat pertama: Penduduk tolong-menolong membersihkan surau.","Pilih kata ganda: kunjung-mengunjung","Bina ayat kedua: Kami kunjung-mengunjung pada hari raya."], a:"Penduduk tolong-menolong membersihkan surau. Kami kunjung-mengunjung pada hari raya."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Berikan tiga jenis kata ganda.",a:"Kata ganda penuh, separa dan berimbuhan."},{q:"Apakah maksud rasuah?",a:"Pemberian untuk mendapat layanan istimewa secara salah."},{q:"Bagaimana rakyat dapat menunjukkan integriti?",a:"Dengan jujur, mematuhi undang-undang dan menolak rasuah."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["rasuah","pemberian haram untuk layanan istimewa"],["kata ganda","kata yang diulang"],["aduan","laporan tentang masalah"],["integriti","sikap jujur dan berprinsip"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata ganda berimbuhan.", steps:["Pilih kata ganda: tolong-menolong","Bina ayat pertama: Penduduk tolong-menolong membersihkan surau.","Pilih kata ganda: kunjung-mengunjung","Bina ayat kedua: Kami kunjung-mengunjung pada hari raya."], a:"Penduduk tolong-menolong membersihkan surau. Kami kunjung-mengunjung pada hari raya."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Berikan tiga jenis kata ganda.",a:"Kata ganda penuh, separa dan berimbuhan."},{q:"Apakah maksud rasuah?",a:"Pemberian untuk mendapat layanan istimewa secara salah."},{q:"Bagaimana rakyat dapat menunjukkan integriti?",a:"Dengan jujur, mematuhi undang-undang dan menolak rasuah."}]}
   ]},
   {t:"Warisan dan Adat", slides:[
    {kind:"opener", chap:"Unit 16", title:"Warisan dan Adat", line:"Warisan dijaga, adat dihormati."},
-   {kind:"index", title:"Kandungan unit ini", items:["Warisan budaya","Adat resam","Kata bilangan","Membaca cerita rakyat","Menulis ringkasan","Menghargai warisan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Warisan budaya","Adat resam","Kata bilangan","Membaca cerita rakyat","Menulis ringkasan","Menghargai warisan"]},
    {kind:"idea", title:"Apa itu warisan", line:"Warisan ialah sesuatu yang diwarisi daripada generasi lalu.", d:{type:"parts", items:["bangunan","tarian","pakaian","makanan"]}},
     {
      kind: "example",
@@ -8817,13 +8817,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["warisan","sesuatu yang diwarisi dari generasi lalu"],["adat","amalan turun-temurun"],["ringkasan","versi pendek sesuatu teks"],["kata bilangan","kata yang menyatakan jumlah"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata bilangan.", steps:["Pilih kata bilangan: beberapa","Bina ayat pertama: Beberapa orang murid menyertai pertandingan.","Pilih kata bilangan: setiap","Bina ayat kedua: Setiap keluarga mengamalkan adat ini."], a:"Beberapa orang murid menyertai pertandingan. Setiap keluarga mengamalkan adat ini."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud warisan?",a:"Sesuatu yang diwarisi daripada generasi terdahulu."},{q:"Namakan tiga contoh warisan budaya.",a:"Tarian, pakaian dan makanan tradisional."},{q:"Bagaimana ringkasan yang baik ditulis?",a:"Dengan mengekalkan isi utama dan membuang butiran kecil."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["warisan","sesuatu yang diwarisi dari generasi lalu"],["adat","amalan turun-temurun"],["ringkasan","versi pendek sesuatu teks"],["kata bilangan","kata yang menyatakan jumlah"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata bilangan.", steps:["Pilih kata bilangan: beberapa","Bina ayat pertama: Beberapa orang murid menyertai pertandingan.","Pilih kata bilangan: setiap","Bina ayat kedua: Setiap keluarga mengamalkan adat ini."], a:"Beberapa orang murid menyertai pertandingan. Setiap keluarga mengamalkan adat ini."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud warisan?",a:"Sesuatu yang diwarisi daripada generasi terdahulu."},{q:"Namakan tiga contoh warisan budaya.",a:"Tarian, pakaian dan makanan tradisional."},{q:"Bagaimana ringkasan yang baik ditulis?",a:"Dengan mengekalkan isi utama dan membuang butiran kecil."}]}
   ]},
   {t:"Permainan Tradisional", slides:[
    {kind:"opener", chap:"Unit 17", title:"Permainan Tradisional", line:"Permainan lama mengajar kita bermain dengan adil."},
-   {kind:"index", title:"Kandungan unit ini", items:["Permainan tradisional","Imbuhan -kan dan -i","Membaca arahan","Menulis cara bermain","Sukan rakyat","Semangat kesukanan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Permainan tradisional","Imbuhan -kan dan -i","Membaca arahan","Menulis cara bermain","Sukan rakyat","Semangat kesukanan"]},
    {kind:"idea", title:"Permainan tradisional", line:"Permainan ini diwarisi daripada nenek moyang kita.", d:{type:"parts", items:["congkak","sepak takraw","gasing","wau"]}},
     {
      kind: "example",
@@ -9372,13 +9372,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["tradisional","diwarisi sejak dahulu"],["imbuhan","huruf tambahan pada kata dasar"],["kesukanan","semangat yang baik dalam sukan"],["peraturan","undang-undang kecil dalam permainan"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata kerja berimbuhan -kan dan -i.", steps:["Pilih kata dasar: lengkap","Bina ayat pertama: Pasukan kami melengkapkan pemain.","Pilih kata dasar: hias","Bina ayat kedua: Kami menghiasi gelanggang."], a:"Pasukan kami melengkapkan pemain. Kami menghiasi gelanggang."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Namakan tiga permainan tradisional.",a:"Congkak, gasing dan wau."},{q:"Apakah faedah permainan tradisional?",a:"Menyihatkan badan, mengajar kerjasama dan kesabaran."},{q:"Bagaimana arahan permainan ditulis?",a:"Langkah demi langkah dengan ayat perintah yang jelas."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["tradisional","diwarisi sejak dahulu"],["imbuhan","huruf tambahan pada kata dasar"],["kesukanan","semangat yang baik dalam sukan"],["peraturan","undang-undang kecil dalam permainan"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata kerja berimbuhan -kan dan -i.", steps:["Pilih kata dasar: lengkap","Bina ayat pertama: Pasukan kami melengkapkan pemain.","Pilih kata dasar: hias","Bina ayat kedua: Kami menghiasi gelanggang."], a:"Pasukan kami melengkapkan pemain. Kami menghiasi gelanggang."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Namakan tiga permainan tradisional.",a:"Congkak, gasing dan wau."},{q:"Apakah faedah permainan tradisional?",a:"Menyihatkan badan, mengajar kerjasama dan kesabaran."},{q:"Bagaimana arahan permainan ditulis?",a:"Langkah demi langkah dengan ayat perintah yang jelas."}]}
   ]},
   {t:"Warna-warni Budaya, Seni dan Estetika", slides:[
    {kind:"opener", chap:"Unit 18", title:"Warna-warni Budaya, Seni dan Estetika", line:"Seni menghiasi hidup dan menyatukan kita."},
-   {kind:"index", title:"Kandungan unit ini", items:["Seni dan estetika","Simpulan bahasa","Membaca ulasan","Menulis ulasan","Seni persembahan","Menghargai seni"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Seni dan estetika","Simpulan bahasa","Membaca ulasan","Menulis ulasan","Seni persembahan","Menghargai seni"]},
    {kind:"idea", title:"Apa itu estetika", line:"Estetika ialah nilai keindahan dalam seni.", d:{type:"parts", items:["warna","bentuk","bunyi","gerakan"]}},
     {
      kind: "example",
@@ -9929,13 +9929,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["estetika","nilai keindahan"],["simpulan bahasa","ungkapan ringkas bermakna khusus"],["ulasan","pendapat tentang sesuatu karya"],["kolaj","gambar tampalan daripada bahan"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan simpulan bahasa.", steps:["Pilih simpulan bahasa: ringan tulang","Bina ayat pertama: Kakak ringan tulang di rumah.","Pilih simpulan bahasa: buah tangan","Bina ayat kedua: Ayah membawa buah tangan dari Melaka."], a:"Kakak ringan tulang di rumah. Ayah membawa buah tangan dari Melaka."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud estetika?",a:"Nilai keindahan dalam seni."},{q:"Berikan dua simpulan bahasa dan maksudnya.",a:"Buah tangan bermaksud hadiah, ringan tulang bermaksud rajin."},{q:"Bagaimana ulasan yang baik ditulis?",a:"Seimbang antara kekuatan dan kelemahan, serta sopan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["estetika","nilai keindahan"],["simpulan bahasa","ungkapan ringkas bermakna khusus"],["ulasan","pendapat tentang sesuatu karya"],["kolaj","gambar tampalan daripada bahan"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan simpulan bahasa.", steps:["Pilih simpulan bahasa: ringan tulang","Bina ayat pertama: Kakak ringan tulang di rumah.","Pilih simpulan bahasa: buah tangan","Bina ayat kedua: Ayah membawa buah tangan dari Melaka."], a:"Kakak ringan tulang di rumah. Ayah membawa buah tangan dari Melaka."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud estetika?",a:"Nilai keindahan dalam seni."},{q:"Berikan dua simpulan bahasa dan maksudnya.",a:"Buah tangan bermaksud hadiah, ringan tulang bermaksud rajin."},{q:"Bagaimana ulasan yang baik ditulis?",a:"Seimbang antara kekuatan dan kelemahan, serta sopan."}]}
   ]},
   {t:"Sains dalam Kehidupan", slides:[
    {kind:"opener", chap:"Unit 19", title:"Sains dalam Kehidupan", line:"Sains menjawab soalan harian kita."},
-   {kind:"index", title:"Kandungan unit ini", items:["Sains di sekeliling kita","Kata hubung sebab dan akibat","Membaca laporan eksperimen","Menulis laporan","Penyiasatan","Sikap saintifik"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Sains di sekeliling kita","Kata hubung sebab dan akibat","Membaca laporan eksperimen","Menulis laporan","Penyiasatan","Sikap saintifik"]},
    {kind:"idea", title:"Sains di sekeliling kita", line:"Sains ada dalam dapur, taman dan badan kita.", d:{type:"parts", items:["makanan","tumbuhan","cuaca","tenaga"]}},
     {
      kind: "example",
@@ -10484,13 +10484,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["penyiasatan","kajian untuk mencari jawapan"],["data","maklumat yang dikumpul"],["kesimpulan","keputusan akhir daripada data"],["eksperimen","ujian untuk menguji idea"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata hubung sebab dan akibat.", steps:["Pilih kata hubung: kerana","Bina ayat pertama: Pokok itu tumbang kerana angin kuat.","Pilih kata hubung: oleh itu","Bina ayat kedua: Data tidak lengkap, oleh itu ujian diulang."], a:"Pokok itu tumbang kerana angin kuat. Data tidak lengkap, oleh itu ujian diulang."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Namakan empat bahagian laporan eksperimen.",a:"Tujuan, bahan, langkah dan keputusan."},{q:"Mengapa kesimpulan mesti berdasarkan data?",a:"Supaya keputusan itu benar dan boleh dipercayai."},{q:"Berikan tiga sikap saintifik.",a:"Teliti, jujur dan sabar."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["penyiasatan","kajian untuk mencari jawapan"],["data","maklumat yang dikumpul"],["kesimpulan","keputusan akhir daripada data"],["eksperimen","ujian untuk menguji idea"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata hubung sebab dan akibat.", steps:["Pilih kata hubung: kerana","Bina ayat pertama: Pokok itu tumbang kerana angin kuat.","Pilih kata hubung: oleh itu","Bina ayat kedua: Data tidak lengkap, oleh itu ujian diulang."], a:"Pokok itu tumbang kerana angin kuat. Data tidak lengkap, oleh itu ujian diulang."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Namakan empat bahagian laporan eksperimen.",a:"Tujuan, bahan, langkah dan keputusan."},{q:"Mengapa kesimpulan mesti berdasarkan data?",a:"Supaya keputusan itu benar dan boleh dipercayai."},{q:"Berikan tiga sikap saintifik.",a:"Teliti, jujur dan sabar."}]}
   ]},
   {t:"Teknologi Hari Ini", slides:[
    {kind:"opener", chap:"Unit 20", title:"Teknologi Hari Ini", line:"Teknologi memudahkan hidup, jika digunakan dengan bijak."},
-   {kind:"index", title:"Kandungan unit ini", items:["Alat teknologi","Kata istilah","Membaca manual","Menulis manual","Teknologi dan keselamatan","Etika penggunaan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Alat teknologi","Kata istilah","Membaca manual","Menulis manual","Teknologi dan keselamatan","Etika penggunaan"]},
    {kind:"idea", title:"Alat teknologi harian", line:"Banyak alat membantu kerja harian.", d:{type:"parts", items:["telefon","komputer","mesin basuh","kereta"]}},
     {
      kind: "example",
@@ -11039,13 +11039,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["aplikasi","program dalam telefon atau komputer"],["manual","buku panduan penggunaan"],["etika","peraturan tingkah laku yang baik"],["privasi","hak peribadi seseorang"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan istilah teknologi.", steps:["Pilih istilah: aplikasi","Bina ayat pertama: Saya memasang aplikasi pembelajaran.","Pilih istilah: kata laluan","Bina ayat kedua: Jangan kongsikan kata laluan anda."], a:"Saya memasang aplikasi pembelajaran. Jangan kongsikan kata laluan anda."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Namakan dua faedah teknologi.",a:"Menjimatkan masa dan memudahkan komunikasi."},{q:"Apakah tiga bahagian manual?",a:"Keselamatan, langkah penggunaan dan amaran."},{q:"Bagaimana mengelakkan ketagihan teknologi?",a:"Tetapkan had masa penggunaan dan seimbangkan dengan aktiviti lain."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["aplikasi","program dalam telefon atau komputer"],["manual","buku panduan penggunaan"],["etika","peraturan tingkah laku yang baik"],["privasi","hak peribadi seseorang"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan istilah teknologi.", steps:["Pilih istilah: aplikasi","Bina ayat pertama: Saya memasang aplikasi pembelajaran.","Pilih istilah: kata laluan","Bina ayat kedua: Jangan kongsikan kata laluan anda."], a:"Saya memasang aplikasi pembelajaran. Jangan kongsikan kata laluan anda."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Namakan dua faedah teknologi.",a:"Menjimatkan masa dan memudahkan komunikasi."},{q:"Apakah tiga bahagian manual?",a:"Keselamatan, langkah penggunaan dan amaran."},{q:"Bagaimana mengelakkan ketagihan teknologi?",a:"Tetapkan had masa penggunaan dan seimbangkan dengan aktiviti lain."}]}
   ]},
   {t:"Minda Inovatif", slides:[
    {kind:"opener", chap:"Unit 21", title:"Minda Inovatif", line:"Setiap masalah ada jalan keluar yang baharu."},
-   {kind:"index", title:"Kandungan unit ini", items:["Apa itu inovasi","Ciri minda inovatif","Ayat tanya","Membaca artikel inovasi","Menulis cadangan","Menghargai idea"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Apa itu inovasi","Ciri minda inovatif","Ayat tanya","Membaca artikel inovasi","Menulis cadangan","Menghargai idea"]},
    {kind:"idea", title:"Apa itu inovasi", line:"Inovasi ialah cara baharu menyelesaikan masalah.", d:{type:"flow", items:["masalah","idea","ujian","penambahbaikan"]}},
     {
      kind: "example",
@@ -11595,13 +11595,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["inovasi","idea atau cara baharu"],["cadangan","saranan untuk dipertimbangkan"],["kritikan","pendapat untuk memperbaiki"],["sumbang saran","memberi banyak idea bersama"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat tanya tentang masalah sampah di sekolah.", steps:["Gunakan kata tanya mengapa","Bina ayat pertama: Mengapakah tong sampah selalu penuh?","Gunakan kata tanya bagaimana","Bina ayat kedua: Bagaimanakah kita mengurangkan sampah?"], a:"Mengapakah tong sampah selalu penuh? Bagaimanakah kita mengurangkan sampah?"}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud inovasi?",a:"Idea atau cara baharu untuk menyelesaikan masalah."},{q:"Berikan tiga ciri minda inovatif.",a:"Ingin tahu, berani mencuba dan terbuka."},{q:"Bagaimana cadangan yang baik ditulis?",a:"Jelas, bersebab dan menggunakan bahasa sopan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["inovasi","idea atau cara baharu"],["cadangan","saranan untuk dipertimbangkan"],["kritikan","pendapat untuk memperbaiki"],["sumbang saran","memberi banyak idea bersama"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat tanya tentang masalah sampah di sekolah.", steps:["Gunakan kata tanya mengapa","Bina ayat pertama: Mengapakah tong sampah selalu penuh?","Gunakan kata tanya bagaimana","Bina ayat kedua: Bagaimanakah kita mengurangkan sampah?"], a:"Mengapakah tong sampah selalu penuh? Bagaimanakah kita mengurangkan sampah?"}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud inovasi?",a:"Idea atau cara baharu untuk menyelesaikan masalah."},{q:"Berikan tiga ciri minda inovatif.",a:"Ingin tahu, berani mencuba dan terbuka."},{q:"Bagaimana cadangan yang baik ditulis?",a:"Jelas, bersebab dan menggunakan bahasa sopan."}]}
   ]},
   {t:"Majukan Ekonomi Kita", slides:[
    {kind:"opener", chap:"Unit 22", title:"Majukan Ekonomi Kita", line:"Ekonomi yang kukuh bermula dengan kerja yang jujur."},
-   {kind:"index", title:"Kandungan unit ini", items:["Ekonomi negara","Sektor ekonomi","Imbuhan ber-","Membaca laporan ekonomi","Menulis ringkasan","Peranan rakyat"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Ekonomi negara","Sektor ekonomi","Imbuhan ber-","Membaca laporan ekonomi","Menulis ringkasan","Peranan rakyat"]},
    {kind:"idea", title:"Ekonomi negara", line:"Ekonomi negara merangkumi pengeluaran dan perdagangan.", d:{type:"parts", items:["pengeluaran","perdagangan","perkhidmatan","pelaburan"]}},
     {
      kind: "example",
@@ -12150,13 +12150,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["pelaburan","wang yang dilaburkan untuk keuntungan"],["sektor","bahagian dalam ekonomi"],["tafsiran","penjelasan maksud data"],["lestari","kekal tanpa merosakkan alam"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata berimbuhan ber-.", steps:["Pilih kata dasar: niaga","Bina ayat pertama: Keluarga saya berniaga di pasar malam.","Pilih kata dasar: tani","Bina ayat kedua: Penduduk kampung bertani sejak dahulu."], a:"Keluarga saya berniaga di pasar malam. Penduduk kampung bertani sejak dahulu."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Namakan tiga sektor ekonomi.",a:"Pertanian, perindustrian dan perkhidmatan."},{q:"Bagaimana rakyat menyumbang kepada ekonomi?",a:"Dengan bekerja, membayar cukai dan menyokong produk tempatan."},{q:"Mengapa pembangunan perlu lestari?",a:"Supaya alam tidak rosak dan sumber kekal untuk masa depan."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["pelaburan","wang yang dilaburkan untuk keuntungan"],["sektor","bahagian dalam ekonomi"],["tafsiran","penjelasan maksud data"],["lestari","kekal tanpa merosakkan alam"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata berimbuhan ber-.", steps:["Pilih kata dasar: niaga","Bina ayat pertama: Keluarga saya berniaga di pasar malam.","Pilih kata dasar: tani","Bina ayat kedua: Penduduk kampung bertani sejak dahulu."], a:"Keluarga saya berniaga di pasar malam. Penduduk kampung bertani sejak dahulu."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Namakan tiga sektor ekonomi.",a:"Pertanian, perindustrian dan perkhidmatan."},{q:"Bagaimana rakyat menyumbang kepada ekonomi?",a:"Dengan bekerja, membayar cukai dan menyokong produk tempatan."},{q:"Mengapa pembangunan perlu lestari?",a:"Supaya alam tidak rosak dan sumber kekal untuk masa depan."}]}
   ]},
   {t:"Pupuk Minat Keusahawanan", slides:[
    {kind:"opener", chap:"Unit 23", title:"Pupuk Minat Keusahawanan", line:"Berani mencuba, pandai mengira."},
-   {kind:"index", title:"Kandungan unit ini", items:["Apa itu usahawan","Ciri usahawan","Imbuhan ke-...-an","Membaca iklan perniagaan","Menulis surat tempahan","Etika perniagaan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Apa itu usahawan","Ciri usahawan","Imbuhan ke-...-an","Membaca iklan perniagaan","Menulis surat tempahan","Etika perniagaan"]},
    {kind:"idea", title:"Apa itu usahawan", line:"Usahawan mencipta peluang dan mengambil risiko.", d:{type:"flow", items:["lihat peluang","rancang","jalankan","nilai hasil"]}},
     {
      kind: "example",
@@ -12707,13 +12707,13 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["usahawan","orang yang menjalankan perniagaan"],["modal","wang untuk memulakan perniagaan"],["untung","hasil jualan tolak kos"],["pelanggan","orang yang membeli"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata berimbuhan ke-...-an.", steps:["Pilih kata dasar: jaya","Bina ayat pertama: Kejayaan memerlukan usaha.","Pilih kata dasar: untung","Bina ayat kedua: Keuntungan perniagaan itu kecil."], a:"Kejayaan memerlukan usaha. Keuntungan perniagaan itu kecil."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah maksud usahawan?",a:"Orang yang mencipta peluang dan menjalankan perniagaan."},{q:"Bagaimana untung dikira?",a:"Harga jualan tolak kos."},{q:"Mengapa etika penting dalam perniagaan?",a:"Supaya pelanggan percaya dan perniagaan kekal."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["usahawan","orang yang menjalankan perniagaan"],["modal","wang untuk memulakan perniagaan"],["untung","hasil jualan tolak kos"],["pelanggan","orang yang membeli"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata berimbuhan ke-...-an.", steps:["Pilih kata dasar: jaya","Bina ayat pertama: Kejayaan memerlukan usaha.","Pilih kata dasar: untung","Bina ayat kedua: Keuntungan perniagaan itu kecil."], a:"Kejayaan memerlukan usaha. Keuntungan perniagaan itu kecil."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah maksud usahawan?",a:"Orang yang mencipta peluang dan menjalankan perniagaan."},{q:"Bagaimana untung dikira?",a:"Harga jualan tolak kos."},{q:"Mengapa etika penting dalam perniagaan?",a:"Supaya pelanggan percaya dan perniagaan kekal."}]}
   ]},
   {t:"Generasi Celik Wang", slides:[
    {kind:"opener", chap:"Unit 24", title:"Generasi Celik Wang", line:"Wang diurus dengan bijak, hidup lebih tenang."},
-   {kind:"index", title:"Kandungan unit ini", items:["Apa itu celik wang","Kata bantu","Membaca penyata bank","Menulis bajet","Simpanan dan belanja","Penipuan kewangan"]},
+   {kind:"index", title:"Kandungan bab ini", items:["Apa itu celik wang","Kata bantu","Membaca penyata bank","Menulis bajet","Simpanan dan belanja","Penipuan kewangan"]},
    {kind:"idea", title:"Apa itu celik wang", line:"Celik wang bermaksud tahu mengurus wang dengan bijak.", d:{type:"parts", items:["belanja","simpanan","bajet","pelaburan"]}},
     {
      kind: "example",
@@ -13298,8 +13298,8 @@
       }
      ]
     },
-   {kind:"terms", title:"Kata penting", terms:[["bajet","rancangan perbelanjaan"],["baki","wang yang tinggal"],["keperluan","sesuatu yang mesti ada"],["kehendak","sesuatu yang diingini"]]},
-   {kind:"example", title:"Contoh soalan", ex:{q:"Tulis dua ayat menggunakan kata bantu.", steps:["Pilih kata bantu: akan","Bina ayat pertama: Saya akan menabung setiap bulan.","Pilih kata bantu: telah","Bina ayat kedua: Dia telah menyimpan wang baki."], a:"Saya akan menabung setiap bulan. Dia telah menyimpan wang baki."}},
-   {kind:"quiz", title:"Semak pemahaman", qs:[{q:"Apakah perbezaan keperluan dan kehendak?",a:"Keperluan mesti ada, kehendak hanya diingini."},{q:"Bagaimana baki dikira?",a:"Simpanan ditambah wang masuk, kemudian ditolak wang keluar."},{q:"Berikan dua ciri penipuan kewangan.",a:"Tawaran keuntungan terlalu tinggi dan desakan untuk segera membayar."}]}
+   {kind:"terms", title:"Istilah penting", terms:[["bajet","rancangan perbelanjaan"],["baki","wang yang tinggal"],["keperluan","sesuatu yang mesti ada"],["kehendak","sesuatu yang diingini"]]},
+   {kind:"example", title:"Contoh berjawab", ex:{q:"Tulis dua ayat menggunakan kata bantu.", steps:["Pilih kata bantu: akan","Bina ayat pertama: Saya akan menabung setiap bulan.","Pilih kata bantu: telah","Bina ayat kedua: Dia telah menyimpan wang baki."], a:"Saya akan menabung setiap bulan. Dia telah menyimpan wang baki."}},
+   {kind:"quiz", title:"Uji faham", qs:[{q:"Apakah perbezaan keperluan dan kehendak?",a:"Keperluan mesti ada, kehendak hanya diingini."},{q:"Bagaimana baki dikira?",a:"Simpanan ditambah wang masuk, kemudian ditolak wang keluar."},{q:"Berikan dua ciri penipuan kewangan.",a:"Tawaran keuntungan terlalu tinggi dan desakan untuk segera membayar."}]}
   ]}
 ]}

@@ -16,7 +16,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -591,7 +591,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["keluarga", "orang yang ada hubungan darah"],
             ["sulung", "anak yang paling tua"],
@@ -610,7 +610,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata nama am?",
@@ -639,7 +639,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -1214,7 +1214,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["akrab", "sangat rapat"],
             ["mesra", "ramah dan sopan"],
@@ -1233,7 +1233,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata nama khas?",
@@ -1262,7 +1262,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -1837,7 +1837,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["prihatin", "ambil tahu akan keadaan orang lain"],
             ["uzur", "lemah kerana sakit atau tua"],
@@ -1856,7 +1856,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata ganti nama diri?",
@@ -1885,7 +1885,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -2460,7 +2460,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["seimbang", "sama banyak atau sesuai kadar"],
             ["khasiat", "kebaikan yang ada pada makanan"],
@@ -2479,7 +2479,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata kerja aktif?",
@@ -2508,7 +2508,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -3083,7 +3083,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["kuman", "benda halus yang menyebabkan penyakit"],
             ["membasuh", "membersihkan dengan air"],
@@ -3102,7 +3102,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata kerja pasif?",
@@ -3131,7 +3131,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -3706,7 +3706,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["cergas", "sihat dan bertenaga"],
             ["senaman", "gerakan badan untuk kesihatan"],
@@ -3725,7 +3725,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata adjektif ukuran?",
@@ -3754,7 +3754,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -4329,7 +4329,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["selamat", "terlepas daripada bahaya"],
             ["bahaya", "sesuatu yang boleh mendatangkan cedera"],
@@ -4348,7 +4348,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata sendi nama?",
@@ -4377,7 +4377,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -4952,7 +4952,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["peraturan", "undang-undang kecil yang mesti dipatuhi"],
             ["pengawas", "murid yang menjaga disiplin"],
@@ -4971,7 +4971,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata arah?",
@@ -5000,7 +5000,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -5575,7 +5575,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["jejantas", "jambatan untuk pejalan kaki melintas"],
             ["lampu isyarat", "lampu yang mengawal lalu lintas"],
@@ -5594,7 +5594,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata perintah?",
@@ -5623,7 +5623,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -6198,7 +6198,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["karib", "sangat rapat"],
             ["setia", "tetap hati dan tidak berubah"],
@@ -6217,7 +6217,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata nafi?",
@@ -6246,7 +6246,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -6821,7 +6821,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["masyarakat", "kumpulan orang yang hidup bersama"],
             ["gotong-royong", "bekerja bersama-sama"],
@@ -6840,7 +6840,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata dasar?",
@@ -6869,7 +6869,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -7444,7 +7444,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["kejayaan", "hasil daripada usaha"],
             ["gigih", "bersungguh-sungguh"],
@@ -7463,7 +7463,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata berimbuhan akhiran?",
@@ -7492,7 +7492,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -8067,7 +8067,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["tetamu", "orang yang datang berkunjung"],
             ["meraikan", "menyambut dengan baik"],
@@ -8086,7 +8086,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata ganda penuh?",
@@ -8115,7 +8115,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -8690,7 +8690,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["kesenian", "hasil seni seperti tarian dan muzik"],
             ["ukiran", "seni mengukir kayu atau batu"],
@@ -8709,7 +8709,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata ganda berentak?",
@@ -8738,7 +8738,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -9313,7 +9313,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["warisan", "peninggalan nenek moyang"],
             ["memelihara", "menjaga dengan baik"],
@@ -9332,7 +9332,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud ayat perintah?",
@@ -9361,7 +9361,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -9936,7 +9936,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["alam", "dunia dan segala isinya"],
             ["berbudi", "berbuat baik"],
@@ -9955,7 +9955,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud ayat tunggal?",
@@ -9984,7 +9984,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -10559,7 +10559,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["indah", "cantik dan menyenangkan"],
             ["damai", "aman dan tenteram"],
@@ -10578,7 +10578,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud ayat majmuk?",
@@ -10607,7 +10607,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -11182,7 +11182,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["pencemaran", "keadaan tercemar dan kotor"],
             ["kitar semula", "memproses barang untuk digunakan lagi"],
@@ -11201,7 +11201,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata berimbuhan?",
@@ -11230,7 +11230,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -11805,7 +11805,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["sawah", "kawasan menanam padi"],
             ["menuai", "mengambil hasil tanaman"],
@@ -11824,7 +11824,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata dasar?",
@@ -11853,7 +11853,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -12428,7 +12428,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["ternakan", "haiwan yang dipelihara"],
             ["faedah", "kebaikan yang diperoleh"],
@@ -12447,7 +12447,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata majmuk?",
@@ -12476,7 +12476,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -13051,7 +13051,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["rezeki", "pemberian untuk menyara hidup"],
             ["pendapatan", "wang yang diperoleh"],
@@ -13070,7 +13070,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata tanya?",
@@ -13099,7 +13099,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -13674,7 +13674,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["taat", "menurut perintah dengan ikhlas"],
             ["patuh", "mengikut tanpa bantahan"],
@@ -13693,7 +13693,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud kata ganda?",
@@ -13722,7 +13722,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -14297,7 +14297,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["disiplin", "patuh pada peraturan"],
             ["jujur", "berkata benar"],
@@ -14316,7 +14316,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud ayat tanya?",
@@ -14345,7 +14345,7 @@
         },
         {
           kind:"index",
-          title:"Isi unit ini",
+          title:"Kandungan bab ini",
           items:["Tema dan kosa kata", "Mendengar dan bertutur", "Membaca", "Menulis", "Tatabahasa", "Seni bahasa"]
         },
         {
@@ -14920,7 +14920,7 @@
         },
         {
           kind:"terms",
-          title:"Kata penting",
+          title:"Istilah penting",
           terms:[
             ["tanggungjawab", "tugas yang mesti dilakukan"],
             ["kemudahan awam", "tempat atau alat untuk kegunaan orang ramai"],
@@ -14939,7 +14939,7 @@
         },
         {
           kind:"quiz",
-          title:"Semak pemahaman",
+          title:"Uji faham",
           qs:[
             {
               q:"Apakah maksud ayat majmuk?",

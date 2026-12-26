@@ -16,7 +16,7 @@
         },
         {
           kind: "index",
-          title: "What We Will Learn",
+          title: "What this chapter covers",
           items: ["Saying hello and goodbye", "Asking a friend's name", "Numbers 1 to 10", "Colours", "How are you?", "Classroom words", "Letter sounds", "The hello song", "Counting friends", "Talking with a friend", "Writing my name"]
         },
         {
@@ -704,7 +704,7 @@
         },
         {
           kind: "terms",
-          title: "Key Words",
+          title: "Key words",
           terms: [
             ["hello", "a word we say when we meet"],
             ["goodbye", "a word we say when we go"],
@@ -724,7 +724,7 @@
         },
         {
           kind: "quiz",
-          title: "Check Your Understanding",
+          title: "Check your understanding",
           qs: [
             {
               q: "What do you say when you meet a friend?",
@@ -753,7 +753,7 @@
         },
         {
           kind: "index",
-          title: "What We Will Learn",
+          title: "What this chapter covers",
           items: ["In my classroom", "My school things", "This is my bag", "It is a pencil", "Is it a pen?", "One and many", "Numbers 11 to 20", "Where is it?", "Letter sounds", "Classroom words", "The school song", "Listening", "Writing letters", "Talking about my things"]
         },
         {
@@ -1440,7 +1440,7 @@
         },
         {
           kind: "terms",
-          title: "Key Words",
+          title: "Key words",
           terms: [
             ["bag", "we carry our books in it"],
             ["pencil", "we write with it"],
@@ -1460,7 +1460,7 @@
         },
         {
           kind: "quiz",
-          title: "Check Your Understanding",
+          title: "Check your understanding",
           qs: [
             {
               q: "What do we write with?",
@@ -1489,7 +1489,7 @@
         },
         {
           kind: "index",
-          title: "What We Will Learn",
+          title: "What this chapter covers",
           items: ["My toys", "More toys", "I have got a ball", "Have you got a kite?", "Let us play", "Playing nicely", "Big and small", "In the park", "Letter sounds", "The toy song", "Counting toys", "My favourite toy", "Asking and answering", "Writing about my toy"]
         },
         {
@@ -2133,7 +2133,7 @@
         },
         {
           kind: "terms",
-          title: "Key Words",
+          title: "Key words",
           terms: [
             ["toy", "something we play with"],
             ["share", "to let a friend use your toy"],
@@ -2153,7 +2153,7 @@
         },
         {
           kind: "quiz",
-          title: "Check Your Understanding",
+          title: "Check your understanding",
           qs: [
             {
               q: "What do we say when we want a turn?",
@@ -2182,7 +2182,7 @@
         },
         {
           kind: "index",
-          title: "What We Will Learn",
+          title: "What this chapter covers",
           items: ["My pet", "More pets", "It has got four legs", "It has got a long tail", "Big and small pets", "Can it fly?", "At the pet show", "Taking care of pets", "Letter sounds", "The pet song", "Counting pets", "My pet and me", "Asking about a pet", "Writing about my pet"]
         },
         {
@@ -2826,7 +2826,7 @@
         },
         {
           kind: "terms",
-          title: "Key Words",
+          title: "Key words",
           terms: [
             ["pet", "an animal that lives with us"],
             ["fur", "soft hair on an animal"],
@@ -2846,7 +2846,7 @@
         },
         {
           kind: "quiz",
-          title: "Check Your Understanding",
+          title: "Check your understanding",
           qs: [
             {
               q: "Which pet has got wings?",
@@ -2875,7 +2875,7 @@
         },
         {
           kind: "index",
-          title: "What We Will Learn",
+          title: "What this chapter covers",
           items: ["Food I like", "More food", "I like apples", "I do not like", "Do you like rice?", "Fruit and vegetables", "Meals of the day", "At the canteen", "Letter sounds", "The food song", "Counting food", "Good food habits", "Eating politely", "Writing about my lunch"]
         },
         {
@@ -3516,7 +3516,7 @@
         },
         {
           kind: "terms",
-          title: "Key Words",
+          title: "Key words",
           terms: [
             ["lunch", "the meal we eat at midday"],
             ["hungry", "you feel it when you need food"],
@@ -3536,7 +3536,7 @@
         },
         {
           kind: "quiz",
-          title: "Check Your Understanding",
+          title: "Check your understanding",
           qs: [
             {
               q: "What meal do we eat at midday?",

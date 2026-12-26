@@ -795,7 +795,7 @@
     },
     {
      kind: "example",
-     title: "Example",
+     title: "Worked example",
      ex: {
       q: "Write a sentence about what you like doing.",
       steps: [
@@ -1614,7 +1614,7 @@
     },
     {
      kind: "example",
-     title: "Example",
+     title: "Worked example",
      ex: {
       q: "Write about your bedroom using there is.",
       steps: [
@@ -2434,7 +2434,7 @@
     },
     {
      kind: "example",
-     title: "Example",
+     title: "Worked example",
      ex: {
       q: "Write what you are wearing today.",
       steps: [
@@ -3252,7 +3252,7 @@
     },
     {
      kind: "example",
-     title: "Example",
+     title: "Worked example",
      ex: {
       q: "Write two sentences about a robot.",
       steps: [
@@ -4070,7 +4070,7 @@
     },
     {
      kind: "example",
-     title: "Example",
+     title: "Worked example",
      ex: {
       q: "Write what you are doing at the beach now.",
       steps: [

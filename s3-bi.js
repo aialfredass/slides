@@ -16,12 +16,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Greetings, names, numbers and the alphabet.",
           d:{
             type:"flow",
@@ -601,7 +601,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Make a sentence with is.",
             steps:["Choose a person", "Add is", "Add a word about the person", "Read it"],
@@ -639,12 +639,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Daily routines, days of the week and the time.",
           d:{
             type:"flow",
@@ -1224,7 +1224,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Make a sentence about your morning.",
             steps:["Start with I", "Add what you do", "Add the time", "Read it"],
@@ -1262,12 +1262,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Things people are doing now.",
           d:{
             type:"flow",
@@ -1847,7 +1847,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Make a sentence about what you are doing now.",
             steps:["Start with I", "Add am", "Add a word ending in -ing", "Read it"],
@@ -1885,12 +1885,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Months, seasons, weather and dates.",
           d:{
             type:"flow",
@@ -2470,7 +2470,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Say today's date.",
             steps:["Find the day", "Use an ordinal number", "Add the month", "Say it"],
@@ -2508,12 +2508,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Rooms, furniture and where things are.",
           d:{
             type:"flow",
@@ -3093,7 +3093,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Make a sentence with there are.",
             steps:["Choose a room", "Count the things", "Start with There are", "Add the things"],
@@ -3131,12 +3131,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Food, drinks and what we like to eat.",
           d:{
             type:"flow",
@@ -3716,7 +3716,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Ask for some water politely.",
             steps:["Start with May I have", "Add some water", "Add please", "Say thank you"],
@@ -3754,12 +3754,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Places in town, directions and rules.",
           d:{
             type:"flow",
@@ -4339,7 +4339,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Say one rule for the classroom.",
             steps:["Choose a rule", "Start with You must", "Add the action", "Say it politely"],
@@ -4377,12 +4377,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Where people were in the past.",
           d:{
             type:"flow",
@@ -4962,7 +4962,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Make a sentence about yesterday.",
             steps:["Start with I", "Add was", "Add the place", "Add yesterday"],
@@ -5000,12 +5000,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Holiday activities and where people went.",
           d:{
             type:"flow",
@@ -5585,7 +5585,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Write one sentence about a holiday.",
             steps:["Choose a place", "Add a verb with -ed", "Add when", "Read it"],
@@ -5623,12 +5623,12 @@
         },
         {
           kind:"index",
-          title:"In this module",
+          title:"What this chapter covers",
           items:["Words to learn", "Listening and speaking", "Reading", "Writing", "Language focus", "Values"]
         },
         {
           kind:"idea",
-          title:"In this module",
+          title:"What this chapter covers",
           line:"Animals, their homes and comparing things.",
           d:{
             type:"flow",
@@ -6208,7 +6208,7 @@
         },
         {
           kind:"example",
-          title:"Example",
+          title:"Worked example",
           ex:{
             q:"Compare a cat and an elephant.",
             steps:["Choose two animals", "Think of one difference", "Add -er to the word", "Use than"],

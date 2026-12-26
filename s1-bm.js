@@ -16,7 +16,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Ahli keluarga", "Kata nama ahli keluarga", "Suku kata", "Membaca perkataan", "Membaca ayat", "Mendengar dan bertutur", "Kata nama", "Membina ayat", "Menulis", "Lagu keluarga", "Nilai murni", "Amalan di rumah"]
         },
         {
@@ -591,7 +591,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["keluarga", "orang yang tinggal bersama kita"],
             ["sayang", "rasa cinta kepada seseorang"],
@@ -640,7 +640,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Perasaan sayang", "Cara menunjukkan sayang", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Ayat penyata", "Membina ayat", "Menulis ayat", "Lagu sayang", "Nilai murni", "Amalan harian"]
         },
         {
@@ -1215,7 +1215,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["sayang", "perasaan suka dan ambil berat"],
             ["kata kerja", "perkataan perbuatan"],
@@ -1264,7 +1264,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Kampung saya", "Kenderaan", "Kata sendi nama", "Suku kata", "Membaca perkataan", "Membaca ayat", "Mendengar dan bertutur", "Membina ayat", "Menulis", "Lagu kampung", "Nilai murni", "Pemandangan kampung"]
         },
         {
@@ -1839,7 +1839,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["kampung", "tempat tinggal di luar bandar"],
             ["kenderaan", "alat untuk bergerak dari satu tempat ke tempat lain"],
@@ -1888,7 +1888,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Siapa jiran", "Kata ganti nama", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Salam dengan jiran", "Membina ayat", "Menulis", "Lagu kejiranan", "Nilai murni", "Amalan dengan jiran"]
         },
         {
@@ -2463,7 +2463,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["jiran", "orang yang tinggal berhampiran"],
             ["kata ganti nama", "perkataan menggantikan nama orang"],
@@ -2512,7 +2512,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Kawan Wei Han", "Kata nama khas", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Memperkenalkan kawan", "Membina ayat", "Menulis", "Lagu kawan", "Nilai murni", "Bermain bersama"]
         },
         {
@@ -3087,7 +3087,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["kawan", "orang yang kita suka dan bermain bersama"],
             ["kata nama khas", "nama khas orang atau tempat"],
@@ -3136,7 +3136,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Alat permainan", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Peraturan taman", "Membina ayat", "Menulis", "Lagu taman", "Nilai murni", "Keselamatan"]
         },
         {
@@ -3711,7 +3711,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["taman permainan", "tempat bermain"],
             ["kata kerja", "perkataan perbuatan"],
@@ -3760,7 +3760,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Tubuh yang sihat", "Kata adjektif", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Senaman", "Membina ayat", "Menulis", "Lagu senaman", "Nilai murni", "Amalan sihat"]
         },
         {
@@ -4335,7 +4335,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["sihat", "tidak sakit"],
             ["cergas", "bertenaga dan aktif"],
@@ -4384,7 +4384,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Makanan sihat", "Kata adjektif rasa", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Makanan seimbang", "Membina ayat", "Menulis", "Lagu makanan", "Nilai murni", "Amalan makan"]
         },
         {
@@ -4959,7 +4959,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["sedap", "rasa yang enak"],
             ["seimbang", "cukup semua jenis"],
@@ -5008,7 +5008,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Kebersihan diri", "Kata kerja kebersihan", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Rutin harian", "Membina ayat", "Menulis", "Lagu kebersihan", "Nilai murni", "Kebersihan kelas"]
         },
         {
@@ -5621,7 +5621,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["kebersihan", "keadaan yang bersih"],
             ["rutin", "kerja yang dibuat setiap hari"],
@@ -5670,7 +5670,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Jalan raya", "Kata perintah", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Cara melintas", "Membina ayat", "Menulis", "Lagu keselamatan", "Nilai murni", "Tanda jalan raya"]
         },
         {
@@ -6245,7 +6245,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["berhati-hati", "jaga diri daripada bahaya"],
             ["kata perintah", "perkataan memberi arahan"],
@@ -6294,7 +6294,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Selamat di rumah", "Bahaya di rumah", "Kata perintah", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Selamat di sekolah", "Membina ayat", "Menulis", "Nilai murni", "Minta bantuan"]
         },
         {
@@ -6869,7 +6869,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["bahaya", "sesuatu yang boleh mendatangkan kecederaan"],
             ["elak", "jauhkan diri"],
@@ -6918,7 +6918,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Orang yang menjadi teladan", "Sifat teladan", "Kata adjektif", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Membina ayat", "Menulis", "Nilai murni", "Teladan di sekolah", "Amalan baik"]
         },
         {
@@ -7493,7 +7493,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["teladan", "contoh yang baik"],
             ["jujur", "berkata benar"],
@@ -7542,7 +7542,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Perayaan di Malaysia", "Kata nama perayaan", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Cara sambut perayaan", "Membina ayat", "Menulis", "Lagu perayaan", "Nilai murni", "Hormat antara kaum"]
         },
         {
@@ -8155,7 +8155,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["perayaan", "hari yang disambut dengan gembira"],
             ["meriah", "ramai dan seronok"],
@@ -8204,7 +8204,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Seni kita", "Alat muzik", "Kata nama", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Tarian", "Membina ayat", "Menulis", "Nilai murni", "Seni di sekolah"]
         },
         {
@@ -8779,7 +8779,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["seni", "hasil yang indah"],
             ["merdu", "sedap didengar"],
@@ -8828,7 +8828,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Bunga di sekeliling kita", "Warna bunga", "Kata adjektif", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Menjaga bunga", "Membina ayat", "Menulis", "Nilai murni", "Bunga kebangsaan"]
         },
         {
@@ -9403,7 +9403,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["cantik", "elok dipandang"],
             ["wangi", "harum baunya"],
@@ -9452,7 +9452,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Kartun", "Watak kartun", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Pameran", "Membina ayat", "Menulis", "Nilai murni", "Melukis kartun"]
         },
         {
@@ -10027,7 +10027,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["kartun", "lukisan lucu"],
             ["pameran", "tempat barang dipamerkan"],
@@ -10076,7 +10076,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Bendera Malaysia", "Warna bendera", "Kata nama", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Lambang pada bendera", "Membina ayat", "Menulis", "Nilai murni", "Hormat bendera"]
         },
         {
@@ -10651,7 +10651,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["bendera", "kain lambang negara"],
             ["jalur", "garisan panjang pada bendera"],
@@ -10700,7 +10700,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Negara kita", "Kaum di Malaysia", "Kata nama khas", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Tempat menarik", "Membina ayat", "Menulis", "Nilai murni", "Bahasa kita"]
         },
         {
@@ -11275,7 +11275,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["negara", "kawasan yang ada kerajaan sendiri"],
             ["aman", "tidak bergaduh"],
@@ -11324,7 +11324,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Barang plastik", "Kegunaan plastik", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Guna semula", "Membina ayat", "Menulis", "Nilai murni", "Jaga alam"]
         },
         {
@@ -11899,7 +11899,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["plastik", "bahan ringan dan murah"],
             ["guna semula", "pakai sekali lagi"],
@@ -11948,7 +11948,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Alat di rumah", "Alat mudah", "Kata adjektif", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Cara guna alat", "Membina ayat", "Menulis", "Nilai murni", "Keselamatan alat"]
         },
         {
@@ -12523,7 +12523,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["alat", "benda untuk melakukan kerja"],
             ["hebat", "sangat baik"],
@@ -12572,7 +12572,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Barang kraf", "Bahan kraf", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Langkah membuat kraf", "Membina ayat", "Menulis", "Nilai murni", "Kreatif"]
         },
         {
@@ -13147,7 +13147,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["kraf", "barang buatan tangan"],
             ["berfaedah", "memberi manfaat"],
@@ -13196,7 +13196,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Alam kita", "Tumbuhan", "Haiwan", "Kata adjektif", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Membina ayat", "Menulis", "Nilai murni", "Menikmati alam"]
         },
         {
@@ -13771,7 +13771,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["indah", "sangat cantik"],
             ["nyaman", "sejuk dan selesa"],
@@ -13820,7 +13820,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Aktiviti luar", "Perkhemahan", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "Berkhemah", "Membina ayat", "Menulis", "Nilai murni", "Jaga kebersihan"]
         },
         {
@@ -14395,7 +14395,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["berkhemah", "tidur di dalam khemah"],
             ["mendaki", "naik ke tempat tinggi"],
@@ -14444,7 +14444,7 @@
         },
         {
           kind: "index",
-          title: "Isi Kandungan",
+          title: "Kandungan bab ini",
           items: ["Alam tercemar", "Punca pencemaran", "Kata kerja", "Suku kata", "Membaca ayat", "Mendengar dan bertutur", "3R", "Membina ayat", "Menulis", "Nilai murni", "Amalan hijau"]
         },
         {
@@ -15019,7 +15019,7 @@
         },
         {
           kind: "terms",
-          title: "Kata Penting",
+          title: "Istilah penting",
           terms: [
             ["pencemaran", "keadaan kotor dan rosak"],
             ["kitar semula", "proses barang lama jadi baru"],
