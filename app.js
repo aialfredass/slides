@@ -782,7 +782,7 @@
         if (a && a.j != null){ answered++; if (a.j === it.answer) mcqOk++; else wrong.push(i); }
       } else {
         written++;
-        if (a && a.text){ answered++; writtenDone++; if (a.ok === true) writtenOk++; }
+        if (a && (a.text || a.ok != null)){ answered++; writtenDone++; if (a.ok === true) writtenOk++; }
       }
     }
     var pct = n ? Math.round(answered / n * 100) : 0;
