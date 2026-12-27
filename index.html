@@ -387,6 +387,17 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 .lself .rev{background:#f4efec;color:#251f21;padding:9px 14px;border-radius:10px;font-size:14px}
 .lself .rev.on{background:#e6f4ea;color:#2f7d46;font-weight:600}
 .lself .lbad.on{background:#fdeaea;color:#b42318;font-weight:600}
+
+/* 130: chapter search, latihan link at the end of a deck, marks in the summary */
+.qwrap{margin:0 0 10px}
+.qwrap input{width:100%;box-sizing:border-box;font:15px/1.2 -apple-system,system-ui,sans-serif;padding:11px 14px;border-radius:12px;border:1px solid #e4dedb;background:#fff;color:#251f21;-webkit-appearance:none}
+.qwrap input:focus{outline:2px solid #1c7ed6;outline-offset:1px}
+.qres{display:flex;flex-direction:column;gap:8px;margin:0 0 10px}
+.qhit{display:flex;flex-direction:column;gap:3px;text-align:left;background:#fff;border-radius:12px;padding:11px 14px;box-shadow:0 1px 2px rgba(37,31,33,.06)}
+.qhit .qn{font-size:12px;color:#8d888a}
+.qhit .qt{font-size:15px;font-weight:600}
+.dend{display:flex;justify-content:center;padding:0 16px 6px}
+.dend .rev{background:#251f21;color:#fff;padding:11px 18px;border-radius:12px;font-size:14px}
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Math&display=swap">
@@ -395,7 +406,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='129';
+window.SLIDES_BUILD='130';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -676,7 +687,7 @@ window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) windo
 <script src="diagram.js?v=20"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=129">
+<script src="app.js?v=130">
 (function(){try{fetch("build.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){t=(t||"").trim();
 if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){location.replace(location.pathname+"?b="+encodeURIComponent(t)+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
@@ -689,7 +700,7 @@ if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){loca
   var el = document.getElementById("installhint");
   function sync(){ if(!el) return; el.hidden = standalone || !!(location.hash && location.hash !== "#/" && location.hash !== "#"); }
   sync(); window.addEventListener("hashchange", sync);
-  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=129").catch(function(){}); }
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=130").catch(function(){}); }
 })();
 </script>
 </body>
