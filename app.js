@@ -6,6 +6,11 @@
   function board(id){ for (var i=0;i<D.boards.length;i++) if (D.boards[i].id===id) return D.boards[i]; return D.boards[0]; }
   function curBoard(){ return board(boardId); }
   function buildTag(){ return 'b' + (window.SLIDES_BUILD || '41'); }
+  var FS_KEY = 'kssm-fs';
+  function textScale(){ var v = 1; try { v = parseFloat(localStorage.getItem(FS_KEY)); } catch(e){} return (v >= 0.8 && v <= 1.6) ? v : 1; }
+  function applyTextScale(){ try { document.documentElement.style.setProperty('--fsz', String(textScale())); } catch(e){} }
+  function setTextScale(v){ v = Math.min(1.6, Math.max(0.8, Math.round(v * 10) / 10)); try { localStorage.setItem(FS_KEY, String(v)); } catch(e){} applyTextScale(); }
+  applyTextScale();
   var LAST_KEY = 'kssm-last';
   function lastSave(o){ try { o.ts = Date.now(); localStorage.setItem(LAST_KEY, JSON.stringify(o)); } catch(e){} }
   function lastGet(){ try { var v = JSON.parse(localStorage.getItem(LAST_KEY) || 'null'); return (v && v.s && v.ct) ? v : null; } catch(e){ return null; } }
@@ -221,6 +226,13 @@
     return order;
   }
   function groupOf(f, key){ var g = groups(f).filter(function(x){return x.key===key;}); return g.length?g[0]:null; }
+  var SEEN_KEY = 'kssm-seen';
+  function seenMap(){ try { return JSON.parse(localStorage.getItem(SEEN_KEY) || '{}') || {}; } catch(e){ return {}; } }
+  function seenChapters(form, sid){ var m = seenMap(); return m[form + ':' + sid] || []; }
+  function markSeen(form, sid, idx){
+    var m = seenMap(), k = form + ':' + sid, a = m[k] || [];
+    if (a.indexOf(idx) < 0){ a.push(idx); m[k] = a; try { localStorage.setItem(SEEN_KEY, JSON.stringify(m)); } catch(e){} }
+  }
   function latihanSubject(f, id){ if (!f.latihan) return null; for (var i=0;i<f.latihan.length;i++) if (f.latihan[i].id===id) return f.latihan[i]; return null; }
   function latDone(s, idx){
     var pre = 'latihan:' + formId + ':' + s.id + ':' + idx + ':', n = 0;
@@ -264,6 +276,10 @@
     var cards = groups(f).map(function(g){
       var v = g.variants[0], many = g.variants.length > 1;
       var prog = '';
+      if (modeId !== 'latihan'){
+        var seen = seenChapters(formId, v.id).length;
+        if (seen) prog = ' · ' + seen + '/' + v.chapters.length + ' bab dibuka';
+      }
       if (modeId === 'latihan'){
         var lt = 0, ld = 0;
         g.variants.forEach(function(x){
@@ -840,10 +856,22 @@
       + '<div class="lnav">'
       +   '<button class="rev larrow" id="prev" type="button" aria-label="Slaid sebelum">‹</button>'
       +   (wrong.length ? '<button class="rev" id="redo" type="button">Cuba yang salah</button>' : '')
+      +   (answered ? '<button class="rev" id="wipe" type="button">Padam jawapan bab ini</button>' : '')
       +   '<button class="rev" id="bk" type="button">← Chapters</button>'
       + '</div>'
       + '<div class="lbuild">' + esc(buildTag()) + '</div></div>';
     document.getElementById('prev').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + total; };
+    var wp = document.getElementById('wipe');
+    if (wp) wp.onclick = function(){
+      if (!wp.dataset.armed){
+        wp.dataset.armed = '1'; wp.textContent = 'Tekan sekali lagi untuk padam';
+        setTimeout(function(){ if (wp && wp.dataset.armed){ delete wp.dataset.armed; wp.textContent = 'Padam jawapan bab ini'; } }, 4000);
+        return;
+      }
+      var pre = modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':';
+      for (var k in latAns) if (latAns.hasOwnProperty(k) && k.indexOf(pre) === 0) delete latAns[k];
+      ansSave(); latSummary(f, s, c, flat, total);
+    };
     var rd = document.getElementById('redo');
     if (rd) rd.onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (wrong[0] * 2 + 1); };
     document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
@@ -978,6 +1006,7 @@
     document.body.classList.remove('clean');
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
+    markSeen(formId, subjectId, chapIdx);
     lastSave({b:boardId, m:modeId, f:formId, s:subjectId, c:chapIdx, n:sIdx, tot:dv.length,
       ct:s.chapters[chapIdx].t, sn:s.name, fn:f.name, col:s.colour});
     var vis = (sl.d && sl.kind !== 'opener' && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
@@ -1046,6 +1075,8 @@
       + '<div class="dfoot">'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
       + '<button class="ctrl next" id="next" type="button" aria-label="Next slide"'+(sIdx===dv.length-1?' disabled':'')+'>›</button>'
+      + '<button class="ctrl" id="fsm" type="button" aria-label="Smaller text">A−</button>'
+      + '<button class="ctrl" id="fsp" type="button" aria-label="Bigger text">A+</button>'
       + '<button class="ctrl menu" id="menu" type="button">Chapters</button>'
       + '<div class="rot">Turn your phone sideways</div>'
       + '</div>'
@@ -1057,6 +1088,8 @@
     document.getElementById('next').onclick = function(e2){ e2.stopPropagation(); go(1); };
     var tl = document.getElementById('tolat');
     if (tl) tl.onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/latihan/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/1'; };
+    document.getElementById('fsm').onclick = function(e2){ e2.stopPropagation(); setTextScale(textScale() - 1); };
+    document.getElementById('fsp').onclick = function(e2){ e2.stopPropagation(); setTextScale(textScale() + 1); };
     document.getElementById('menu').onclick = function(e2){ e2.stopPropagation(); document.getElementById('sheet').hidden = false; };
     document.getElementById('close').onclick = function(){ document.getElementById('sheet').hidden = true; };
     document.getElementById('sheet').onclick = function(e2){ if (e2.target.id === 'sheet') e2.currentTarget.hidden = true; };
