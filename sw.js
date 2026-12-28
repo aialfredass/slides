@@ -4,13 +4,13 @@
      and the build guard in the page could never fire.
    - deck files are cache-first, added the first time their form is opened.
    - old caches are deleted on activate. */
-const VERSION = 'b130';
+const VERSION = 'b131';
 const SHELL = 'shell-' + VERSION;
 const DECKS = 'decks-' + VERSION;
 const SHELL_FILES = [
   '/slides/',
   '/slides/index.html',
-  '/slides/app.js?v=130',
+  '/slides/app.js?v=131',
   '/slides/diagram.js?v=20',
   '/slides/manifest.webmanifest',
   '/slides/icon-192.png',
