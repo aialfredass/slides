@@ -123,7 +123,8 @@
       if (q[0] === 'slides' || q[0] === 'latihan'){ modeId = q[0]; q = q.slice(1); }
       else { modeId = 'slides'; }
       var f = q[0] ? findForm(b, q[0]) : null;
-      formId = f ? f.id : b.forms[0].id;
+      formId = f ? f.id : (savedForm(b.id) || b.forms[0].id);
+      if (f) saveForm(b.id, f.id);
       subjectId = null;
       if (!f) { home(); return; }
       if (!q[1]) { home(); return; }
@@ -189,6 +190,10 @@
     if (push) history.pushState(null,'',h); else history.replaceState(null,'',h);
   }
 
+  var FORM_KEY = 'kssm-form';
+  function formMap(){ try { return JSON.parse(localStorage.getItem(FORM_KEY) || '{}') || {}; } catch(e){ return {}; } }
+  function savedForm(bid){ var m = formMap(); return m[bid] || ''; }
+  function saveForm(bid, fid){ var m = formMap(); if (m[bid] === fid) return; m[bid] = fid; try { localStorage.setItem(FORM_KEY, JSON.stringify(m)); } catch(e){} }
   function boards(){
     document.body.classList.remove('penmode');
     var cards = D.boards.map(function(b){
@@ -823,9 +828,11 @@
   function latSummary(f, s, c, flat, total){
     document.body.classList.add('clean');
     var n = flat.length, answered = 0, mcq = 0, mcqOk = 0, wrong = [], written = 0, writtenDone = 0, writtenOk = 0, marksTotal = 0, marksGot = 0;
+    var flagged = [];
     for (var i = 0; i < n; i++){
       var it = flat[i].it, a = latAns[modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + i];
       var mk = it.marks || 1; marksTotal += mk;
+      if (a && a.flag) flagged.push(i);
       if (it.options && it.options.length){
         mcq++;
         if (a && a.j != null){ answered++; if (a.j === it.answer){ mcqOk++; marksGot += mk; } else wrong.push(i); }
@@ -841,6 +848,7 @@
     if (written) rows += '<div class="lsumRow"><span>Jawapan bertulis</span><b>' + writtenDone + ' / ' + written + '</b></div>';
     if (writtenDone) rows += '<div class="lsumRow"><span>Betul (bertulis)</span><b>' + writtenOk + ' / ' + writtenDone + '</b></div>';
     if (wrong.length) rows += '<div class="lsumRow"><span>Perlu ulang</span><b>Soalan ' + wrong.map(function(i){ return flat[i].it.n; }).join(', ') + '</b></div>';
+    if (flagged.length) rows += '<div class="lsumRow"><span>Ditanda</span><b>Soalan ' + flagged.map(function(i){ return flat[i].it.n; }).join(', ') + '</b></div>';
     var left = n - answered;
     var note = !answered ? 'Belum ada jawapan untuk bab ini.'
       : (left ? ('Tinggal ' + left + ' soalan lagi.') : 'Semua soalan sudah dijawab.');
@@ -901,7 +909,8 @@
     var ansKey = modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + qi;
     var mine = latAns[ansKey];
     var body, meta = '<div class="lsmeta"><span class="lsec">Bahagian ' + cur.sec + ' · Soalan ' + it.n + '</span>'
-      + '<span class="lmarks"> · ' + (it.marks || 1) + ' markah</span></div>';
+      + '<span class="lmarks"> · ' + (it.marks || 1) + ' markah</span>'
+      + (isAns ? '' : '<button type="button" class="lflag' + (mine && mine.flag ? ' on' : '') + '" id="lflag" aria-label="Tanda soalan">⚑</button>') + '</div>';
 
     if (!isAns) {
       if (it.options && it.options.length) {
@@ -973,6 +982,13 @@
         [].forEach.call(app.querySelectorAll('.lself .rev'), function(x){ x.classList.toggle('on', x === b); });
       };
     });
+    var fl = document.getElementById('lflag');
+    if (fl) fl.onclick = function(){
+      var o = latAns[ansKey] || {};
+      if (o.flag) delete o.flag; else o.flag = true;
+      if (Object.keys(o).length) latAns[ansKey] = o; else delete latAns[ansKey];
+      ansSave(); fl.classList.toggle('on', !!o.flag);
+    };
     var ta = app.querySelector('.lwa'), sm = app.querySelector('.lsemak'), pad = app.querySelector('.lpadWrap');
     var mini = app.querySelector('.lmini');
     if (mini) drawStrokes(mini, padStrokes(ansKey));
@@ -1054,7 +1070,7 @@
       +   '<span class="tag">'+esc(f.name)+' · '+esc(s.name)+' · '+esc(s.chapters[chapIdx].t)+'</span>'
       +   '<span class="dnum">'+(sIdx+1)+' / '+dv.length+'</span></div>'
       + '<div class="slide" id="sl">'
-      +   '<div class="body'+single+'"><div class="text">'+body+'</div>'+(vis?'<div class="vis">'+vis+'</div>':'')+'</div>'
+      +   '<div class="body'+single+'"><div class="text">'+body+'</div>'+(vis?'<div class="vis" id="vis">'+vis+'</div>':'')+'</div>'
       +   '<div class="bar"><i style="width:'+((sIdx+1)/dv.length*100)+'%"></i></div>'
       +   '<canvas class="ink" id="ink" aria-hidden="true"></canvas>'
       + '</div>'
@@ -1086,6 +1102,15 @@
     document.getElementById('back').onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
     document.getElementById('prev').onclick = function(e2){ e2.stopPropagation(); go(-1); };
     document.getElementById('next').onclick = function(e2){ e2.stopPropagation(); go(1); };
+    var vz = document.getElementById('vis');
+    if (vz) vz.onclick = function(e2){
+      e2.stopPropagation();
+      var ov = document.createElement('div');
+      ov.className = 'zoom';
+      ov.innerHTML = '<div class="zoomin">' + vz.innerHTML + '</div>';
+      document.body.appendChild(ov);
+      ov.onclick = function(){ ov.parentNode.removeChild(ov); };
+    };
     var tl = document.getElementById('tolat');
     if (tl) tl.onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/latihan/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/1'; };
     document.getElementById('fsm').onclick = function(e2){ e2.stopPropagation(); setTextScale(textScale() - 1); };
