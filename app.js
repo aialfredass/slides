@@ -213,9 +213,21 @@
         + '<span class="bmeta">'+esc(range)+' · '+n+' subject'+(n===1?'':'s')+' · '+ch+' chapter'+(ch===1?'':'s')+'</span>'
         + '<span class="bgo">Open →</span></button>';
     }).join('');
+    var rec = lastGet(), cont = '';
+    if (rec){
+      cont = '<button class="card cont" data-cont="1" style="--c:' + esc(rec.col || '#1c7ed6') + '">'
+        + '<span class="band"></span><span class="in">'
+        + '<span class="k">Teruskan</span>'
+        + '<span class="nm">' + esc(rec.sn || '') + '</span>'
+        + '<span class="sub">' + esc((rec.fn ? rec.fn + ' · ' : '') + (rec.ct || '')) + '</span>'
+        + '<span class="row"><span class="count">' + (rec.m === 'latihan' ? 'Latihan' : 'Slides') + ' · ' + ((rec.n || 0) + 1) + (rec.tot ? ' / ' + rec.tot : '') + '</span><span class="bgo">Buka →</span></span>'
+        + '</span></button>';
+    }
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1>Curriculum</h1></div>'
-      + '<div class="wrap"><div class="boards">'+cards+'</div></div>';
+      + '<div class="wrap">'+(cont ? '<div class="grid" style="margin-bottom:10px">'+cont+'</div>' : '')+'<div class="boards">'+cards+'</div></div>';
+    var cb = app.querySelector('[data-cont]');
+    if (cb && rec) cb.onclick = function(){ location.hash = '#/' + rec.b + '/' + rec.m + '/' + rec.f + '/' + rec.s + '/' + ((rec.c || 0) + 1) + '/' + ((rec.n || 0) + 1); };
     [].forEach.call(app.querySelectorAll('[data-board]'), function(el){
       el.onclick = function(){ boardId = el.getAttribute('data-board'); location.hash = '#/' + boardId; window.scrollTo(0,0); };
     });
@@ -243,6 +255,17 @@
     var pre = 'latihan:' + formId + ':' + s.id + ':' + idx + ':', n = 0;
     for (var k in latAns) if (latAns.hasOwnProperty(k) && k.indexOf(pre) === 0) n++;
     return n;
+  }
+  function chapMarks(s, idx){
+    var items = latItems(s, idx), got = 0, total = 0;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], mk = it.marks || 1; total += mk;
+      var a = latAns[modeId + ':' + formId + ':' + (s.id || '') + ':' + idx + ':' + i];
+      if (!a) continue;
+      if (it.options && it.options.length){ if (a.j === it.answer) got += mk; }
+      else if (a.ok === true) got += mk;
+    }
+    return {got: got, total: total};
   }
   function latItems(s, idx){ var ls = latihanSubject(form(formId), s.id); if (!ls || !ls.chapters || !ls.chapters[idx]) return []; return ls.chapters[idx].items || []; }
   function latihanTotals(f){ var n = 0; (f.latihan||[]).forEach(function(l){ (l.chapters||[]).forEach(function(c){ n += (c.items||[]).length; }); }); return n; }
@@ -394,8 +417,9 @@
     var rows = s.chapters.map(function(c,i){
       var n = modeId === 'latihan' ? latItems(s,i).length : deck(s,c).length;
       var done = modeId === 'latihan' ? latDone(s, i) : 0;
+      var mk = modeId === 'latihan' ? chapMarks(s, i) : null;
       return '<li><button data-chap="'+i+'"><span class="n">'+(i+1)+'</span><span class="tt">'+esc(c.t)+'</span>'
-        + (done ? '<span class="done'+(n && done >= n ? ' full' : '')+'">'+done+'/'+n+(n && done >= n ? ' ✓' : '')+'</span>' : '')
+        + (done ? '<span class="done'+(n && done >= n ? ' full' : '')+'">'+done+'/'+n+(n && done >= n ? ' ✓' : '')+(mk && mk.total ? ' · '+mk.got+'/'+mk.total+' markah' : '')+'</span>' : '')
         + '<span class="len">'+(n || '—')+'</span></button></li>';
     }).join('');
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
@@ -1122,7 +1146,24 @@
       b.onclick = function(e2){ e2.stopPropagation(); var pa = b.parentNode.querySelector('.pa');
         pa.hidden = !pa.hidden; b.textContent = pa.hidden ? (zh(s)?'\u7b54\u6848':(e?'Answer':'Jawapan')) : (zh(s)?'\u9690\u85cf':(e?'Hide':'Sembunyi')); };
     });
-    document.getElementById('sl').onclick = function(){ document.body.classList.toggle('clean'); };
+    document.getElementById('sl').onclick = function(ev){
+      var t = ev.target;
+      while (t && t !== this){
+        if (t.tagName === 'BUTTON' || t.tagName === 'A' || t.tagName === 'SVG' || t.id === 'vis' || (t.classList && (t.classList.contains('rev') || t.classList.contains('qrow')))) return;
+        t = t.parentNode;
+      }
+      var r = this.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width;
+      if (x > 0.7) { go(1); return; }
+      if (x < 0.3) { go(-1); return; }
+      document.body.classList.toggle('clean');
+    };
+    document.onkeydown = function(ev){
+      if (!document.getElementById('sl')) return;
+      if (ev.key === 'ArrowRight' || ev.key === 'PageDown') { go(1); }
+      else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') { go(-1); }
+      else return;
+      ev.preventDefault();
+    };
     [].forEach.call(document.querySelectorAll('[data-jump]'), function(b){
       b.onclick = function(){ chapIdx = parseInt(b.getAttribute('data-jump'),10); sIdx = 0; document.getElementById('sheet').hidden = true; setHash(true); slide(); };
     });
