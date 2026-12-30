@@ -253,7 +253,11 @@
   function latihanSubject(f, id){ if (!f.latihan) return null; for (var i=0;i<f.latihan.length;i++) if (f.latihan[i].id===id) return f.latihan[i]; return null; }
   function latDone(s, idx){
     var pre = 'latihan:' + formId + ':' + s.id + ':' + idx + ':', n = 0;
-    for (var k in latAns) if (latAns.hasOwnProperty(k) && k.indexOf(pre) === 0) n++;
+    for (var k in latAns){
+      if (!latAns.hasOwnProperty(k) || k.indexOf(pre) !== 0) continue;
+      var a = latAns[k];
+      if (a && (a.j != null || a.text || a.ok != null)) n++;
+    }
     return n;
   }
   function chapMarks(s, idx){
