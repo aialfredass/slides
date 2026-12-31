@@ -132,9 +132,13 @@
       if (s && q[2]) {
         subjectId = s.id;
         chapIdx = Math.min(Math.max(parseInt(q[2]||'1',10)-1,0), s.chapters.length-1);
-        if (modeId === 'latihan') { sIdx = Math.max(parseInt(q[3] || '1', 10) - 1, 0); latihanItem(); return; }
+        if (modeId === 'latihan') {
+          if (q[3]) sIdx = Math.max(parseInt(q[3], 10) - 1, 0);
+          else sIdx = firstUnanswered(s, chapIdx) * 2;
+          latihanItem(); return;
+        }
         var dv = deck(s, s.chapters[chapIdx]);
-        sIdx = Math.min(Math.max(parseInt(q[3]||'1',10)-1,0), dv.length-1);
+        sIdx = q[3] ? Math.min(Math.max(parseInt(q[3],10)-1,0), dv.length-1) : Math.min(savedPos(formId, s.id, chapIdx), dv.length-1);
         slide(); return;
       }
       if (s) { subjectId = s.id; chapters(); return; }
@@ -233,6 +237,27 @@
     });
   }
 
+  function formProgress(f){
+    var opened = 0, chaps = 0, done = 0, total = 0;
+    groups(f).forEach(function(g){
+      g.variants.forEach(function(v){
+        chaps += v.chapters.length;
+        opened += seenChapters(f.id, v.id).length;
+        var ls = latihanSubject(f, v.id);
+        if (ls) (ls.chapters || []).forEach(function(c, ci){
+          var items = c.items || []; total += items.length;
+          for (var i = 0; i < items.length; i++){
+            var a = latAns['latihan:' + f.id + ':' + v.id + ':' + ci + ':' + i];
+            if (a && (a.j != null || a.text || a.ok != null)) done++;
+          }
+        });
+      });
+    });
+    var bits = [];
+    if (chaps) bits.push(opened + '/' + chaps + ' bab dibuka');
+    if (total) bits.push(done + '/' + total + ' soalan dijawab');
+    return bits.length ? bits.join(' · ') : '';
+  }
   function groups(f){
     var order = [], map = {};
     f.subjects.forEach(function(s){
@@ -243,6 +268,18 @@
     return order;
   }
   function groupOf(f, key){ var g = groups(f).filter(function(x){return x.key===key;}); return g.length?g[0]:null; }
+  var POS_KEY = 'kssm-pos';
+  function posMap(){ try { return JSON.parse(localStorage.getItem(POS_KEY) || '{}') || {}; } catch(e){ return {}; } }
+  function savedPos(form, sid, idx){ var m = posMap(); return m[form + ':' + sid + ':' + idx] || 0; }
+  function savePos(form, sid, idx, n){ var m = posMap(), k = form + ':' + sid + ':' + idx; if (m[k] === n) return; m[k] = n; try { localStorage.setItem(POS_KEY, JSON.stringify(m)); } catch(e){} }
+  function firstUnanswered(s, idx){
+    var items = latItems(s, idx);
+    for (var i = 0; i < items.length; i++){
+      var a = latAns[modeId + ':' + formId + ':' + (s.id || '') + ':' + idx + ':' + i];
+      if (!(a && (a.j != null || a.text || a.ok != null))) return i;
+    }
+    return 0;
+  }
   var SEEN_KEY = 'kssm-seen';
   function seenMap(){ try { return JSON.parse(localStorage.getItem(SEEN_KEY) || '{}') || {}; } catch(e){ return {}; } }
   function seenChapters(form, sid){ var m = seenMap(); return m[form + ':' + sid] || []; }
@@ -346,6 +383,7 @@
     app.innerHTML = '<div class="wrap top"><div class="brand"><span class="mark"><i></i></span><b>Curriculum</b></div>'
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div>'
+      + '<p class="formprog">' + esc(formProgress(f)) + '</p>'
       + '<div class="qwrap"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Cari bab atau subjek"></div>'
       + '<div class="qres" id="qres" hidden></div><div class="grid">'+cont+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
@@ -1051,6 +1089,7 @@
     var f = form(formId), s = subj(f, subjectId); if (!s) { home(); return; }
     var dv = deck(s, s.chapters[chapIdx]), sl = dv[sIdx], e = en(s);
     markSeen(formId, subjectId, chapIdx);
+    savePos(formId, subjectId, chapIdx, sIdx);
     lastSave({b:boardId, m:modeId, f:formId, s:subjectId, c:chapIdx, n:sIdx, tot:dv.length,
       ct:s.chapters[chapIdx].t, sn:s.name, fn:f.name, col:s.colour});
     var vis = (sl.d && sl.kind !== 'opener' && window.renderDiagram) ? window.renderDiagram({d:sl.d, rules:sl.rules, terms:sl.terms, t:sl.title}, e) : '';
