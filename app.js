@@ -1095,6 +1095,7 @@
       [].forEach.call(ov.querySelectorAll('[data-q]'), function(b){
         b.onclick = function(){
           var k = parseInt(b.getAttribute('data-q'), 10);
+          if (ov.parentNode) ov.parentNode.removeChild(ov);
           location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (k * 2 + 1);
         };
       });
