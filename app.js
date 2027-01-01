@@ -1082,7 +1082,7 @@
         else if (aa && aa.ok === true) st = 'ok';
         else if (aa && aa.ok === false) st = 'bad';
         if (aa && aa.flag) st += ' fl';
-        grid += '<button type="button" class="' + st + (k === qi ? ' cur' : '') + '" data-q="' + k + '">' + esc(String(itk.n)) + '</button>';
+        grid += '<button type="button" class="' + st + (k === qi ? ' cur' : '') + '" data-q="' + k + '" title="Bahagian ' + esc(String(flat[k].sec)) + ' · Soalan ' + esc(String(itk.n)) + '">' + (k + 1) + '</button>';
       }
       var ov = document.createElement('div');
       ov.className = 'sheet';
