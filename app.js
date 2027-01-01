@@ -346,8 +346,14 @@
       var v = g.variants[0], many = g.variants.length > 1;
       var prog = '';
       if (modeId !== 'latihan'){
-        var seen = seenChapters(formId, v.id).length;
+        var seenList = seenChapters(formId, v.id), seen = seenList.length;
         if (seen) prog = ' · ' + seen + '/' + v.chapters.length + ' bab dibuka';
+        if (seen && seen < v.chapters.length){
+          var nxt = 0;
+          for (var ci2 = 0; ci2 < v.chapters.length; ci2++){ if (seenList.indexOf(ci2) < 0){ nxt = ci2; break; } }
+          var nt = v.chapters[nxt] ? v.chapters[nxt].t : '';
+          if (nt) prog += '\u0001' + 'Seterusnya: Bab ' + (nxt + 1) + ' · ' + nt;
+        }
       }
       if (modeId === 'latihan'){
         var lt = 0, ld = 0;
@@ -362,7 +368,8 @@
       return '<button class="card" data-group="'+g.key+'" style="--c:'+(v.colour||'#2b4a63')+'">'
         + '<span class="band"></span><span class="in">'
         + '<span class="nm">'+esc(g.name)+'</span>'
-        + '<span class="row"><span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+prog+'</span></span>'
+        + '<span class="row"><span class="count">'+v.chapters.length+' chapter'+(v.chapters.length===1?'':'s')+prog.split('\u0001')[0]+'</span></span>'
+        + (prog.indexOf('\u0001') > -1 ? '<span class="nxt">'+esc(prog.split('\u0001')[1])+'</span>' : '')
         + '</span></button>';
     }).join('');
     var rec = lastGet(), cont = '';
@@ -384,7 +391,7 @@
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div>'
       + '<p class="formprog">' + esc(formProgress(f)) + '</p>'
-      + '<div class="qwrap"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Cari bab — semua tingkatan"></div>'
+      + '<div class="qwrap"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Cari bab atau subjek"></div>'
       + '<div class="qres" id="qres" hidden></div><div class="grid">'+cont+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
     var tabRow = app.querySelector('.forms'), actTab = app.querySelector('.forms button[aria-pressed="true"]');
@@ -400,11 +407,9 @@
     var qEl = document.getElementById('q'), qRes = document.getElementById('qres');
     if (qEl && qRes){
       var qItems = [];
-      forms().forEach(function(fm){
-        groups(fm).forEach(function(g){
-          g.variants.forEach(function(v){
-            (v.chapters || []).forEach(function(ch, ci){ qItems.push({sid:v.id, fid:fm.id, fname:fm.name, name:g.name, t:ch.t, ci:ci}); });
-          });
+      groups(f).forEach(function(g){
+        g.variants.forEach(function(v){
+          (v.chapters || []).forEach(function(ch, ci){ qItems.push({sid:v.id, name:g.name, t:ch.t, ci:ci}); });
         });
       });
       qEl.oninput = function(){
@@ -419,13 +424,12 @@
         [].forEach.call(cards, function(c){ c.style.display = 'none'; });
         qRes.hidden = false;
         qRes.innerHTML = hits.length ? hits.map(function(x){
-          return '<button type="button" class="qhit" data-go="' + x.fid + '|' + x.sid + '|' + x.ci + '"><span class="qn">' + esc(x.name) + (x.fid !== formId ? ' · ' + esc(x.fname) : '') + '</span><span class="qt">' + esc(x.t) + '</span></button>';
-        }).join('') : '<div class="empty"><b>Tiada bab sepadan.</b></div>';
+          return '<button type="button" class="qhit" data-go="' + x.sid + '|' + x.ci + '"><span class="qn">' + esc(x.name) + '</span><span class="qt">' + esc(x.t) + '</span></button>';
+        }).join('') : '<div class="empty"><b>Tiada bab sepadan dalam ' + esc(f.name) + '.</b></div>';
         [].forEach.call(qRes.querySelectorAll('[data-go]'), function(b){
           b.onclick = function(){
             var p = b.getAttribute('data-go').split('|');
-            if (p[0] !== formId){ formId = p[0]; saveForm(boardId, p[0]); }
-            location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + p[1] + '/' + (parseInt(p[2], 10) + 1) + '/1';
+            location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + p[0] + '/' + (parseInt(p[1], 10) + 1) + '/1';
           };
         });
       };
