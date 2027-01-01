@@ -384,7 +384,7 @@
       + '<h1 class="fullname">'+esc(boardFull(curBoard()))+'</h1></div>'
       + '<div class="wrap"><div class="forms" role="group" aria-label="Year">'+tabs+'</div>'
       + '<p class="formprog">' + esc(formProgress(f)) + '</p>'
-      + '<div class="qwrap"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Cari bab atau subjek"></div>'
+      + '<div class="qwrap"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Cari bab — semua tingkatan"></div>'
       + '<div class="qres" id="qres" hidden></div><div class="grid">'+cont+cards+'</div>'+empty
       + '<div class="foot"><button class="rev" id="bk" type="button">Back</button></div></div>';
     var tabRow = app.querySelector('.forms'), actTab = app.querySelector('.forms button[aria-pressed="true"]');
@@ -400,9 +400,11 @@
     var qEl = document.getElementById('q'), qRes = document.getElementById('qres');
     if (qEl && qRes){
       var qItems = [];
-      groups(f).forEach(function(g){
-        g.variants.forEach(function(v){
-          (v.chapters || []).forEach(function(ch, ci){ qItems.push({sid:v.id, name:g.name, t:ch.t, ci:ci}); });
+      forms().forEach(function(fm){
+        groups(fm).forEach(function(g){
+          g.variants.forEach(function(v){
+            (v.chapters || []).forEach(function(ch, ci){ qItems.push({sid:v.id, fid:fm.id, fname:fm.name, name:g.name, t:ch.t, ci:ci}); });
+          });
         });
       });
       qEl.oninput = function(){
@@ -417,12 +419,13 @@
         [].forEach.call(cards, function(c){ c.style.display = 'none'; });
         qRes.hidden = false;
         qRes.innerHTML = hits.length ? hits.map(function(x){
-          return '<button type="button" class="qhit" data-go="' + x.sid + '|' + x.ci + '"><span class="qn">' + esc(x.name) + '</span><span class="qt">' + esc(x.t) + '</span></button>';
+          return '<button type="button" class="qhit" data-go="' + x.fid + '|' + x.sid + '|' + x.ci + '"><span class="qn">' + esc(x.name) + (x.fid !== formId ? ' · ' + esc(x.fname) : '') + '</span><span class="qt">' + esc(x.t) + '</span></button>';
         }).join('') : '<div class="empty"><b>Tiada bab sepadan.</b></div>';
         [].forEach.call(qRes.querySelectorAll('[data-go]'), function(b){
           b.onclick = function(){
             var p = b.getAttribute('data-go').split('|');
-            location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + p[0] + '/' + (parseInt(p[1], 10) + 1) + '/1';
+            if (p[0] !== formId){ formId = p[0]; saveForm(boardId, p[0]); }
+            location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + p[1] + '/' + (parseInt(p[2], 10) + 1) + '/1';
           };
         });
       };
@@ -1017,7 +1020,7 @@
       + body
       + '</div>'
       + '<div class="lnav"><button class="rev larrow" id="prev" type="button" aria-label="Slaid sebelum">‹</button>'
-      + '<span class="lpos">' + (qi + 1) + ' / ' + flat.length + '</span>'
+      + '<button class="lpos" id="qmap" type="button" aria-label="Peta soalan">' + (qi + 1) + ' / ' + flat.length + '</button>'
       + '<button class="rev larrow" id="next" type="button" aria-label="Slaid seterusnya">›</button>'
       + '<button class="rev" id="pdf" type="button">PDF</button>'
       + '<button class="rev" id="bk" type="button">← Chapters</button></div>'
@@ -1069,6 +1072,33 @@
     document.getElementById('prev').onclick = function(){ go(-1); };
     document.getElementById('next').onclick = function(){ go(1); };
     document.getElementById('bk').onclick = function(){ location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId; };
+    var qm = document.getElementById('qmap');
+    if (qm) qm.onclick = function(e2){
+      e2.stopPropagation();
+      var grid = '';
+      for (var k = 0; k < flat.length; k++){
+        var aa = latAns[modeId + ':' + formId + ':' + (subjectId || '') + ':' + chapIdx + ':' + k], itk = flat[k].it, st = '';
+        if (aa && aa.j != null) st = (aa.j === itk.answer) ? 'ok' : 'bad';
+        else if (aa && aa.ok === true) st = 'ok';
+        else if (aa && aa.ok === false) st = 'bad';
+        if (aa && aa.flag) st += ' fl';
+        grid += '<button type="button" class="' + st + (k === qi ? ' cur' : '') + '" data-q="' + k + '">' + esc(String(itk.n)) + '</button>';
+      }
+      var ov = document.createElement('div');
+      ov.className = 'sheet';
+      ov.innerHTML = '<div class="sheet-in"><div class="sheet-h"><b>Soalan · ' + flat.length + '</b><button class="rev" type="button" style="background:#f4efec;color:#251f21;padding:8px 12px;border-radius:8px;font-size:13px">Close</button></div>'
+        + '<div class="qlegend"><span class="ok">Betul</span><span class="bad">Salah</span><span class="fl">⚑ Ditanda</span><span>Belum</span></div>'
+        + '<div class="qmap">' + grid + '</div></div>';
+      document.body.appendChild(ov);
+      ov.onclick = function(ev){ if (ev.target === ov) ov.parentNode.removeChild(ov); };
+      ov.querySelector('.sheet-h .rev').onclick = function(){ ov.parentNode.removeChild(ov); };
+      [].forEach.call(ov.querySelectorAll('[data-q]'), function(b){
+        b.onclick = function(){
+          var k = parseInt(b.getAttribute('data-q'), 10);
+          location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/' + (k * 2 + 1);
+        };
+      });
+    };
     var pb = document.getElementById('pdf');
     var pKey = pdfKey(f, s);
     if (pdfState.key === pKey && pdfState.file) { pdfLabel(pb, 'Save PDF', true); setPdfHint(pb, 'Tap Save PDF, then choose Save to Files.'); }
@@ -1154,7 +1184,10 @@
       +   '</span>'
       +   '<button class="ib" id="ib-clear" type="button" title="Clear">Clear</button>'
       + '</div>'
-      + ((isLastSlide && latReady) ? '<div class="dend"><button class="rev" id="tolat" type="button">Latihan bab ini →</button></div>' : '')
+      + ((isLastSlide && (latReady || chapIdx < s.chapters.length - 1)) ? '<div class="dend">'
+          + (latReady ? '<button class="rev" id="tolat" type="button">Latihan bab ini →</button>' : '')
+          + (chapIdx < s.chapters.length - 1 ? '<button class="rev alt" id="tonext" type="button">Bab seterusnya →</button>' : '')
+        + '</div>' : '')
       + '<div class="dfoot">'
       + '<button class="ctrl prev" id="prev" type="button" aria-label="Previous slide"'+(chapIdx===0&&sIdx===0?' disabled':'')+'>‹</button>'
       + '<button class="ctrl next" id="next" type="button" aria-label="Next slide"'+(sIdx===dv.length-1?' disabled':'')+'>›</button>'
@@ -1180,6 +1213,8 @@
     };
     var tl = document.getElementById('tolat');
     if (tl) tl.onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/latihan/' + formId + '/' + subjectId + '/' + (chapIdx + 1) + '/1'; };
+    var tn = document.getElementById('tonext');
+    if (tn) tn.onclick = function(e2){ e2.stopPropagation(); location.hash = '#/' + boardId + '/' + modeId + '/' + formId + '/' + subjectId + '/' + (chapIdx + 2) + '/1'; };
     document.getElementById('fsm').onclick = function(e2){ e2.stopPropagation(); setTextScale(textScale() - 1); };
     document.getElementById('fsp').onclick = function(e2){ e2.stopPropagation(); setTextScale(textScale() + 1); };
     document.getElementById('menu').onclick = function(e2){ e2.stopPropagation(); document.getElementById('sheet').hidden = false; };

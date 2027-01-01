@@ -483,7 +483,7 @@ body.penmode .slide, body.penmode .slide *, body.penmode .lslide, body.penmode .
 <div id="app"></div>
 <div id="buildtag" style="position:fixed;right:10px;bottom:8px;font-size:11px;color:#a29b9d;z-index:9"></div>
 <script>
-window.SLIDES_BUILD='143';
+window.SLIDES_BUILD='144';
 window.SLIDES={boards:[ {id:"kssm",name:"KSSM",tagline:"Secondary school · Form 1 to Form 3",forms:[{id:"f1",name:"Form 1",subjects:[]},{id:"f2",name:"Form 2",subjects:[]},{id:"f3",name:"Form 3",subjects:[]}]}, {id:"kssr",name:"KSSR",tagline:"Primary school · Standard 1 to Standard 6",forms:[{id:"s1",name:"Standard 1",subjects:[]},{id:"s2",name:"Standard 2",subjects:[]},{id:"s3",name:"Standard 3",subjects:[]},{id:"s4",name:"Standard 4",subjects:[]},{id:"s5",name:"Standard 5",subjects:[]},{id:"s6",name:"Standard 6",subjects:[]}]}]};
 var FILES=[
 ["f1","f1-8-bi.js"],
@@ -764,12 +764,28 @@ window.addEventListener("hashchange",function(){ var f=__hashForm(); if(f) windo
 <script src="diagram.js?v=20"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-<script src="app.js?v=143">
+<script src="app.js?v=144">
 (function(){try{fetch("build.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){t=(t||"").trim();
 if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){location.replace(location.pathname+"?b="+encodeURIComponent(t)+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
 
-<style>#installhint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;background:rgba(10,16,20,.72);color:#fff;font:500 12px/1.35 -apple-system,system-ui,sans-serif;padding:9px 14px;border-radius:999px;max-width:88vw;text-align:center;pointer-events:none;backdrop-filter:blur(6px)}</style>
+<style>#installhint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;background:rgba(10,16,20,.72);color:#fff;font:500 12px/1.35 -apple-system,system-ui,sans-serif;padding:9px 14px;border-radius:999px;max-width:88vw;text-align:center;pointer-events:none;backdrop-filter:blur(6px)}
+/* build 144: question map + next chapter at the end of a deck */
+.dend{gap:10px;flex-wrap:wrap}
+.dend .rev.alt{background:#f4efec;color:#251f21;border:1px solid #ded6d1}
+.lpos{background:none;border:0;font:inherit;font-size:14px;color:#6f686b;padding:4px 8px;border-radius:8px;text-decoration:underline dotted;cursor:pointer}
+.qlegend{display:flex;flex-wrap:wrap;gap:8px;padding:0 2px 10px;font-size:12.5px;color:#6f686b}
+.qlegend span{padding:3px 8px;border-radius:8px;background:#f4efec}
+.qlegend .ok{background:#d3f9d8;color:#2b8a3e}
+.qlegend .bad{background:#ffe3e3;color:#c92a2a}
+.qmap{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;padding:0 2px 8px}
+.qmap button{padding:11px 0;border-radius:10px;background:#f4efec;color:#251f21;font-size:14px;font-weight:600;border:0;cursor:pointer}
+.qmap button.ok{background:#d3f9d8;color:#2b8a3e}
+.qmap button.bad{background:#ffe3e3;color:#c92a2a}
+.qmap button.fl{box-shadow:inset 0 0 0 2px #f2c200}
+.qmap button.cur{box-shadow:inset 0 0 0 2px #251f21}
+.qmap button.cur.fl{box-shadow:inset 0 0 0 2px #f2c200, inset 0 0 0 4px #251f21}
+</style>
 <div id="installhint" hidden>Tap Share &rarr; Add to Home Screen to keep this as an app</div>
 <script>
 (function(){
@@ -777,7 +793,7 @@ if(t && t!==String(window.SLIDES_BUILD) && !/[?&]b=/.test(location.search)){loca
   var el = document.getElementById("installhint");
   function sync(){ if(!el) return; el.hidden = standalone || !!(location.hash && location.hash !== "#/" && location.hash !== "#"); }
   sync(); window.addEventListener("hashchange", sync);
-  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=143").catch(function(){}); }
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js?v=144").catch(function(){}); }
 })();
 </script>
 </body>
